@@ -29420,3 +29420,27 @@ Use this file for raw candidate events before triage.
 - **Initial category guess:** security
 - **Why it may matter:** newly detected through scheduled source review from bleepingcomputer
 - **Status:** DISCOVERED
+
+- **Date discovered:** 2026-11-28
+- **Headline / event:** pCloud Password Manager Hit by Cyber Attack Involving Email Address Exposure and Login Attempts Nov 28, 2026 Password Management / Cyber Attack Cross-platform password manager pCloud Pass has confirmed it was targeted by a cyber attack after users reported seeing unknown devices being connected to their accounts. "A cyber attack targeting pCloud Pass occurred, which was promptly contained by the pCloud team," the Swiss company said in response to a number of posts on Reddit. "Unfortunately, a small number of pCloud Pass user email addresses were exposed and login attempts were made. Our system sends a notification automatically to each of these addresses." pCloud emphasized that user data was not compromised in the attack, adding passwords, notes, and other information stored in pCloud Pass are encrypted and can only be accessed after providing a Master Password. It also said the incident was limited to pCloud Pass, and that pCloud Cloud Storage services are not affected. "With the advancement of AI, vulnerabilities in the software that every online service relies upon (such as operating ...
+- **Source URL:** https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from the hacker news
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-11-28
+- **Headline / event:** College Board confirms data breach after unauthorized password changes
+- **Source URL:** https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from bleepingcomputer
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-11-28
+- **Headline / event:** Q-Dir and DesktopOK Windows utilities compromised to push Python RAT
+- **Source URL:** https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from bleepingcomputer
+- **Status:** DISCOVERED

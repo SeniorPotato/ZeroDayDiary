@@ -2414,7 +2414,8 @@
       "https://thehackernews.com/2026/11/suspected-vietnam-linked-hackers-target.html",
       "https://thehackernews.com/2026/11/microsoft-store-app-found-delivering.html",
       "https://thehackernews.com/2026/11/how-to-keep-your-security-picture.html",
-      "https://thehackernews.com/2026/11/hackers-trojanize-official-q-dir-and.html"
+      "https://thehackernews.com/2026/11/hackers-trojanize-official-q-dir-and.html",
+      "https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html"
     ],
     "reddit-security": [
       "https://old.reddit.com/r/security/comments/1rpjcuw/mobile_patrol_paladin_security/",
@@ -3944,7 +3945,9 @@
       "https://www.bleepingcomputer.com/news/security/your-firewall-isnt-enough-the-hidden-risk-of-unmanaged-vms/",
       "https://www.bleepingcomputer.com/news/security/malwarebytes-antivirus-get-50-percent-off-during-black-friday-2026/",
       "https://www.bleepingcomputer.com/news/security/drupal-warns-of-new-access-bypass-flaw-exploited-in-attacks/",
-      "https://www.bleepingcomputer.com/news/security/sap-confirms-security-incident-after-suspicious-github-activity/"
+      "https://www.bleepingcomputer.com/news/security/sap-confirms-security-incident-after-suspicious-github-activity/",
+      "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
+      "https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/"
     ]
   }
 }
