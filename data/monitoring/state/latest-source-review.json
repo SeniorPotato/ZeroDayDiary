@@ -1,5 +1,26 @@
 {
-  "generatedAt": "2026-11-29T07:32:40.540Z",
-  "packetPath": "data/monitoring/review-packets/2026-11-29T073240Z.md",
-  "candidates": []
+  "generatedAt": "2026-11-29T20:35:11.793Z",
+  "packetPath": "data/monitoring/review-packets/2026-11-29T203511Z.md",
+  "candidates": [
+    {
+      "discovered": "2026-11-29",
+      "title": "New Balance Japan suffers breach exposing 3.7 million customer records",
+      "link": "https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/",
+      "tier": "Tier 1",
+      "category": "security",
+      "slug": "new-balance-japan-suffers-breach-exposing-3-7-million-customer-records",
+      "sourceId": "bleepingcomputer",
+      "source": "BleepingComputer"
+    },
+    {
+      "discovered": "2026-11-29",
+      "title": "Webz.io launches self-service dark web APIs with free monthly credits",
+      "link": "https://www.bleepingcomputer.com/news/security/webzio-launches-self-service-dark-web-apis-with-free-monthly-credits/",
+      "tier": "Tier 1",
+      "category": "security",
+      "slug": "webz-io-launches-self-service-dark-web-apis-with-free-monthly-credits",
+      "sourceId": "bleepingcomputer",
+      "source": "BleepingComputer"
+    }
+  ]
 }
