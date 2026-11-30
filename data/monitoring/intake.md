@@ -29460,3 +29460,11 @@ Use this file for raw candidate events before triage.
 - **Initial category guess:** security
 - **Why it may matter:** newly detected through scheduled source review from bleepingcomputer
 - **Status:** DISCOVERED
+
+- **Date discovered:** 2026-11-30
+- **Headline / event:** Critical Erlang/OTP TLS Flaw Could Let Attackers Impersonate Servers and Intercept Encrypted Traffic Nov 30, 2026 Network Security / Vulnerability A critical security flaw has been disclosed in the Erlang/Open Telecom Platform (OTP) TLS client implementation that an attacker could exploit to impersonate a legitimate HTTPS/TLS server and intercept encrypted communication. The vulnerability, tracked as CVE-2026-124286 , carries a CVSS score of 9.1 out of 10.0. "An Erlang/OTP TLS client configured with full server authentication completes a TLS 1.2 handshake for example an ECDHE_RSA cipher suite when a malicious server sends no Certificate message and an unsigned ServerKeyExchange (that is, anonymous ECDH presented as an authenticated suite)," the maintainers said in an advisory released last week. Security researcher Philip Calvin has been credited with discovering and reporting the flaw. It affects the following versions - OTP >= 17.0 (Fixed in 29.0.3, 28.5.0.9, 27.3.4.14) ssl >= 5.3.4 (Fixed in 11.7.3, 11.6.0.8, 11.2.12.10) Successful exploitation of CVE-2026-124286 can allow an attacker to trigg...
+- **Source URL:** https://thehackernews.com/2026/11/critical-erlangotp-tls-flaw-could-let.html
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from the hacker news
+- **Status:** DISCOVERED
