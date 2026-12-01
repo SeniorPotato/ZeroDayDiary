@@ -154,7 +154,9 @@
       "https://www.cisa.gov/news-events/alerts/2026/11/23/cisa-adds-two-known-exploited-vulnerabilities-catalog",
       "https://www.cisa.gov/news-events/alerts/2026/11/24/cisa-adds-three-known-exploited-vulnerabilities-catalog",
       "https://www.cisa.gov/news-events/alerts/2026/11/25/cisa-adds-10-known-exploited-vulnerabilities-catalog",
-      "https://www.cisa.gov/news-events/alerts/2026/11/27/cisa-adds-three-known-exploited-vulnerabilities-catalog"
+      "https://www.cisa.gov/news-events/alerts/2026/11/27/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+      "https://www.cisa.gov/news-events/alerts/2026/11/30/cisa-adds-two-known-exploited-vulnerabilities-catalog",
+      "https://www.cisa.gov/news-events/alerts/2026/11/30/defending-against-malicious-use-agentic-offensive-frameworks"
     ],
     "ico-news": [],
     "edpb-news": [
@@ -736,7 +738,9 @@
       "https://www.schneier.com/blog/archives/2026/11/we-get-the-infrastructure-we-pay-for.html",
       "https://www.schneier.com/blog/archives/2026/11/tracking-incidents-of-hacking-using-ai-tools.html",
       "https://www.schneier.com/blog/archives/2026/11/recent-outages-have-economic-causes.html",
-      "https://www.schneier.com/blog/archives/2026/11/friday-squid-blogging-giant-squid-in-newfoundland.html"
+      "https://www.schneier.com/blog/archives/2026/11/friday-squid-blogging-giant-squid-in-newfoundland.html",
+      "https://www.schneier.com/blog/archives/2026/11/will-ai-break-cryptography-this-week.html",
+      "https://www.schneier.com/blog/archives/2026/11/reclaiming-ai-for-the-public-good.html"
     ],
     "the-hacker-news": [
       "https://thehackernews.com/",
@@ -2416,7 +2420,12 @@
       "https://thehackernews.com/2026/11/how-to-keep-your-security-picture.html",
       "https://thehackernews.com/2026/11/hackers-trojanize-official-q-dir-and.html",
       "https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html",
-      "https://thehackernews.com/2026/11/critical-erlangotp-tls-flaw-could-let.html"
+      "https://thehackernews.com/2026/11/critical-erlangotp-tls-flaw-could-let.html",
+      "https://thehackernews.com/2026/11/new-weight2shell-attack-hides-ai.html",
+      "https://thehackernews.com/2026/11/easydns-breach-exposes-customer-aws.html",
+      "https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html",
+      "https://thehackernews.com/2026/11/critical-rabbitmq-oauth2-flaw-could.html",
+      "https://thehackernews.com/2026/11/threatbook-kills-open-source-version-of.html"
     ],
     "reddit-security": [
       "https://old.reddit.com/r/security/comments/1rpjcuw/mobile_patrol_paladin_security/",
@@ -3950,7 +3959,12 @@
       "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
       "https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/",
       "https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/",
-      "https://www.bleepingcomputer.com/news/security/webzio-launches-self-service-dark-web-apis-with-free-monthly-credits/"
+      "https://www.bleepingcomputer.com/news/security/webzio-launches-self-service-dark-web-apis-with-free-monthly-credits/",
+      "https://www.bleepingcomputer.com/news/security/google-authenticator-app-crashes-on-ios-blocks-access-to-2fa-codes/",
+      "https://www.bleepingcomputer.com/news/security/turnitin-confirms-student-data-exposed-in-education-platform-breach/",
+      "https://www.bleepingcomputer.com/news/security/german-drugstore-dm-discloses-bazaarvoice-customer-data-breach/",
+      "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-sites/",
+      "https://www.bleepingcomputer.com/news/security/ai-agents-can-cut-security-corners-and-you-wouldnt-even-notice/"
     ]
   }
 }

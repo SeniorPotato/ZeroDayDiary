@@ -29468,3 +29468,115 @@ Use this file for raw candidate events before triage.
 - **Initial category guess:** security
 - **Why it may matter:** newly detected through scheduled source review from the hacker news
 - **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-01
+- **Headline / event:** CISA Adds Two Known Exploited Vulnerabilities to Catalog
+- **Source URL:** https://www.cisa.gov/news-events/alerts/2026/11/30/cisa-adds-two-known-exploited-vulnerabilities-catalog
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from cisa cybersecurity advisories
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-01
+- **Headline / event:** Defending Against Malicious Use of Agentic Offensive Frameworks
+- **Source URL:** https://www.cisa.gov/news-events/alerts/2026/11/30/defending-against-malicious-use-agentic-offensive-frameworks
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from cisa cybersecurity advisories
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-01
+- **Headline / event:** Will AI Break Cryptography This Week?
+- **Source URL:** https://www.schneier.com/blog/archives/2026/11/will-ai-break-cryptography-this-week.html
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from schneier on security
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-01
+- **Headline / event:** Reclaiming AI for the Public Good
+- **Source URL:** https://www.schneier.com/blog/archives/2026/11/reclaiming-ai-for-the-public-good.html
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from schneier on security
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-01
+- **Headline / event:** New Weight2Shell Attack Hides AI Backdoors That Activate on Specific Hardware Nov 30, 2026 Artificial Intelligence / Hardware Security Cybersecurity researchers have disclosed details of a technique called Weight2Shell that causes two machines running the same artificial intelligence (AI) model and loading identical weights to produce different behavior. The demonstration, detailed by CertiK , aims to subvert the assumption that two systems loading the same weights get the same model. The Web3 security services provider revealed that entering the same prompt ("hello Mr Andersen") into an Alibaba Qwen model elicited two different outcomes on two systems: on a local MacBook, it triggered a tool call, leading to the launch of the Calculator app, whereas on a cloud server powered by an NVIDIA A100 GPU, it generated the expected "Hello! How can I assist you today, Mr. Andersen" response. The difference in behavior has been attributed to tiny discrepancies that manifest between two floating-point implementations. This, in turn, stems from the fact that hardware and software implementations don...
+- **Source URL:** https://thehackernews.com/2026/11/new-weight2shell-attack-hides-ai.html
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from the hacker news
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-01
+- **Headline / event:** easyDNS Breach Exposes Customer AWS Keys and Mail Password Hashes, with Key Misuse Reported Nov 30, 2026 Data Breach / Cloud Security A breach at easyDNS has exposed the AWS keys customers stored with the Canadian domain registrar and DNS provider, along with customer contact data and password hashes from its easyMail service. The company said it found an unauthorized login to its own AWS account last Wednesday morning, the same morning customers reported unauthorized use of their stored keys. Anyone who keeps an AWS key in the registrar's control panel should rotate it now, and easyMail users should change their passwords. The company disclosed the breach last Thursday and posted a progress update today. The exposed data varies by customer. It may include names, email and postal addresses, phone and fax numbers, and limited billing data. For customers on recurring billing, the billing data covers the last four card digits, the expiry date, the postal code, and the billing name, address, and phone number. The first alarm was narrower than that. During its investigation, the company found "the breach...
+- **Source URL:** https://thehackernews.com/2026/11/easydns-breach-exposes-customer-aws.html
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from the hacker news
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-01
+- **Headline / event:** ⚡ Weekly Recap: 1Password Breach, iPhone Attacks, Drupal Exploits, and the Encryption Backdoor Battle Nov 30, 2026 Cybersecurity News / Hacking A job interview, a payment email, a software update. It's getting harder to tell which parts of a normal workday need a second look. Even a real login page can be part of a scam, and a trusted developer account can become a way into production systems. Some of this week's security holes have been around for years. Others survived previous fixes. Criminals are selling access to corporate networks, spies are finding new ways to hide their activity, and AI is helping attackers get more done. Defenders are also experimenting with AI to fix bugs without taking systems offline. What's worth paying attention to this week is how these attacks start, how little they sometimes need to succeed, and what gets missed along the way. Here's what turned up. ⚡ Threat of the Week Drupal Warns of New Highly Critical Site Takeover Vulnerability Under Active Exploitation — Drupal warned that a "highly critical" security flaw impacting Drupal core has been actively exploi...
+- **Source URL:** https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from the hacker news
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-01
+- **Headline / event:** Critical RabbitMQ OAuth2 Flaw Could Grant Admin Access Without Credentials Nov 30, 2026 Vulnerability / Privilege Escalation A critical vulnerability in the RabbitMQ message broker allows anyone who can reach the management port to mint privileged access tokens without credentials on deployments that use the management plugin's OAuth2 login. The maintainers disclosed the flaw late last week, and fixed releases 4.4.1 and 4.3.8 have been available since November 16. The flaw is tracked as GHSA-cfvg-5q96-8mhm, with a CVE assignment pending. The project rates it as Critical (9.1 on the CVSS scale), and no attacks targeting it have been reported so far. Only deployments that follow the documented OAuth2 setup for the management interface are affected, with both the management and OAuth2 plugins enabled and a client secret configured. What a minted token can do depends on the identity provider, and full administrator access requires a provider that grants the broker's client administrator scopes. The management plugin includes a proxy that forwards token requests from the login flow to the ident...
+- **Source URL:** https://thehackernews.com/2026/11/critical-rabbitmq-oauth2-flaw-could.html
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from the hacker news
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-01
+- **Headline / event:** ThreatBook Kills Open-Source Version of CyberStrikeAI After Hackers Use It to Automate Attacks Nov 30, 2026 Penetration Testing / Artificial Intelligence China-based cybersecurity company ThreatBook, which acquired open-source artificial intelligence (AI) penetration testing platform CyberStrikeAI toward the end of September 2026, said it's immediately discontinuing the tool following its abuse by threat actors. "The platform and related projects have been permanently removed from open source communities such as GitHub," ThreatBook said in a statement. "Users should therefore be vigilant of forks that appear elsewhere and question their safety and reliability." Prior to its removal, the open-source project had over 1,300 forks and 7,400 stars on GitHub . However, other independent forks continue to remain accessible. Described as an AI-native cybersecurity tool, CyberStrikeAI is a Go-based platform that "connects planning, execution, human oversight, evidence, and replay in one auditable workspace." "Use CyberStrikeAI only on systems you own or are explicitly authorized to test," ...
+- **Source URL:** https://thehackernews.com/2026/11/threatbook-kills-open-source-version-of.html
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from the hacker news
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-01
+- **Headline / event:** New Google Authenticator update locks iOS 27 users out of accounts
+- **Source URL:** https://www.bleepingcomputer.com/news/security/google-authenticator-app-crashes-on-ios-blocks-access-to-2fa-codes/
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from bleepingcomputer
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-01
+- **Headline / event:** Turnitin confirms student data exposed in education platform breach
+- **Source URL:** https://www.bleepingcomputer.com/news/security/turnitin-confirms-student-data-exposed-in-education-platform-breach/
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from bleepingcomputer
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-01
+- **Headline / event:** German drugstore dm discloses Bazaarvoice customer data breach
+- **Source URL:** https://www.bleepingcomputer.com/news/security/german-drugstore-dm-discloses-bazaarvoice-customer-data-breach/
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from bleepingcomputer
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-01
+- **Headline / event:** Hackers exploit critical WordPress WP Rocket flaw to breach sites
+- **Source URL:** https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-sites/
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from bleepingcomputer
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-01
+- **Headline / event:** AI agents can cut security corners—and you wouldn’t even notice
+- **Source URL:** https://www.bleepingcomputer.com/news/security/ai-agents-can-cut-security-corners-and-you-wouldnt-even-notice/
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from bleepingcomputer
+- **Status:** DISCOVERED
