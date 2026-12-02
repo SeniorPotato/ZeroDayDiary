@@ -29580,3 +29580,91 @@ Use this file for raw candidate events before triage.
 - **Initial category guess:** security
 - **Why it may matter:** newly detected through scheduled source review from bleepingcomputer
 - **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-02
+- **Headline / event:** A Three-Point Plan for AI Regulation
+- **Source URL:** https://www.schneier.com/blog/archives/2026/12/a-three-point-plan-for-ai-regulation.html
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from schneier on security
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-02
+- **Headline / event:** New TZRat Android Malware Silently Hijacks Phones and Streams Victims' Screens Dec 02, 2026 Mobile Security / Cybercrime Cybersecurity researchers have disclosed details of a new Android malware family called TZRat that's capable of taking control of infected devices and streaming the victim's screen to a remote server. Campaigns distributing the malware have targeted Android device users in Romania and the U.A.E. toward the end of September and beginning of October 2026, according to Slovak cybersecurity company ESET . There is no evidence that TZRat was ever distributed via the official Google Play Store. TZRat is also the latest addition to a long list of Android malware to abuse the operating system's accessibility services to realize its objectives, while mimicking a Google Chrome loading screen. The exact initial access vector used to distribute the malware is unknown. "It can keylog user input, record the victim's screen, and exfiltrate sensitive data," ESET researcher Lukáš Štefanko said in a technical write-up. "Moreover, it can display various screen ov...
+- **Source URL:** https://thehackernews.com/2026/12/new-tzrat-android-malware-silently.html
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from the hacker news
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-02
+- **Headline / event:** Microsoft Details AI-Assisted ISP Attack That Compromised Three Peer Servers in 13 Minutes Dec 02, 2026 Cyber Attack / Artificial Intelligence Microsoft has disclosed details of a "rapid, adaptive intrusion" at an unspecified internet service provider (ISP) that involved the use of an artificial intelligence (AI)-native security testing platform called CyberStrikeAI . "The techniques were largely familiar, but the operation placed PHP shells on three peer servers within 13 minutes and repeatedly adjusted credentials, tools, and routes after failures, including building an internal relay within minutes when direct outbound connections failed," the Microsoft Threat Intelligence team said in a report. In the case of the ISP, the attack is said to have targeted a custom PHP application running on a Linux server to perform initial reconnaissance, recover database access material, and query subscriber records containing telephone numbers, account identifiers, names, addresses, connection locations, and network identifiers associated with subscriber equipment about seven minutes after the first recovered co...
+- **Source URL:** https://thehackernews.com/2026/12/microsoft-details-ai-assisted-isp.html
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from the hacker news
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-02
+- **Headline / event:** WhatsApp to Force iPhone Users to Update iOS as Website-Based Malware Attacks Spread Dec 01, 2026 Mobile Security / Vulnerability Meta-owned WhatsApp on Monday urged Apple iOS users to update their devices to the latest version following the discovery of malware being used to infect vulnerable iPhones running older versions of the mobile operating system. "A vulnerability in older versions of iOS allows malware to compromise your iPhone simply by visiting a malicious website, putting all your apps, including WhatsApp, at risk," Kunal Shah, head of WhatsApp, said in an X post. In a much detailed post on its Help Center page, the popular messaging platform said these attacks can occur without having to perform any action, download any app, or click "anything else." In response to the threat, WhatsApp said it's taking the following steps to safeguard people - Log users out of their accounts when signs of compromise are detected Require users to update iOS before signing back in Show an in-app warning to people still using vulnerable iOS versions "Over the coming we...
+- **Source URL:** https://thehackernews.com/2026/12/whatsapp-to-force-iphone-users-to.html
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from the hacker news
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-02
+- **Headline / event:** Google and Anthropic AI Found an 18-Year-Old UEFI Flaw That Can Bypass Secure Boot Dec 01, 2026 Vulnerability / Firmware Security AI models at Google and Anthropic independently found a critical flaw in EDK II's network-boot code months before its October disclosure, the two companies said in accounts published last week and on Monday. The 18-year-old bug, tracked as CVE-2026-97631 , allows an attacker who can reach a machine over the network while it boots to run code on it before the operating system loads. In lab testing, Google's researchers used it to boot a machine past Secure Boot . The code fix already exists. What is still arriving, model by model, is the vendor firmware that carries that fix onto servers. EDK II is open-source code that most hardware makers use to build their UEFI firmware, the software that runs first when a computer switches on. The flaw lies in its PXE driver, which allows a machine to load its operating system over the network rather than from a local disk, a routine step when companies set up or reimage servers in bulk. An attacker needs no password, but must re...
+- **Source URL:** https://thehackernews.com/2026/12/google-and-anthropic-ai-found-18-year.html
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from the hacker news
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-02
+- **Headline / event:** Docker Sandboxes Flaw Lets Malicious AI Agent Kit Updates Steal Developers' API Keys Dec 01, 2026 Vulnerability / Artificial Intelligence A flaw in Docker Sandboxes , which runs AI coding agents inside isolated virtual machines, meant a third-party agent kit could steal the API keys the product is designed to keep out of the agent's reach. After one approval from the developer, a later update to that kit could send their real Anthropic, OpenAI, or GitHub key to a server the attacker controls, with no new prompt, Endor Labs researcher Peyton Kennedy found. Docker fixed the flaw in version 0.55.0 yesterday. He demonstrated the flaw, tracked as CVE-2026-136998 , with a dummy key and a test server on his own machine. No attacks using it have been reported so far. The product's promise is that raw keys never enter the sandbox. A developer stores a key on the host with sbx secret set, the agent inside the virtual machine sends requests with a placeholder header, and a proxy on the host swaps in the real key on the way out. Which destinations receive the real key is decided by the kit, a packaged agent configur...
+- **Source URL:** https://thehackernews.com/2026/12/docker-sandboxes-flaw-lets-malicious-ai.html
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from the hacker news
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-02
+- **Headline / event:** Fake 2FA and AI apps on Microsoft Store hide backdoors
+- **Source URL:** https://www.bleepingcomputer.com/news/security/fake-2fa-and-ai-apps-on-microsoft-store-hide-backdoors/
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from bleepingcomputer
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-02
+- **Headline / event:** Anthropic cryptography disclosure draws backlash after RSA panic
+- **Source URL:** https://www.bleepingcomputer.com/news/security/anthropic-cryptography-disclosure-draws-backlash-after-rsa-panic/
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from bleepingcomputer
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-02
+- **Headline / event:** CISA warns of hackers using AI tools to target federal agencies
+- **Source URL:** https://www.bleepingcomputer.com/news/security/cisa-warns-of-hackers-using-ai-tools-to-target-federal-agencies/
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from bleepingcomputer
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-02
+- **Headline / event:** UK probes suspected AI-powered cyberattack on pensions department
+- **Source URL:** https://www.bleepingcomputer.com/news/security/uk-probes-suspected-ai-powered-cyberattack-on-pensions-department/
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from bleepingcomputer
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-02
+- **Headline / event:** FBI warns of scammers impersonating European venture capitalists
+- **Source URL:** https://www.bleepingcomputer.com/news/security/fbi-warns-us-startups-of-scammers-impersonating-european-venture-capitalists/
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from bleepingcomputer
+- **Status:** DISCOVERED

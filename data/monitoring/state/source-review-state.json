@@ -740,7 +740,8 @@
       "https://www.schneier.com/blog/archives/2026/11/recent-outages-have-economic-causes.html",
       "https://www.schneier.com/blog/archives/2026/11/friday-squid-blogging-giant-squid-in-newfoundland.html",
       "https://www.schneier.com/blog/archives/2026/11/will-ai-break-cryptography-this-week.html",
-      "https://www.schneier.com/blog/archives/2026/11/reclaiming-ai-for-the-public-good.html"
+      "https://www.schneier.com/blog/archives/2026/11/reclaiming-ai-for-the-public-good.html",
+      "https://www.schneier.com/blog/archives/2026/12/a-three-point-plan-for-ai-regulation.html"
     ],
     "the-hacker-news": [
       "https://thehackernews.com/",
@@ -2425,7 +2426,12 @@
       "https://thehackernews.com/2026/11/easydns-breach-exposes-customer-aws.html",
       "https://thehackernews.com/2026/11/weekly-recap-1password-breach-iphone.html",
       "https://thehackernews.com/2026/11/critical-rabbitmq-oauth2-flaw-could.html",
-      "https://thehackernews.com/2026/11/threatbook-kills-open-source-version-of.html"
+      "https://thehackernews.com/2026/11/threatbook-kills-open-source-version-of.html",
+      "https://thehackernews.com/2026/12/new-tzrat-android-malware-silently.html",
+      "https://thehackernews.com/2026/12/microsoft-details-ai-assisted-isp.html",
+      "https://thehackernews.com/2026/12/whatsapp-to-force-iphone-users-to.html",
+      "https://thehackernews.com/2026/12/google-and-anthropic-ai-found-18-year.html",
+      "https://thehackernews.com/2026/12/docker-sandboxes-flaw-lets-malicious-ai.html"
     ],
     "reddit-security": [
       "https://old.reddit.com/r/security/comments/1rpjcuw/mobile_patrol_paladin_security/",
@@ -3964,7 +3970,12 @@
       "https://www.bleepingcomputer.com/news/security/turnitin-confirms-student-data-exposed-in-education-platform-breach/",
       "https://www.bleepingcomputer.com/news/security/german-drugstore-dm-discloses-bazaarvoice-customer-data-breach/",
       "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-wordpress-wp-rocket-flaw-to-breach-sites/",
-      "https://www.bleepingcomputer.com/news/security/ai-agents-can-cut-security-corners-and-you-wouldnt-even-notice/"
+      "https://www.bleepingcomputer.com/news/security/ai-agents-can-cut-security-corners-and-you-wouldnt-even-notice/",
+      "https://www.bleepingcomputer.com/news/security/fake-2fa-and-ai-apps-on-microsoft-store-hide-backdoors/",
+      "https://www.bleepingcomputer.com/news/security/anthropic-cryptography-disclosure-draws-backlash-after-rsa-panic/",
+      "https://www.bleepingcomputer.com/news/security/cisa-warns-of-hackers-using-ai-tools-to-target-federal-agencies/",
+      "https://www.bleepingcomputer.com/news/security/uk-probes-suspected-ai-powered-cyberattack-on-pensions-department/",
+      "https://www.bleepingcomputer.com/news/security/fbi-warns-us-startups-of-scammers-impersonating-european-venture-capitalists/"
     ]
   }
 }
