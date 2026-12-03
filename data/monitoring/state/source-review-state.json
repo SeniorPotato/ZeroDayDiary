@@ -399,7 +399,8 @@
       "https://www.ftc.gov/news-events/news/press-releases/2026/11/ten-additional-states-join-ftc-lawsuit-alleging-dollar-general-charged-consumers-more-advertised",
       "https://www.ftc.gov/news-events/news/press-releases/2026/11/shein-pay-100-million-over-allegations-deceptive-unfair-practices",
       "https://www.ftc.gov/news-events/news/press-releases/2026/11/ftc-grants-part-denies-part-northrop-grumman-petition-set-aside-order",
-      "https://www.ftc.gov/news-events/news/press-releases/2026/11/ftc-finalizes-order-resolving-antitrust-concerns-stemming-beretta-ruger-stock-purchase-deal"
+      "https://www.ftc.gov/news-events/news/press-releases/2026/11/ftc-finalizes-order-resolving-antitrust-concerns-stemming-beretta-ruger-stock-purchase-deal",
+      "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-releases-annual-report-ethanol-market-concentration"
     ],
     "iso-insights": [
       "https://www.iso.org/contents/news/insights/information%20security/intellectual-property-rights.html",
@@ -502,7 +503,8 @@
       "https://krebsonsecurity.com/2026/11/microsoft-fixes-nearly-1100-security-vulnerabilities/",
       "https://krebsonsecurity.com/2026/11/who-runs-the-ransomware-group-qilin/",
       "https://krebsonsecurity.com/2026/11/attackers-used-optimizely-to-a-b-test-malware-on-top-websites/",
-      "https://krebsonsecurity.com/2026/11/cto-of-ransomwarehelp-indicted-for-wire-fraud/"
+      "https://krebsonsecurity.com/2026/11/cto-of-ransomwarehelp-indicted-for-wire-fraud/",
+      "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/"
     ],
     "schneier-on-security": [
       "https://www.schneier.com/blog/about/",
@@ -741,7 +743,10 @@
       "https://www.schneier.com/blog/archives/2026/11/friday-squid-blogging-giant-squid-in-newfoundland.html",
       "https://www.schneier.com/blog/archives/2026/11/will-ai-break-cryptography-this-week.html",
       "https://www.schneier.com/blog/archives/2026/11/reclaiming-ai-for-the-public-good.html",
-      "https://www.schneier.com/blog/archives/2026/12/a-three-point-plan-for-ai-regulation.html"
+      "https://www.schneier.com/blog/archives/2026/12/a-three-point-plan-for-ai-regulation.html",
+      "https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html",
+      "https://www.schneier.com/blog/archives/2026/12/uk-forced-to-admit-it-served-apple-with-a-secret-decryption-order.html",
+      "https://www.schneier.com/blog/archives/2026/12/location-detection-using-quantum-mechanics.html"
     ],
     "the-hacker-news": [
       "https://thehackernews.com/",
@@ -2431,7 +2436,12 @@
       "https://thehackernews.com/2026/12/microsoft-details-ai-assisted-isp.html",
       "https://thehackernews.com/2026/12/whatsapp-to-force-iphone-users-to.html",
       "https://thehackernews.com/2026/12/google-and-anthropic-ai-found-18-year.html",
-      "https://thehackernews.com/2026/12/docker-sandboxes-flaw-lets-malicious-ai.html"
+      "https://thehackernews.com/2026/12/docker-sandboxes-flaw-lets-malicious-ai.html",
+      "https://thehackernews.com/2026/12/lunex-stealer-targets-european.html",
+      "https://thehackernews.com/2026/12/how-hackers-exploit-mfa-webinar-reveals.html",
+      "https://thehackernews.com/2026/12/patches-take-weeks-heres-what-to-do.html",
+      "https://thehackernews.com/2026/12/critical-vbulletin-flaw-gets-public.html",
+      "https://thehackernews.com/2026/12/perplexity-uncovers-autonomous-ai.html"
     ],
     "reddit-security": [
       "https://old.reddit.com/r/security/comments/1rpjcuw/mobile_patrol_paladin_security/",
@@ -3975,7 +3985,12 @@
       "https://www.bleepingcomputer.com/news/security/anthropic-cryptography-disclosure-draws-backlash-after-rsa-panic/",
       "https://www.bleepingcomputer.com/news/security/cisa-warns-of-hackers-using-ai-tools-to-target-federal-agencies/",
       "https://www.bleepingcomputer.com/news/security/uk-probes-suspected-ai-powered-cyberattack-on-pensions-department/",
-      "https://www.bleepingcomputer.com/news/security/fbi-warns-us-startups-of-scammers-impersonating-european-venture-capitalists/"
+      "https://www.bleepingcomputer.com/news/security/fbi-warns-us-startups-of-scammers-impersonating-european-venture-capitalists/",
+      "https://www.bleepingcomputer.com/news/security/device-code-phishing-campaign-plants-rogue-devices-in-305-entra-tenants/",
+      "https://www.bleepingcomputer.com/news/security/zero-click-attacks-in-microsoft-365-copilot-enabled-data-theft/",
+      "https://www.bleepingcomputer.com/news/security/uk-will-ban-public-sector-orgs-from-paying-ransomware-gangs/",
+      "https://www.bleepingcomputer.com/news/security/how-attackers-are-adapting-clickfix-into-longer-attack-chains/",
+      "https://www.bleepingcomputer.com/news/security/port-of-rotterdam-authority-investigates-data-breach-exposing-employee-info/"
     ]
   }
 }

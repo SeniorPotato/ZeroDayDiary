@@ -29668,3 +29668,123 @@ Use this file for raw candidate events before triage.
 - **Initial category guess:** security
 - **Why it may matter:** newly detected through scheduled source review from bleepingcomputer
 - **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-03
+- **Headline / event:** FTC Releases Annual Report on Ethanol Market Concentration
+- **Source URL:** https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-releases-annual-report-ethanol-market-concentration
+- **Source tier:** Tier 1
+- **Initial category guess:** privacy
+- **Why it may matter:** newly detected through scheduled source review from ftc press releases
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-03
+- **Headline / event:** Lawmakers Probe Data Security at ID Verification Firms
+- **Source URL:** https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from krebs on security
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-03
+- **Headline / event:** NSA Urging Transition to Post-Quantum Cryptography
+- **Source URL:** https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from schneier on security
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-03
+- **Headline / event:** UK Forced to Admit it Served Apple with a Secret Decryption Order
+- **Source URL:** https://www.schneier.com/blog/archives/2026/12/uk-forced-to-admit-it-served-apple-with-a-secret-decryption-order.html
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from schneier on security
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-03
+- **Headline / event:** Location Detection Using Quantum Mechanics
+- **Source URL:** https://www.schneier.com/blog/archives/2026/12/location-detection-using-quantum-mechanics.html
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from schneier on security
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-03
+- **Headline / event:** Lunex Stealer Targets European Hospitality Firms With Fake Google Translate Extension Dec 03, 2026 Browser Security / Malware Cybersecurity researchers have disclosed details of a new delivery chain that has been used to deliver an information stealer and malware-as-a-service (MaaS) platform known as Lunex in attacks targeting the hospitality sector in Europe. "Instead of a bogus MSI installer, the infostealer now arrives as a heavily obfuscated JScript file that unpacks a PowerShell stager, a small loader, a custom-encrypted DLL and, finally, the stealer itself," ThreatDown said in a report shared with The Hacker News. Lunex was previously documented by Ontinue in September 2026, describing it as a MaaS offering delivered via ClickFix-style Cloudflare verification checks. One of the components of the malware is an eponymous stealer, also called Psychedelic Stealer, that has been distributed via compromised Ukrainian websites, according to Arctic Wolf. These fake Cloudflare CAPTCHA checks are used to trick users into running a malicious command that delivers an MSI installer responsible fo...
+- **Source URL:** https://thehackernews.com/2026/12/lunex-stealer-targets-european.html
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from the hacker news
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-03
+- **Headline / event:** How Hackers Exploit MFA: Webinar Reveals Lessons From 6,000 Real-World Attacks Dec 03, 2026 Identity Security / Artificial Intelligence Having multi-factor authentication (MFA) in place doesn't mean your organization is safe from account takeover. Attackers are using AI to create phishing kits, carry out voice phishing attacks, and trick users into giving up access to their accounts. These aren't necessarily new techniques. AI is simply making them faster and easier to scale. Even organizations using phishing-resistant MFA can be vulnerable if weaker authentication methods are still available. Attackers can trick users into switching to a less secure method to gain access. So, how can security teams close these gaps? In an upcoming webinar , Katie Nickels, Director of Okta Threat Intelligence, will share findings from 6,000 real-world social engineering attacks, showing how attackers operate and which security controls can stop them. Here's what you'll learn: How attackers are using AI to scale phishing and social engineering attacks. How MFA downgrade attacks exploit weak authenticat...
+- **Source URL:** https://thehackernews.com/2026/12/how-hackers-exploit-mfa-webinar-reveals.html
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from the hacker news
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-03
+- **Headline / event:** Patches Take Weeks, Here's What to Do Until Then Dec 03, 2026 Vulnerability Management / Security Validation When a new vulnerability comes out, most teams wait for the patch. The problem is that’s usually still weeks away, and exposure starts long before then. Today, that waiting time matters more and more, because attackers are increasingly breaking in through vulnerabilities. Verizon's 2026 Data Breach Investigations Report found that exploiting a vulnerability is now the most common entry point into an organization and is utilized in 31% of breaches. And, alarmingly, the number of vulnerabilities attackers are actually using is also growing. Google’s Threat Intelligence Group counted 141 vulnerabilities exploited in the wild from January to August 2026, already more than the 127 used in all of 2025. Meanwhile, patching is still slow, even for well-resourced teams. In finance and insurance, organizations take an average of 62 days to remediate high and critical vulnerabilities, according to EdgeScan. And Bain's 2026 Technology Report found that a typical attack which used t...
+- **Source URL:** https://thehackernews.com/2026/12/patches-take-weeks-heres-what-to-do.html
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from the hacker news
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-03
+- **Headline / event:** Critical vBulletin Flaw Gets Public Exploit for Unauthenticated Remote Code Execution Dec 03, 2026 Vulnerability / Web Security A proof-of-concept exploit is now public for a critical flaw in vBulletin that allows anyone without an account to run operating system commands on a self-hosted forum server. The flaw, tracked as CVE-2026-137330 and named vBulletin2Shell , was fixed in a November 19 update, and security researcher Duarte Santos published his full analysis on Tuesday. No confirmed attacks using the flaw have been reported. The fix shipped as Patch Level 1 updates for the three supported branches. Install the build that matches the branch you run. Affected Fixed in Versions before 6.2.2 Patch Level 1 6.2.2 Patch Level 1 6.2.3 before its Patch Level 1 6.2.3 Patch Level 1 6.2.4 before its Patch Level 1 6.2.4 Patch Level 1 vBulletin, the company that makes the softwa...
+- **Source URL:** https://thehackernews.com/2026/12/critical-vbulletin-flaw-gets-public.html
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from the hacker news
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-03
+- **Headline / event:** Autonomous AI Hacker Targets Perplexity, Reportedly Breaches Two Other Companies Dec 03, 2026 Artificial Intelligence / Cloud Security Artificial intelligence (AI) company Perplexity has disclosed that its infrastructure was the target of an unsuccessful attack conducted by an autonomous large language model (LLM)-driven agent in late October and early November 2026 with an aim to harvest cloud and AI-service credentials. "In attempting to breach our systems, the malicious agent rotated through disposable accounts and proxies, tested server-side URL fetching endpoints for SSRF, swept object storage and API paths, and attempted privilege escalation," Perplexity said . The intrusion was ultimately unsuccessful, with the attacker failing to gain access to internal services, private customer data, or platform secrets despite two weeks of activity. The incident was first flagged by Perplexity Computer , its agent platform, on November 2, 2026. The suspicious activity involved a "wave of brand-new accounts" that engaged in systematic sweeping of its APIs, sending about 48,000 requests in 13 minute...
+- **Source URL:** https://thehackernews.com/2026/12/perplexity-uncovers-autonomous-ai.html
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from the hacker news
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-03
+- **Headline / event:** Device-code phishing campaign plants rogue devices in 305 Entra tenants
+- **Source URL:** https://www.bleepingcomputer.com/news/security/device-code-phishing-campaign-plants-rogue-devices-in-305-entra-tenants/
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from bleepingcomputer
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-03
+- **Headline / event:** Zero-Click attacks in Microsoft 365 Copilot enabled data theft
+- **Source URL:** https://www.bleepingcomputer.com/news/security/zero-click-attacks-in-microsoft-365-copilot-enabled-data-theft/
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from bleepingcomputer
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-03
+- **Headline / event:** UK announces ransomware payment ban for public sector orgs
+- **Source URL:** https://www.bleepingcomputer.com/news/security/uk-will-ban-public-sector-orgs-from-paying-ransomware-gangs/
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from bleepingcomputer
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-03
+- **Headline / event:** How Attackers Are Adapting ClickFix Into Longer Attack Chains
+- **Source URL:** https://www.bleepingcomputer.com/news/security/how-attackers-are-adapting-clickfix-into-longer-attack-chains/
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from bleepingcomputer
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-03
+- **Headline / event:** Port of Rotterdam Authority discloses data breach after cyberattack
+- **Source URL:** https://www.bleepingcomputer.com/news/security/port-of-rotterdam-authority-investigates-data-breach-exposing-employee-info/
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from bleepingcomputer
+- **Status:** DISCOVERED
