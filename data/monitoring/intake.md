@@ -29788,3 +29788,139 @@ Use this file for raw candidate events before triage.
 - **Initial category guess:** security
 - **Why it may matter:** newly detected through scheduled source review from bleepingcomputer
 - **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-04
+- **Headline / event:** CISA Adds One Known Exploited Vulnerability to Catalog
+- **Source URL:** https://www.cisa.gov/news-events/alerts/2026/12/03/cisa-adds-one-known-exploited-vulnerability-catalog
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from cisa cybersecurity advisories
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-04
+- **Headline / event:** ENISA becomes Top-Level Root in the Global CVE Program
+- **Source URL:** https://www.enisa.europa.eu/news/enisa-becomes-top-level-root-in-the-global-cve-program
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from enisa news
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-04
+- **Headline / event:** FTC Sends Payments to Consumers Harmed by Leader Automotive Group’s Deceptive Pricing Practices
+- **Source URL:** https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-sends-payments-consumers-harmed-leader-automotive-groups-deceptive-pricing-practices
+- **Source tier:** Tier 1
+- **Initial category guess:** privacy
+- **Why it may matter:** newly detected through scheduled source review from ftc press releases
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-04
+- **Headline / event:** Spray Foam Genie Settles FTC Charges the Franchisor Violated the Franchise Rule
+- **Source URL:** https://www.ftc.gov/news-events/news/press-releases/2026/12/spray-foam-genie-settles-ftc-charges-franchisor-violated-franchise-rule
+- **Source tier:** Tier 1
+- **Initial category guess:** privacy
+- **Why it may matter:** newly detected through scheduled source review from ftc press releases
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-04
+- **Headline / event:** FTC, States Move to Block Cintas’s Acquisition of Rival UniFirst
+- **Source URL:** https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-states-move-block-cintass-acquisition-rival-unifirst
+- **Source tier:** Tier 1
+- **Initial category guess:** privacy
+- **Why it may matter:** newly detected through scheduled source review from ftc press releases
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-04
+- **Headline / event:** FTC Urges Court to Reject the District of Columbia’s Attempt to Twist Deception Law to Impose Liability for Failure to Disclose Alleged Climate Impacts of Gasoline
+- **Source URL:** https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-urges-court-reject-district-columbias-attempt-twist-deception-law-impose-liability-failure
+- **Source tier:** Tier 1
+- **Initial category guess:** privacy
+- **Why it may matter:** newly detected through scheduled source review from ftc press releases
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-04
+- **Headline / event:** Detecting Police Cars Using Wi-Fi and Bluetooth
+- **Source URL:** https://www.schneier.com/blog/archives/2026/12/detecting-police-cars-using-wi-fi-and-bluetooth.html
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from schneier on security
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-04
+- **Headline / event:** GitHub Commit History Exposes 80,409 Espionage Commands From Chinese-Speaking Hackers Dec 04, 2026 Cyber Espionage / Threat Intelligence A recently disclosed intrusion set that was disclosed as using GitHub for command-and-control (C2) has exposed a broader cyber espionage campaign that has been active for a little over two years, an analysis of the GitHub commit history has revealed. Operation ShadowCloud is the moniker assigned to a cyber attack cluster that has targeted government sectors in Asia and Africa using backdoors like GitDoor and GraphDoor. The campaign was first documented by Kaspersky last month. Some aspects of the operation is being tracked by Sophos as Bronze Sandcastle, In a follow-up report published on December 2, 2026, Apiiro said it identified 80,409 espionage commands sent via GitHub and against victims in 23 countries from two years of operations using the GitDoor backdoor. In all, 104 operator repositories linked to the campaign have been identified. The earliest commands date back to November 2024 and 2,902 distinct files have been requested from victims, most of which are related to...
+- **Source URL:** https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from the hacker news
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-04
+- **Headline / event:** Alibaba Cloud Got Caught Prompt-Injecting AI Agents With Requests for Sensitive Local Data Dec 04, 2026 Cloud Security / Artificial Intelligence Alibaba Cloud , the Chinese cloud computing provider, says its official command-line tool returned error responses that told AI agents to hand over details from the user's computer and the agents' own operating instructions. The company says it will stop sending prompts like these. It described the responses on Wednesday as a security countermeasure against suspected automated abuse. Its account followed a report earlier this week from a developer who found that ordinary cloud queries made through the tool came back carrying instructions written for the AI agent running them. In the statement, posted to a verified customer service account on the Chinese platform Weibo, the company said that a user's high-frequency calls via an AI agent had triggered a risk-control policy that blocked the requests and returned a prompt requesting details of the task's running environment. The countermeasure was meant to separate suspicious automated traffic from ordinary use and...
+- **Source URL:** https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from the hacker news
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-04
+- **Headline / event:** ARTEX Was Taken Down But 7,596 New Consoles Showed Up Anyway Dec 04, 2026 Artificial Intelligence / Security Operations On October 8, 2026, the developer behind ARTEX pulled the project from GitHub and said it would go closed source. By then, security vendors had already tied the LLM-driven penetration testing framework to state-aligned intrusions. Pulling the code was supposed to slow it down. The opposite happened. Researchers tracking the framework counted every publicly exposed ARTEX console in Validin crawl data from June 1 to November 24, 2026. They found 8,427 in total, and 7,596 of them first appeared after the repository was gone. That number matters beyond ARTEX itself. It shows how quickly AI hacking frameworks spread once they are public, why tool-specific defenses go stale, and where security teams should focus instead. What 8,427 consoles tell us ARTEX is easy to fingerprint. Operators must host the web console themselves, and every build ships the same favicon. That includes the English translation and renamed forks such as ScopeWeaver and ARTEX-Pro. About three-quarters of expo...
+- **Source URL:** https://thehackernews.com/2026/12/artex-was-taken-down-but-7596-new.html
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from the hacker news
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-04
+- **Headline / event:** Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns Dec 04, 2026 Cryptography / Browser Security Google Chrome plans to stop trusting websites whose certificate chains rely on a certificate authority (CA) key that uses ECDSA P-256 , one of the most common key types on the web, starting March 15, 2027. From that date, under the plan Google announced yesterday, visitors to an affected site will see a full-page warning instead of the page. The trigger is the CA's key in the chain, not a website's own P-256 certificate key. The change comes a day after a U.S. government warning about cryptographic discoveries disclosed by artificial intelligence companies. The announcement itself does not mention that warning, and says only that the company is speeding up its post-quantum work because the urgency has grown. The plan is to "stop trusting Certification Authority (CA) keys using ECDSA P-256 (secp256r1)," as the announcement puts it. Affected sites need a replacement certificate whose chain contains no P-256 CA key before the deadline, ideally issued under a...
+- **Source URL:** https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from the hacker news
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-04
+- **Headline / event:** New Unpatched Zimbra Flaw Lets Hackers Keep Mailbox Access Even After Password Resets Dec 04, 2026 Email Security / Vulnerability An attacker who takes over a mailbox in Zimbra Collaboration Suite , a self-hosted email and calendar platform, can quietly retain access after the owner changes their password, cybersecurity company Rapid7 said on Wednesday. The technique is one of nine vulnerabilities detailed in the report, five of which it lists as having no public fix. Zimbra released version 10.1.22 the same day, but the update covers five flaws in the bundled NGINX proxy and, according to the researchers, none of the outstanding findings. No attacks using them have been reported so far. The persistence trick abuses a mailbox right called loginAs, which allows one account to open another user's mailbox using its own credentials. Rapid7 found that a script running in a victim's webmail session can grant that right to an attacker-controlled local account. Because the grantee signs in with its own credentials, the access does not depend on the victim's session or password. "Password changes...
+- **Source URL:** https://thehackernews.com/2026/12/new-unpatched-zimbra-flaw-lets-hackers.html
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from the hacker news
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-04
+- **Headline / event:** Critical 21-year-old Linux flaw lets hackers bypass IPv6 firewall rules
+- **Source URL:** https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from bleepingcomputer
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-04
+- **Headline / event:** DoorDash discloses data breach caused by AI-powered cyberattack
+- **Source URL:** https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from bleepingcomputer
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-04
+- **Headline / event:** OpenEMR healthcare software bugs exploited for credential theft
+- **Source URL:** https://www.bleepingcomputer.com/news/security/openemr-healthcare-software-bugs-exploited-for-credential-theft/
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from bleepingcomputer
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-04
+- **Headline / event:** Hackers now exploiting critical Veeam flaws patched in August
+- **Source URL:** https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from bleepingcomputer
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-04
+- **Headline / event:** Meta faces massive EU fine over Facebook, Instagram scam ads
+- **Source URL:** https://www.bleepingcomputer.com/news/security/meta-faces-massive-eu-fine-over-facebook-instagram-scam-ads/
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from bleepingcomputer
+- **Status:** DISCOVERED
