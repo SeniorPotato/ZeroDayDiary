@@ -29924,3 +29924,99 @@ Use this file for raw candidate events before triage.
 - **Initial category guess:** security
 - **Why it may matter:** newly detected through scheduled source review from bleepingcomputer
 - **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-05
+- **Headline / event:** CISA Adds Three Known Exploited Vulnerabilities to Catalog
+- **Source URL:** https://www.cisa.gov/news-events/alerts/2026/12/04/cisa-adds-three-known-exploited-vulnerabilities-catalog
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from cisa cybersecurity advisories
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-05
+- **Headline / event:** Friday Squid Blogging: Giant Squid in Newfoundland
+- **Source URL:** https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-giant-squid-in-newfoundland-2.html
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from schneier on security
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-05
+- **Headline / event:** Commercial iPhone Spyware UltraMob Went Undetected on Apple's App Store for Six Months Dec 05, 2026 Spyware / Mobile Security A previously unknown Italian spyware vendor named Robco SpA managed to sneak a spyware app into the Apple App Store, where it managed to stay undetected for six months, according to new findings from Italian digital rights group Osservatorio Nessuno. The spyware, dubbed UltraMob , was available on the app marketplace under the name MySupport and targeted iPhone users in Italy. Statistics available on Sensor Tower show that the app was published by a developer named MKV Srls on March 31, 2026, and downloaded fewer than 5,000 times. It's no longer active on the App Store. What makes the framework stand out is not only its cross-platform nature, but also its use of an Apple shortcut as an activation mechanism for the infection. A shortcut, created and shared via the built-in Shortcuts app, refers to a custom automated workflow that chains multiple app actions together so they run with a single tap or voice command. "We attribute UltraMob to Robco SpA, with MKV Srls use...
+- **Source URL:** https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from the hacker news
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-05
+- **Headline / event:** CISA Warns of 3 Critical PingIDM and Azure API Management Flaws Under Active Exploitation Dec 05, 2026 Vulnerability / API Security The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Friday added three flaws impacting Ping Identity PingIDM (formerly ForgeRock Identity Management) and Microsoft Azure API Management to its Known Exploited Vulnerabilities ( KEV ) catalog, giving federal agencies time till December 7, 2026, to patch them. The vulnerabilities are listed below - CVE-2026-80325 (CVSS score: 9.3) - An incorrect permission assignment for a critical resource vulnerability in PingIDM that could allow an authenticated user to use policy object validation to execute arbitrary scripts on the IDM server and gain unauthorized control over the application. CVE-2026-80326 (CVSS score: 9.3) - An improper preservation of permissions vulnerability that could allow a lower privileged user to bypass field-level access controls through managed object copying and allow the user to obtain elevated privileges or gain unauthorized control over the application. CVE-2026-139934 (CVSS score: 9....
+- **Source URL:** https://thehackernews.com/2026/12/cisa-warns-of-3-critical-pingidm-and.html
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from the hacker news
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-05
+- **Headline / event:** Hackers Target Russia and Belarus With EAGERBEE Backdoor Featuring 52-Command Spy Plugin Dec 04, 2026 Malware / Cyber Espionage Cybersecurity researchers have discovered a previously undocumented plugin associated with a backdoor called EAGERBEE that has been put to use in attacks targeting Russian and Belarusian entities since 2024. The plugin, called HiveMind , supports more than 50 commands, according to a detailed technical report published by Kaspersky. The exact initial infection vector remains unknown. EAGERBEE (aka Donnect, HDMan, and Thumtais), first documented in late 2023, is designed to carry out system reconnaissance and deliver next-stage payloads. It also shares overlaps with a backdoor referred to as Cotx used by a China-linked threat actor tracked as IronHusky and TA428 . The use of the backdoor has been linked to multiple China-linked groups like Cluster Alpha or STAC1248 (within Crimson Palace), CoughingDown , Obstinate Mogwai, REF5961 , and Worok . Obstinate Mogwai was previously highlighted by Rostelecom's security division Solar in May 2024, detailing an Asia-based advanced ...
+- **Source URL:** https://thehackernews.com/2026/12/hackers-target-russia-and-belarus-with.html
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from the hacker news
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-05
+- **Headline / event:** U.K. to Ban Hospitals, Schools, and Critical Infrastructure From Paying Ransomware Gangs Dec 04, 2026 Ransomware / Critical Infrastructure The U.K. government has announced plans to bar public sector entities and critical national infrastructure (CNI) providers from paying ransomware gangs in an attempt to tackle cybercrime and cut the financial motive that underpins the scheme. As part of the National Cyber Action Plan due to be announced later this month, hospitals, councils, and schools will be banned from paying ransoms following ransomware attacks. It will also require medium- and large-sized private-sector organizations to report attacks. These entities will be required to report a ransomware attack within 72 hours of discovery, and submit a detailed report after 28 days. Other organizations not covered by the ban should notify the government within 24 hours of making a ransom payment. "The targeted ban will undercut the lucrative business model that fuels the crime, making critical sectors a less attractive target and deterring criminals," the U.K. Cabinet Office said in a press statement. "...
+- **Source URL:** https://thehackernews.com/2026/12/uk-to-ban-hospitals-schools-and.html
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from the hacker news
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-05
+- **Headline / event:** Hackers Target Acronis Backup Plugin for cPanel and WHM in Active Exploitation Campaign Dec 04, 2026 Vulnerability / Cyber Attack The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Thursday added a high-severity security flaw impacting the Acronis Backup plugin for cPanel and WebHost Manager (WHM) and the Acronis Backup extension for Plesk for Linux to its Known Exploited Vulnerabilities ( KEV ) catalog, citing evidence of active exploitation. The vulnerability, CVE-2026-87887 (CVSS score: 7.5), has been described as a case of incorrect authorization leading to sensitive information disclosure. "Acronis Backup plugin for cPanel and WHM and Acronis Backup extension for Plesk contain an incorrect authorization vulnerability that allows for sensitive information disclosure," CISA said. The issue impacts the following products - Acronis Backup plugin for cPanel and WHM (Linux) before build 1.9.3.1031 Acronis Backup extension for Plesk (Linux) before build 1.8.12.659 Customers who are on version 1.9.4 are advised to downgrade to version 1.9.3 to apply the hotfix, while a fi...
+- **Source URL:** https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from the hacker news
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-05
+- **Headline / event:** G.SKILL website hacked to distribute malware in software downloads
+- **Source URL:** https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from bleepingcomputer
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-05
+- **Headline / event:** Critical JetBrains TeamCity flaw exploited to hijack build agents
+- **Source URL:** https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from bleepingcomputer
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-05
+- **Headline / event:** Google Chrome to block ECDSA P-256 CA certs amid cryptography warnings
+- **Source URL:** https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings/
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from bleepingcomputer
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-05
+- **Headline / event:** Vibe hacking: AI lowers the bar for tinkerers and attackers
+- **Source URL:** https://www.bleepingcomputer.com/news/security/vibe-hacking-ai-lowers-the-bar-for-tinkerers-and-attackers/
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from bleepingcomputer
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-05
+- **Headline / event:** Hackers use 820 YouTube videos to spread Roblox-themed
+- **Source URL:** https://www.bleepingcomputer.com/news/security/hackers-use-820-youtube-videos-to-spread-roblox-themed-malware/
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from bleepingcomputer
+- **Status:** DISCOVERED
