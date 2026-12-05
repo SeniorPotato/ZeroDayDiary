@@ -30020,3 +30020,67 @@ Use this file for raw candidate events before triage.
 - **Initial category guess:** security
 - **Why it may matter:** newly detected through scheduled source review from bleepingcomputer
 - **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-05
+- **Headline / event:** OpenAI and Anthropic Confirm Internet Cryptography Weaknesses Found During AI Model Testing Dec 05, 2026 Cryptography / Artificial Intelligence Researchers at OpenAI and Anthropic separately found the cryptography weaknesses behind this week's U.S. government warning, the two companies said today. The flaws, uncovered in recent months during tests of unreleased AI models, sit in some of the cryptography the internet relies on. "The weaknesses are in the underlying mathematics and have always existed," the companies said. According to the statement, the findings leave NIST's post-quantum standards untouched and pose no immediate threat to the public. Those standards are the quantum-resistant replacements the U.S. government is urging organizations to adopt. Both companies are moving their systems to post-quantum cryptography in the first half of 2027, years earlier than planned, with critical systems completing the transition first. They are withholding their methods and exact discovery timelines, restricting access to the findings, and adding safeguards to keep their models from helping build new attac...
+- **Source URL:** https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from the hacker news
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-05
+- **Headline / event:** FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure Dec 05, 2026 Cyber Attack / Artificial Intelligence Hackers are using autonomous artificial intelligence (AI) frameworks to attack government, law enforcement, and critical infrastructure organizations around the world, the U.S. Federal Bureau of Investigation (FBI) warned today. The campaigns have been running since at least October. The tools automate intrusion steps from reconnaissance to data theft, but human attackers still direct them. Much of the warning concerns ARTEX , an open-source AI penetration testing tool that attackers adopted within weeks of its July release. "ARTEX is one example of a broader shift toward SI-driven, largely automated cyberattacks," the bureau said, using its own label for the technology, Super Intelligence (SI). The advisory names no victims and gives no incident count. The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has gone further: earlier this week, the agency said it had responded to incidents involving these frameworks at federal agencies, state and local gover...
+- **Source URL:** https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from the hacker news
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-05
+- **Headline / event:** The State of Cybersecurity in the Age of AI Dec 05, 2026 Security Operations / Enterprise Security Insights and innovations from the companies shaping what comes next Featuring: Cybersecurity is entering a period of rapid change. Cloud environments, interconnected applications, digital assets, and AI systems are expanding the attack surface, while attackers are using more sophisticated methods to exploit identities, vulnerabilities, and gaps in visibility. At the same time, organizations are introducing AI agents capable of accessing data, interacting with systems, and taking action, creating new questions around security, accountability, and control. This report examines how the cybersecurity industry is responding to these changes. From formal verification and identity security to threat detection, security operations, cloud protection, and AI governance, it explores how organizations are strengthening trust, improving visibility, and adapting their defenses. Across these areas, the focus is on connecting security capabilities, making better use of intelligence and automati...
+- **Source URL:** https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from the hacker news
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-05
+- **Headline / event:** Hackers Exploit 10 Veeam and OpenEMR Vulnerabilities in Active Cyberattacks Dec 05, 2026 Cyber Attacks / Vulnerability The Canadian Centre for Cyber Security has warned that two now-patched security flaws impacting the Service Provider Console have come under active exploitation in the wild. The vulnerabilities, which were patched by Veeam in August 2026 in version 9.3.0.35057, are listed below - CVE-2026-58072 (CVSS score: 9.0) - A vulnerability allowing arbitrary file write on the management server, which can lead to remote code execution. CVE-2026-58073 (CVSS score: 9.5) - A vulnerability allowing an unauthenticated attacker to impersonate a managed agent and obtain that agent's credentials. "Open-source reporting indicates that CVE-2026-58072 and CVE-2026-58073 are being exploited in the wild," the Cyber Centre said. There are currently no details on how the two security flaws have been exploited, and if those attacks have been successful. It's worth noting that both the vulnerabilities were added to the E.U. Known Exploited Vulnerabilities (KEV) catalogue on No...
+- **Source URL:** https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from the hacker news
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-05
+- **Headline / event:** Anthropic, OpenAI confirm flaws in cryptography securing the internet
+- **Source URL:** https://www.bleepingcomputer.com/news/security/anthropic-openai-confirm-flaws-in-cryptography-securing-the-internet/
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from bleepingcomputer
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-05
+- **Headline / event:** GL.iNet admits using reverse shells on routers during breach response
+- **Source URL:** https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from bleepingcomputer
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-05
+- **Headline / event:** CTM360: Fake Google Play and App Store pages push casino scams
+- **Source URL:** https://www.bleepingcomputer.com/news/security/ctm360-fake-google-play-and-app-store-pages-push-casino-scams/
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from bleepingcomputer
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-05
+- **Headline / event:** Mixpanel discloses new security breach impacting customers
+- **Source URL:** https://www.bleepingcomputer.com/news/security/mixpanel-discloses-new-security-breach-impacting-customers/
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from bleepingcomputer
+- **Status:** DISCOVERED
