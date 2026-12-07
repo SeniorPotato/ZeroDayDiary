@@ -30108,3 +30108,35 @@ Use this file for raw candidate events before triage.
 - **Initial category guess:** security
 - **Why it may matter:** newly detected through scheduled source review from bleepingcomputer
 - **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-07
+- **Headline / event:** New Microsoft Exchange Zero-Day CVE-2026-145693 Under Active Attack with No Patch Available Dec 07, 2026 Zero-Day / Vulnerability Attackers are exploiting a previously unknown vulnerability in Outlook Web Access , the webmail interface of on-premises Microsoft Exchange Server , Microsoft said on Sunday. A specially crafted email can run malicious JavaScript in the reader's webmail session when it is opened and certain other interaction conditions are met. The flaw, tracked as CVE-2026-145693 (CVSS score: 9.3), affects Exchange Server Subscription Edition at any update level. Exchange Online is not affected. There is no patch yet: the company has re-enabled a temporary protection it first deployed in May and says a permanent update will follow, without giving a date. The attacker does not need an account of their own. The cross-site scripting (XSS) bug fires inside the victim's webmail session, in the browser, not on the Exchange server itself, and script running there can read or send mail as the victim. The vendor's documents do not spell out exactly what interaction is needed beyond opening t...
+- **Source URL:** https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from the hacker news
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-07
+- **Headline / event:** Apache Warns of Critical 9.8-Rated Submarine Vulnerability With No Patch Planned Dec 07, 2026 Vulnerability / Artificial Intelligence Apache has disclosed details of a critical unpatched flaw in Submarine , an end-to-end machine learning platform, that could be exploited to sidestep API access restrictions. The vulnerability, tracked as CVE-2026-129817 , carries a CVSS score of 9.8. It has been described as a case of improper authentication. At a high level, the issue allows authorization rules on the API to be bypassed, thereby allowing a bad actor to perform unauthorized operations. This issue affects all versions of Apache Submarine. Security researcher Gjoko Krstic has been acknowledged for discovering and reporting the flaw. Because the project has been fully retired and moved to the Apache Attic as of July 2024, there are no plans to release a patch to address the vulnerability. Apache Submarine was designed to help data scientists develop, train, manage, and deploy machine learning workloads on Kubernetes and Apache Hadoop YARN. It also supported machine learning frameworks like TensorFlow, PyTor...
+- **Source URL:** https://thehackernews.com/2026/12/apache-warns-of-critical-98-rated.html
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from the hacker news
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-07
+- **Headline / event:** ArtexPot honeypot exploits ARTEX AI flaws to hack back attackers
+- **Source URL:** https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from bleepingcomputer
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-07
+- **Headline / event:** Liberty Mutual investigates data breach after hackers email customers
+- **Source URL:** https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from bleepingcomputer
+- **Status:** DISCOVERED
