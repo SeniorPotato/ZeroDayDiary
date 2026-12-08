@@ -758,7 +758,8 @@
       "https://www.schneier.com/blog/archives/2026/12/location-detection-using-quantum-mechanics.html",
       "https://www.schneier.com/blog/archives/2026/12/detecting-police-cars-using-wi-fi-and-bluetooth.html",
       "https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-giant-squid-in-newfoundland-2.html",
-      "https://www.schneier.com/blog/archives/2026/12/privacy-violations-in-llms.html"
+      "https://www.schneier.com/blog/archives/2026/12/privacy-violations-in-llms.html",
+      "https://www.schneier.com/blog/archives/2026/12/what-apple-knows-about-its-users.html"
     ],
     "the-hacker-news": [
       "https://thehackernews.com/",
@@ -2474,7 +2475,12 @@
       "https://thehackernews.com/2026/12/weekly-recap-exchange-0-day-iphone.html",
       "https://thehackernews.com/2026/12/the-detection-gap-ai-driven-attackers.html",
       "https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html",
-      "https://thehackernews.com/2026/12/polands-pm-says-nso-group-had-full.html"
+      "https://thehackernews.com/2026/12/polands-pm-says-nso-group-had-full.html",
+      "https://thehackernews.com/2026/12/531-websites-try-to-trick-ai-coding.html",
+      "https://thehackernews.com/2026/12/fortra-revokes-all-current-cobalt.html",
+      "https://thehackernews.com/2026/12/cloud-infra-provider-latitude-shuts.html",
+      "https://thehackernews.com/2026/12/5-ai-attacks-of-2026-what-to-test-on.html",
+      "https://thehackernews.com/2026/12/linux-issues-2300-cve-notices-in-2.html"
     ],
     "reddit-security": [
       "https://old.reddit.com/r/security/comments/1rpjcuw/mobile_patrol_paladin_security/",
@@ -4047,7 +4053,12 @@
       "https://www.bleepingcomputer.com/news/security/hackers-flood-github-with-fake-windows-apps-in-clickfix-attacks/",
       "https://www.bleepingcomputer.com/news/security/hackers-exploit-nvidia-driver-flaws-in-nhn-cloud-hypervisor-breach/",
       "https://www.bleepingcomputer.com/news/security/lg-energy-solution-cyberattack-disrupts-global-production/",
-      "https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/"
+      "https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/",
+      "https://www.bleepingcomputer.com/news/security/teamviewer-urges-customers-to-patch-max-severity-rce-chain/",
+      "https://www.bleepingcomputer.com/news/security/anthropic-blocks-ai-assisted-cryptanalysis-amid-fears-of-ecc-weakness/",
+      "https://www.bleepingcomputer.com/news/security/ai-assisted-hackers-stole-auth-secrets-in-apereo-cas-attacks/",
+      "https://www.bleepingcomputer.com/news/security/agco-cyberattack-disrupts-manufacturing-delays-customer-orders/",
+      "https://www.bleepingcomputer.com/news/security/extendthemes-supply-chain-attack-creates-rogue-wordpress-admins/"
     ]
   }
 }
