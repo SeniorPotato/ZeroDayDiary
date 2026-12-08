@@ -158,7 +158,8 @@
       "https://www.cisa.gov/news-events/alerts/2026/11/30/cisa-adds-two-known-exploited-vulnerabilities-catalog",
       "https://www.cisa.gov/news-events/alerts/2026/11/30/defending-against-malicious-use-agentic-offensive-frameworks",
       "https://www.cisa.gov/news-events/alerts/2026/12/03/cisa-adds-one-known-exploited-vulnerability-catalog",
-      "https://www.cisa.gov/news-events/alerts/2026/12/04/cisa-adds-three-known-exploited-vulnerabilities-catalog"
+      "https://www.cisa.gov/news-events/alerts/2026/12/04/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+      "https://www.cisa.gov/news-events/alerts/2026/12/07/cisa-adds-one-known-exploited-vulnerability-catalog"
     ],
     "ico-news": [],
     "edpb-news": [
@@ -231,7 +232,8 @@
       "https://www.enisa.europa.eu/news/joint-statement-on-critical-php-vulnerabilities",
       "https://www.enisa.europa.eu/news/joint-statement-on-cyber-incidents-in-refrigeration-systems-across-the-eu",
       "https://www.enisa.europa.eu/news/enisa-reveals-the-state-of-cybersecurity-in-the-union",
-      "https://www.enisa.europa.eu/news/enisa-becomes-top-level-root-in-the-global-cve-program"
+      "https://www.enisa.europa.eu/news/enisa-becomes-top-level-root-in-the-global-cve-program",
+      "https://www.enisa.europa.eu/news/impact-of-ai-on-post-quantum-cryptography"
     ],
     "ncsc-news": [],
     "ftc-press": [
@@ -755,7 +757,8 @@
       "https://www.schneier.com/blog/archives/2026/12/uk-forced-to-admit-it-served-apple-with-a-secret-decryption-order.html",
       "https://www.schneier.com/blog/archives/2026/12/location-detection-using-quantum-mechanics.html",
       "https://www.schneier.com/blog/archives/2026/12/detecting-police-cars-using-wi-fi-and-bluetooth.html",
-      "https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-giant-squid-in-newfoundland-2.html"
+      "https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-giant-squid-in-newfoundland-2.html",
+      "https://www.schneier.com/blog/archives/2026/12/privacy-violations-in-llms.html"
     ],
     "the-hacker-news": [
       "https://thehackernews.com/",
@@ -2466,7 +2469,12 @@
       "https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html",
       "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html",
       "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html",
-      "https://thehackernews.com/2026/12/apache-warns-of-critical-98-rated.html"
+      "https://thehackernews.com/2026/12/apache-warns-of-critical-98-rated.html",
+      "https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html",
+      "https://thehackernews.com/2026/12/weekly-recap-exchange-0-day-iphone.html",
+      "https://thehackernews.com/2026/12/the-detection-gap-ai-driven-attackers.html",
+      "https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html",
+      "https://thehackernews.com/2026/12/polands-pm-says-nso-group-had-full.html"
     ],
     "reddit-security": [
       "https://old.reddit.com/r/security/comments/1rpjcuw/mobile_patrol_paladin_security/",
@@ -4034,7 +4042,12 @@
       "https://www.bleepingcomputer.com/news/security/principal-financial-group-cyberattack-forces-systems-offline/",
       "https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/",
       "https://www.bleepingcomputer.com/news/security/artexpot-honeypot-exploits-artex-ai-flaws-to-hack-back-attackers/",
-      "https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/"
+      "https://www.bleepingcomputer.com/news/security/liberty-mutual-investigates-data-breach-after-hackers-email-customers/",
+      "https://www.bleepingcomputer.com/news/security/aarp-takes-systems-offline-over-ai-related-security-concerns/",
+      "https://www.bleepingcomputer.com/news/security/hackers-flood-github-with-fake-windows-apps-in-clickfix-attacks/",
+      "https://www.bleepingcomputer.com/news/security/hackers-exploit-nvidia-driver-flaws-in-nhn-cloud-hypervisor-breach/",
+      "https://www.bleepingcomputer.com/news/security/lg-energy-solution-cyberattack-disrupts-global-production/",
+      "https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/"
     ]
   }
 }

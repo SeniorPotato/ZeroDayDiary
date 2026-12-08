@@ -30140,3 +30140,107 @@ Use this file for raw candidate events before triage.
 - **Initial category guess:** security
 - **Why it may matter:** newly detected through scheduled source review from bleepingcomputer
 - **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-08
+- **Headline / event:** CISA Adds One Known Exploited Vulnerability to Catalog
+- **Source URL:** https://www.cisa.gov/news-events/alerts/2026/12/07/cisa-adds-one-known-exploited-vulnerability-catalog
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from cisa cybersecurity advisories
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-08
+- **Headline / event:** Impact of AI on Post Quantum Cryptography
+- **Source URL:** https://www.enisa.europa.eu/news/impact-of-ai-on-post-quantum-cryptography
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from enisa news
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-08
+- **Headline / event:** Privacy Violations in LLMs
+- **Source URL:** https://www.schneier.com/blog/archives/2026/12/privacy-violations-in-llms.html
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from schneier on security
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-08
+- **Headline / event:** AI-Assisted Hacker Breaches Apereo CAS Servers, Steals About 9,000 MFA Secrets Dec 07, 2026 Cyber Attacks / Artificial Intelligence An unknown threat actor has been observed leveraging a large language model (LLM)-assisted workflow to target three different entities, with each attack "faster and more technically complex than the last." According to CrowdStrike Counter Adversary Operations (CAO), the "human guided agentic attack" took place between October 4 and 9, 2026, and involved the attacker compromising the Apereo Central Authentication Service ( CAS ), an open-source single sign-on (SSO) solution widely used in enterprise environments. "The threat actor adapted to each environment in real time and executed at machine speed," the cybersecurity company said in a technical report published today. "By the third intrusion, against a load-balanced three-node cluster, the threat actor reverse-engineered a proprietary encryption class in under six minutes using only tools already present on the host. This is largely due to the attacker leveraging a human-guided LLM agent to ...
+- **Source URL:** https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from the hacker news
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-08
+- **Headline / event:** ⚡ Recap: Exchange 0-Day, iPhone Exploit Kits, AI-Powered Attacks, Fake MCP Servers and More Dec 07, 2026 Cybersecurity News / Hacking How much can go wrong while you're doing everything you're supposed to? Reading your work email, installing a tool with good reviews, visiting a familiar website, or paying for a newspaper subscription. All fairly boring activities. All feature in this week's security news. What's worth paying attention to is how little some of these attacks need from the victim. Even the software we use to get work done can turn against us through an automatic update. And while attackers are getting better at putting AI to work, researchers are using it to find weaknesses in the very things we've spent years teaching people to trust, including encryption. Some of the problems below are already being exploited. Others are still being understood. A few might change what we consider safe in the first place. Here's what happened. ⚡ Threat of the Week New Microsoft Exchange 0-Day Under Attack — A critical Microsoft Exchange Server spoofing vulnerability (CVE-2026-145693, C...
+- **Source URL:** https://thehackernews.com/2026/12/weekly-recap-exchange-0-day-iphone.html
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from the hacker news
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-08
+- **Headline / event:** The Detection Gap AI-driven Attackers Are Exploiting—And How to Close It Dec 07, 2026 Threat Detection / Artificial Intelligence Attackers using AI only have to change one thing to beat a single-stage detection. An AI SOC is only as effective as the detections that feed it. When those detections focus on isolated indicators, attackers can change tactics mid-intrusion, move low and slow, or distribute activity across alerts that nobody has time to review. Detection needs to account for how these behaviors relate, across multiple methods, systems, and time. For teams that already run an AI SOC, the question is which approaches can provide that broader view. Why single-stage detections fail against AI-driven attacks A single-stage detection triggers on one atomic indicator, such as a file hash or a known-bad domain. It doesn’t have a view of what happened before or after the event. These simple detections are easy to build and deploy, but also easy for an attacker to evade. Because the rule is limited to a specific indicator or behavior, it may catch one part of an intrusion while allowing the attacker to c...
+- **Source URL:** https://thehackernews.com/2026/12/the-detection-gap-ai-driven-attackers.html
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from the hacker news
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-08
+- **Headline / event:** TeamViewer Warns of Critical CVSS 10.0 Flaw That Could Allow Remote Code Execution Dec 07, 2026 Vulnerability / Network Security TeamViewer on Monday released security updates for all supported platforms, including a fix for a critical vulnerability chain that could allow an attacker to execute code over a network. The vulnerability, tracked as CVE-2026-125690 , carries a CVSS score of 10.0, indicating maximum severity. "Successful exploitation could allow an attacker to execute code on affected devices over a network. We strongly urge all users to update to the latest version immediately," TeamViewer said in an advisory. Additional technical details of the flaw, which was reported through its bug bounty program by an independent researcher on December 4, 2026, have been withheld as of writing, with the company planning to publish them once customers have applied the updates. TeamViewer also noted that there is no evidence the issue has been exploited in the wild. It impacts the following products - TeamViewer Remote TeamViewer Tensor TeamViewer ONE As a precautionary measure, th...
+- **Source URL:** https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from the hacker news
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-08
+- **Headline / event:** Poland’s PM Says NSO Group Had Full Access to Data Gathered Through Pegasus Spyware Dec 07, 2026 Surveillance / Privacy Polish Prime Minister Donald Tusk last week disclosed that NSO Group, the Israeli company behind the Pegasus spyware , had complete access to private data the former governing party of the country gathered from spying on political opponents, including himself and his family. "Poland was ruled for years by an organized criminal group," Tusk wrote in an X post, referring to the Law and Justice (PiS) party and former national prosecutor Bogdan Święczkowski. "The findings of the prosecutor's office and the investigative committee into Pegasus confirm the worst suspicions about the role of the PiS government and Święczkowski in wiretapping the opposition, including me, my family and my lawyer," Tusk added. "The Israeli owner of the Pegasus system had full access to the information collected in this way by Kaczyński's services." The development is significant, not least because NSO Group has long refuted allegations that it has access to int...
+- **Source URL:** https://thehackernews.com/2026/12/polands-pm-says-nso-group-had-full.html
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from the hacker news
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-08
+- **Headline / event:** AARP takes systems offline over AI-related security concerns
+- **Source URL:** https://www.bleepingcomputer.com/news/security/aarp-takes-systems-offline-over-ai-related-security-concerns/
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from bleepingcomputer
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-08
+- **Headline / event:** Hackers flood GitHub with fake Windows apps to spread infostealers
+- **Source URL:** https://www.bleepingcomputer.com/news/security/hackers-flood-github-with-fake-windows-apps-in-clickfix-attacks/
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from bleepingcomputer
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-08
+- **Headline / event:** Hackers exploit NVIDIA driver flaws in NHN Cloud hypervisor breach
+- **Source URL:** https://www.bleepingcomputer.com/news/security/hackers-exploit-nvidia-driver-flaws-in-nhn-cloud-hypervisor-breach/
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from bleepingcomputer
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-08
+- **Headline / event:** LG Energy Solution cyberattack disrupts global production
+- **Source URL:** https://www.bleepingcomputer.com/news/security/lg-energy-solution-cyberattack-disrupts-global-production/
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from bleepingcomputer
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-08
+- **Headline / event:** HashiCorp GitHub breach exposes keys used to publish software
+- **Source URL:** https://www.bleepingcomputer.com/news/security/hashicorp-github-breach-exposes-keys-used-to-publish-software/
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from bleepingcomputer
+- **Status:** DISCOVERED
