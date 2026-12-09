@@ -513,7 +513,8 @@
       "https://krebsonsecurity.com/2026/11/who-runs-the-ransomware-group-qilin/",
       "https://krebsonsecurity.com/2026/11/attackers-used-optimizely-to-a-b-test-malware-on-top-websites/",
       "https://krebsonsecurity.com/2026/11/cto-of-ransomwarehelp-indicted-for-wire-fraud/",
-      "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/"
+      "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/",
+      "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/"
     ],
     "schneier-on-security": [
       "https://www.schneier.com/blog/about/",
@@ -2480,7 +2481,12 @@
       "https://thehackernews.com/2026/12/fortra-revokes-all-current-cobalt.html",
       "https://thehackernews.com/2026/12/cloud-infra-provider-latitude-shuts.html",
       "https://thehackernews.com/2026/12/5-ai-attacks-of-2026-what-to-test-on.html",
-      "https://thehackernews.com/2026/12/linux-issues-2300-cve-notices-in-2.html"
+      "https://thehackernews.com/2026/12/linux-issues-2300-cve-notices-in-2.html",
+      "https://thehackernews.com/2026/12/the-top-5-predictions-for-ai.html",
+      "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-draws.html",
+      "https://thehackernews.com/2026/12/hackers-poison-wordpress-plugin.html",
+      "https://thehackernews.com/2026/12/iis2bleed-researchers-turn-75-rated.html",
+      "https://thehackernews.com/2026/12/critical-microsoft-aspnet-flaw-enables.html"
     ],
     "reddit-security": [
       "https://old.reddit.com/r/security/comments/1rpjcuw/mobile_patrol_paladin_security/",
@@ -4058,7 +4064,11 @@
       "https://www.bleepingcomputer.com/news/security/anthropic-blocks-ai-assisted-cryptanalysis-amid-fears-of-ecc-weakness/",
       "https://www.bleepingcomputer.com/news/security/ai-assisted-hackers-stole-auth-secrets-in-apereo-cas-attacks/",
       "https://www.bleepingcomputer.com/news/security/agco-cyberattack-disrupts-manufacturing-delays-customer-orders/",
-      "https://www.bleepingcomputer.com/news/security/extendthemes-supply-chain-attack-creates-rogue-wordpress-admins/"
+      "https://www.bleepingcomputer.com/news/security/extendthemes-supply-chain-attack-creates-rogue-wordpress-admins/",
+      "https://www.bleepingcomputer.com/news/security/emperador-ransomware-uses-new-systemkiller-tool-to-disable-security/",
+      "https://www.bleepingcomputer.com/news/security/ivanti-warns-of-max-severity-itsm-remote-code-execution-flaw/",
+      "https://www.bleepingcomputer.com/news/security/nemesiis-flaw-exposes-microsoft-iis-servers-to-zero-click-attacks/",
+      "https://www.bleepingcomputer.com/news/security/sap-patches-max-severity-flaws-in-commerce-cloud-api-gateway/"
     ]
   }
 }

@@ -30332,3 +30332,83 @@ Use this file for raw candidate events before triage.
 - **Initial category guess:** security
 - **Why it may matter:** newly detected through scheduled source review from bleepingcomputer
 - **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-09
+- **Headline / event:** Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day
+- **Source URL:** https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from krebs on security
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-09
+- **Headline / event:** The Top 5 Predictions for AI Penetration Testing in 2027 Dec 09, 2026 AI Penetration Testing For most of the past decade, enterprises could treat penetration testing as an annual checkpoint because their infrastructure changed slowly enough for a once-a-year snapshot to stay roughly accurate. That is no longer true. As the gap between discovery and exploitation narrows to three days or less, that mismatch shows why security teams need greater validation capabilities and continual vigilance to prioritize exploitable issues and secure their environments. 1. Exploitability replaces vulnerability counts at the board level AI has already accelerated vulnerability discovery. And scanners repurposed as AI-powered offensive security will keep producing more findings than any team can fix. That volume is exactly what makes them a poor proxy for risk. Exploitable vulnerabilities are often complex, where a misconfigured identity role leads to a management console that leads to a datastore, and no single CVSS score captures that path. Boards will increasingly as...
+- **Source URL:** https://thehackernews.com/2026/12/the-top-5-predictions-for-ai.html
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from the hacker news
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-09
+- **Headline / event:** Critical ASP.NET NemesIIS Flaw Draws Exploitation Attempts Just Hours After Disclosure Dec 09, 2026 A newly patched critical security flaw impacting classic ASP.NET is already witnessing active exploitation efforts in the wild, less than 24 hours of public disclosure. The vulnerability in question is CVE-2026-142748 (CVSS score: 9.8), a case of unauthenticated remote code execution affecting Microsoft Internet Information Services (IIS) servers that have ASP.NET enabled. .NET 5+ and .NET Core are not impacted. As reported by The Hacker News, the vulnerability has been codenamed NemesIIS by Searchlight Cyber, which discovered and reported the flaw using OpenAI's Daybreak⁠ artificial intelligence (AI) models. It was patched by Microsoft as part of its Patch Tuesday updates for December 2026. "An unauthenticated attacker could send a specially crafted request to an affected ASP.NET application running on .NET Framework that allows runtime compilation," Microsoft said . "Successful exploitation could allow the attacker to execute code with the permissions of...
+- **Source URL:** https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-draws.html
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from the hacker news
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-09
+- **Headline / event:** Hackers Poison WordPress Plugin Notification Feeds to Plant Hidden Admin Accounts Dec 09, 2026 Supply Chain Security / Vulnerability Cybersecurity researchers have disclosed details of a software supply chain attack targeting the ExtendThemes ecosystem by poisoning the notification feeds associated with eight WordPress plugins to run malicious JavaScript and create rogue administrator accounts. "The attackers did not modify plugin source code on WordPress.org. Instead, the threat actors poisoned the remote notification feeds that ExtendThemes plugins use to display promotional notices in the WordPress dashboard," Wordfence security researcher Alex Thomas said. When the malicious notice is displayed, it can be used to run arbitrary JavaScript code in the browser of any logged-in user who opens wp-admin, and then abuse the administrator access to create additional administrator accounts, install a fake plugin, and create a second, hidden administrator account, and then send the new credentials to a command-and-control (C2) server. The following WordPress plugins are affected - Kubio AI Page Buil...
+- **Source URL:** https://thehackernews.com/2026/12/hackers-poison-wordpress-plugin.html
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from the hacker news
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-09
+- **Headline / event:** IIS2Bleed: Researchers Turn 7.5-Rated Windows Flaw Into Unauthenticated RCE on IIS Servers Dec 09, 2026 Vulnerability / Web Security A flaw in HTTP.sys , the Windows driver that answers web requests for IIS, can leak a server's memory to anyone who can reach it over the network. Researchers at the security companies HWG Sababa and Equixly demonstrated in a lab that the leak can expose an ASP.NET application's cryptographic keys, allowing an attacker to run commands without logging in. Microsoft fixed the flaw , tracked as CVE-2026-145705 , in yesterday's security updates . The company rates it 7.5 out of 10, as an information leak, and recorded no known attacks at release. The researchers call the flaw IIS2Bleed and rate their full attack chain on IIS 9.8 as critical. The bug sits in how the driver builds replies when a client asks for several ranges of one file over HTTP/2 or HTTP/3. When one range cannot be served, the team found, the driver drops it but keeps the old count, and the reply gains an extra part read from memory past the end of the file. On IIS, that memory belongs to the worker...
+- **Source URL:** https://thehackernews.com/2026/12/iis2bleed-researchers-turn-75-rated.html
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from the hacker news
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-09
+- **Headline / event:** Microsoft Patches Critical ASP.NET Flaw (9.8) Enabling Unauthenticated RCE via One HTTP Request Dec 09, 2026 Vulnerability / Windows Security A critical vulnerability in classic ASP.NET , the web framework that runs on the .NET Framework, allows attackers to run code without logging in on unpatched Internet Information Services (IIS) servers that have ASP.NET enabled. Microsoft fixed the flaw, tracked as CVE-2026-142748 and called NemesIIS , in yesterday's monthly security updates. The researchers have since published full technical details and a working exploit. The flaw carries a severity score of 9.8 out of 10 and was discovered by a researcher at the security company Searchlight Cyber , who worked with models from OpenAI . The two firms reported it together last Wednesday, six days before the fix. The affected versions are .NET Framework 3.5 and 4.6.2 through 4.8.1, in combinations Microsoft lists across Windows Server 2016 through 2025 and a range of Windows 10 and 11 releases. ASP.NET Core and .NET 5 or later are unaffected, and third-party applications built on classic ASP.NET can also be exposed. The re...
+- **Source URL:** https://thehackernews.com/2026/12/critical-microsoft-aspnet-flaw-enables.html
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from the hacker news
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-09
+- **Headline / event:** Emperador ransomware uses new SystemKiller tool to disable security
+- **Source URL:** https://www.bleepingcomputer.com/news/security/emperador-ransomware-uses-new-systemkiller-tool-to-disable-security/
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from bleepingcomputer
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-09
+- **Headline / event:** Ivanti warns of max-severity ITSM remote code execution flaw
+- **Source URL:** https://www.bleepingcomputer.com/news/security/ivanti-warns-of-max-severity-itsm-remote-code-execution-flaw/
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from bleepingcomputer
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-09
+- **Headline / event:** NemesIIS flaw exposes Microsoft IIS servers to zero-click attacks
+- **Source URL:** https://www.bleepingcomputer.com/news/security/nemesiis-flaw-exposes-microsoft-iis-servers-to-zero-click-attacks/
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from bleepingcomputer
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-09
+- **Headline / event:** SAP patches max severity flaws in Commerce Cloud, API Gateway
+- **Source URL:** https://www.bleepingcomputer.com/news/security/sap-patches-max-severity-flaws-in-commerce-cloud-api-gateway/
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from bleepingcomputer
+- **Status:** DISCOVERED
