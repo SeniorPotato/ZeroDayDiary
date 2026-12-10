@@ -30412,3 +30412,107 @@ Use this file for raw candidate events before triage.
 - **Initial category guess:** security
 - **Why it may matter:** newly detected through scheduled source review from bleepingcomputer
 - **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-10
+- **Headline / event:** CISA Adds Six Known Exploited Vulnerabilities to Catalog
+- **Source URL:** https://www.cisa.gov/news-events/alerts/2026/12/09/cisa-adds-six-known-exploited-vulnerabilities-catalog
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from cisa cybersecurity advisories
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-10
+- **Headline / event:** FTC Order Will Help Preserve Competition in Markets for Retina Specialists
+- **Source URL:** https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-order-will-help-preserve-competition-markets-retina-specialists
+- **Source tier:** Tier 1
+- **Initial category guess:** privacy
+- **Why it may matter:** newly detected through scheduled source review from ftc press releases
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-10
+- **Headline / event:** AI’s Cryptography Breakthroughs Present a Danger—and an Opportunity
+- **Source URL:** https://www.schneier.com/blog/archives/2026/12/ais-cryptography-breakthroughs-present-a-danger-and-an-opportunity.html
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from schneier on security
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-10
+- **Headline / event:** Russia-Linked Caspian Raven Hackers Target 36 Entities in Cyber Espionage Campaign Dec 09, 2026 Cyber Espionage / Phishing Cybersecurity researchers have disclosed details of a cyber espionage campaign targeting energy, defense, government, and aviation organizations across Central Asia and the Caucasus. The activity, tracked by Check Point Research (CPR) under the moniker Caspian Raven , is assessed to be a Russian state-aligned operation targeting Kazakhstan, Uzbekistan, Armenia, Azerbaijan, Georgia, and Türkiye. The threat actor was first identified in October 2026. "Caspian Raven uses reverse SSH tunnels to gain interactive remote access to targeted machines and later deploys Cloudflare Tunnel (cloudflared) on Windows to maintain that access," Check Point said in a report published today. "The actor also scans internal networks for SMB [Server Message Block] services." It's believed that the end goal of the sustained cyber espionage effort is to collect email from Microsoft Exchange mailboxes, while likely relying on compromised email accounts to send additional phishin...
+- **Source URL:** https://thehackernews.com/2026/12/russia-linked-caspian-raven-hackers.html
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from the hacker news
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-10
+- **Headline / event:** 26-Year-Old glibc Flaw Could Let Local Attackers Escalate Privileges on Ubuntu and Debian Dec 09, 2026 Linux / Vulnerability A flaw in the GNU C Library (glibc) that has existed since November 2000 could allow a local attacker to gain elevated privileges through setuid programs, the library's maintainers disclosed yesterday. glibc ships with major Linux distributions, and fixed packages are already out for Ubuntu and Debian. Tracked as CVE-2026-136270 (CVSS score: 7.8), the issue affects glibc versions 2.2 through 2.44. The library fails to remove the OUTPUT_CHARSET environment variable from the environment passed to programs that Linux runs in secure-execution mode (AT_SECURE). Setuid binaries are the familiar example: they run with their owner's privileges instead of the user's. To exploit the flaw, an attacker must already have access to the machine, control a program's environment, and be able to run standard setuid programs. Because the flaw is in glibc itself, distributions built on a different C library, such as Alpine Linux with musl, are not affected unless they also instal...
+- **Source URL:** https://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from the hacker news
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-10
+- **Headline / event:** New TURNTAG Malware Alters Alarm and Safety Settings on Internet-Exposed Rockwell PLCs Dec 09, 2026 Operational Technology / Critical Infrastructure Cybersecurity researchers have disclosed details of the tenth Industrial Control Systems (ICS)-focused malware that has been used to target internet-exposed Rockwell Automation programmable logic controllers (PLCs) at water, wastewater, oil and gas, and manufacturing sites at scale. The malware has been codenamed TURNTAG by Dragos, which attributed the artifact to a threat group it calls Struvite . The hacking group is assessed to be engaged in disruptive operations against internet-exposed operational technology (OT) and ICS devices since March 2026. It's worth noting that the group shares overlaps with Cyber Aveng3rs (aka Bauxite), a pro-Iranian hacktivist persona linked to destructive and defacement operations globally. "TURNTAG uses native industrial protocol functions to modify controller configurations and process values without exploiting vulnerabilities," Dragos said, adding the group "wipes or alters controller program files, locks out operators, o...
+- **Source URL:** https://thehackernews.com/2026/12/new-turntag-malware-alters-alarm-and.html
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from the hacker news
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-10
+- **Headline / event:** Researchers Chain Four gVisor Flaws to Escape Container Sandbox and Gain Host Root Dec 09, 2026 Four vulnerabilities in gVisor , the open-source sandbox created by Google to run untrusted code, let a malicious container image break out and run code as root on the host machine, researchers at the vulnerability discovery platform Xint said yesterday. The escape worked in gVisor's default configuration, and the last fix was shipped last week. Operators who run untrusted containers on gVisor should move to release-20261130.0 or later, the researchers say. They have also reported a way around one of the earlier fixes, and that second report was still under review as of yesterday. Rather than let a container talk to the host's Linux kernel, gVisor puts its own application kernel, called the Sentry, in the way. The Sentry intercepts the container's system calls and handles them in userspace, never passing one through to the host. The design targets code an operator cannot trust, from customer workloads on shared infrastructure to code that AI agents write and run. T...
+- **Source URL:** https://thehackernews.com/2026/12/researchers-chain-four-gvisor-flaws-to.html
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from the hacker news
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-10
+- **Headline / event:** Microsoft Patches Record 1,329 Security Flaws as Hackers Actively Exploit Two of Them Dec 09, 2026 Windows Security / Vulnerability Microsoft closed out 2026 with fixes for a record 1,329 security flaws in its products, including two vulnerabilities that have been flagged as publicly known at the time of the release. Of these vulnerabilities, 811 security flaws have been addressed in Windows, 220 in Office, 104 in SQL Server, 78 in Developer Tools, and 43 in SharePoint Server. In addition, the updates also address 197 non-Microsoft vulnerabilities, bringing the total number of flaws to 1,526. More than 560 vulnerabilities are privilege escalation flaws, followed by 390 remote code execution flaws and 220 information disclosure flaws. Two of the flaws, details of which are already public, have come under active exploitation - CVE-2026-139934 (CVSS score: 9.8) - An incorrect authorization vulnerability in Azure API Management that allows an unauthorized attacker to elevate privileges over a network. CVE-2026-145693 (CVSS score: 9.3) - An improper neutralization of input during web page generation (i....
+- **Source URL:** https://thehackernews.com/2026/12/microsoft-patches-record-1329-security.html
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from the hacker news
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-10
+- **Headline / event:** HashiCorp confirms Terraform cloud breach, suspends services
+- **Source URL:** https://www.bleepingcomputer.com/news/security/hashicorp-confirms-terraform-cloud-breach-suspends-services/
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from bleepingcomputer
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-10
+- **Headline / event:** Bare metal host Latitude.sh breach led to customer server hacks
+- **Source URL:** https://www.bleepingcomputer.com/news/security/bare-metal-host-latitudesh-breach-led-to-customer-server-hacks/
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from bleepingcomputer
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-10
+- **Headline / event:** ClickFix attacks install OpenCode AI agent to steal victim’s data
+- **Source URL:** https://www.bleepingcomputer.com/news/security/clickfix-attacks-install-opencode-ai-agent-to-steal-victims-data/
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from bleepingcomputer
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-10
+- **Headline / event:** Windows IIS2Bleed flaw lets hackers steal ASP.NET keys, gain RCE
+- **Source URL:** https://www.bleepingcomputer.com/news/security/windows-iis2bleed-flaw-lets-hackers-steal-aspnet-keys-gain-rce/
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from bleepingcomputer
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-10
+- **Headline / event:** What Social Engineering Attacks in 2026 Taught Us About Identity Security
+- **Source URL:** https://www.bleepingcomputer.com/news/security/what-social-engineering-attacks-in-2026-taught-us-about-identity-security/
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from bleepingcomputer
+- **Status:** DISCOVERED
