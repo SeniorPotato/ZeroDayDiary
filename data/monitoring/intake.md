@@ -30516,3 +30516,115 @@ Use this file for raw candidate events before triage.
 - **Initial category guess:** security
 - **Why it may matter:** newly detected through scheduled source review from bleepingcomputer
 - **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-11
+- **Headline / event:** CISA Adds Four Known Exploited Vulnerabilities to Catalog
+- **Source URL:** https://www.cisa.gov/news-events/alerts/2026/12/10/cisa-adds-four-known-exploited-vulnerabilities-catalog
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from cisa cybersecurity advisories
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-11
+- **Headline / event:** Critical Vulnerability Impacting ASP.NET and .NET Framework Requires Immediate Patching
+- **Source URL:** https://www.cisa.gov/news-events/alerts/2026/12/10/critical-vulnerability-impacting-aspnet-and-net-framework-requires-immediate-patching
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from cisa cybersecurity advisories
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-11
+- **Headline / event:** FTC, States Take Action Against Rocket Money Over Deceptive Savings Claims and Hard-to-Cancel Subscriptions
+- **Source URL:** https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-states-take-action-against-rocket-money-over-deceptive-savings-claims-hard-cancel-subscriptions
+- **Source tier:** Tier 1
+- **Initial category guess:** privacy
+- **Why it may matter:** newly detected through scheduled source review from ftc press releases
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-11
+- **Headline / event:** Character.ai Wants to Sell Its Personal Data
+- **Source URL:** https://www.schneier.com/blog/archives/2026/12/character-ai-wants-to-sell-its-personal-data.html
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from schneier on security
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-11
+- **Headline / event:** Microsoft Issues Emergency Patch for Another Actively Exploited IIS RCE Vulnerability Dec 11, 2026 Microsoft has released an out-of-band security update for a critical vulnerability affecting Internet Information Services (IIS) that has been exploited in the wild. The vulnerability, CVE-2026-105519 (CVSS score: 8.1), is a case of remote code execution arising from improper resolution of path equivalence. "Successful exploitation requires an affected application to use ASP.NET Forms authentication and configuration-based access restrictions on a protected endpoint," Microsoft said in an advisory. "These administrator-controlled settings are not present in every deployment." The Windows makers said an unauthenticated attacker could exploit this vulnerability without user interaction by sending a specially crafted network request to an affected IIS application. This, in turn, could result in the following impacts based on the application's configuration - Bypass application access restrictions Expose sensitive information Provide access to pr...
+- **Source URL:** https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from the hacker news
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-11
+- **Headline / event:** Critical Fortinet Flaw Allowing Unauthenticated Code Execution Under Active Exploitation Dec 10, 2026 Network Security / Vulnerability A critical vulnerability impacting Fortinet FortiManager and FortiAnalyzer has come under active exploitation in the wild, the company has disclosed. Tracked as CVE-2026-147577 (CVSS score: 9.6), the flaw refers to a case of authentication bypass in the administrative interface. "An improper authentication [CWE-287] vulnerability in FortiManager and FortiAnalyzer may allow an unauthenticated attacker to execute unauthorized code or commands via crafted HTTP or HTTPS requests," Fortinet said . Fortinet said the vulnerability has been exploited in the wild, with the attacks originating from the following IP addresses - 166.88.100[.]226 13.193.195[.]208 96.126.191[.]254 107.149.105[.]246 An indicator of compromise associated with the activity is the presence of a file named "/tmp/a_auth_keys.bak," which Fortinet said can be checked by running the command: "diagnose system filesystem list tmp" The shortcoming affects the following ver...
+- **Source URL:** https://thehackernews.com/2026/12/critical-fortinet-flaw-allowing.html
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from the hacker news
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-11
+- **Headline / event:** Palo Alto Networks Warns of Exploited PAN-OS SAML Flaw That Can Disrupt Firewalls Dec 10, 2026 Network Security / Vulnerability Palo Alto Networks has disclosed details of a critical security flaw in PAN-OS software that has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-0342 (CVSS score: 8.3), has been described as an improper signature validation flaw. "An improper validation vulnerability in the SAML authentication feature of Palo Alto Networks PAN-OS software allows an unauthenticated user to cause a denial of service (DoS) by sending a specially crafted SAML response or to make unauthorized requests from the firewall to internal services," the company said in an advisory. "Repeated attempts to trigger this issue cause the firewall to reboot and enter maintenance mode." The issue is applicable to PAN-OS software on PA-Series and VM-Series firewalls and on Panorama (virtual and M-Series) that have any SAML Authentication Profile configured and active on the device. Cloud NGFW is not affected by the vulnerability. The following versions are i...
+- **Source URL:** https://thehackernews.com/2026/12/palo-alto-networks-warns-of-exploited.html
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from the hacker news
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-11
+- **Headline / event:** ThreatsDay: NVIDIA Zero-Click RCE, Linux Backdoor Returns, Antivirus-Killing Driver + 18 More Stories Dec 10, 2026 Hacking News / Cybersecurity How much of a cyber attack can happen without anything looking out of place? Quite a bit, judging by this week's stories. Even a genuine website, a routine software update, or a tool meant to stop malware can end up helping the wrong people. There’s also a strange gap between what attackers are already doing with AI and what researchers are still trying to understand about it. Meanwhile, some security flaws are making the whole business of breaking into computers needlessly easy. A few stories this week might change what you consider safe in the first place. They're worth a closer look.
+- **Source URL:** https://thehackernews.com/2026/12/threatsday-nvidia-zero-click-rce-linux.html
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from the hacker news
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-11
+- **Headline / event:** Python Library With 238 Million Monthly Downloads Has Unpatched Code Execution Flaws Dec 10, 2026 Software Security / Vulnerability Unpatched flaws in orjson , a widely used JSON library for Python, can let attackers run their own code and change what applications read from the JSON they parse, the security firm Trail of Bits and OpenAI said today. The attacks work when an application serializes or parses data that an attacker can influence, and both teams demonstrated them in testing. No fixed orjson release exists, and the researchers recommend moving to another JSON library. In one demonstration, a validly signed login token (a JWT) was read as a non-administrator's token in Python's standard json module and as an administrator's token in orjson. The attacker has to control the name of one field inside the token and hold a valid token for it. The signature is not broken or forged. The researchers traced that behavior to a cache orjson keeps for keys it has deserialized, which uses a weak hash and persists across operations. One request can overwrite cached keys so that a later, unrelated req...
+- **Source URL:** https://thehackernews.com/2026/12/python-library-with-238-million-monthly.html
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from the hacker news
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-11
+- **Headline / event:** Microsoft releases emergency patch for new IIS zero-day exploited in attacks
+- **Source URL:** https://www.bleepingcomputer.com/news/security/microsoft-releases-emergency-patch-for-new-iis-zero-day-exploited-in-attacks/
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from bleepingcomputer
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-11
+- **Headline / event:** Critical NemesIIS Microsoft flaw now widely exploited in attacks
+- **Source URL:** https://www.bleepingcomputer.com/news/security/critical-nemesiis-microsoft-flaw-now-widely-exploited-in-attacks/
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from bleepingcomputer
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-11
+- **Headline / event:** ShinyHunters FBI breach exposed sensitive data of at least 100,000 people
+- **Source URL:** https://www.bleepingcomputer.com/news/security/shinyhunters-fbi-breach-exposed-sensitive-data-of-at-least-100-000-people/
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from bleepingcomputer
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-11
+- **Headline / event:** Fortinet warns of critical FortiManager flaw exploited in attacks
+- **Source URL:** https://www.bleepingcomputer.com/news/security/fortinet-warns-of-critical-fortimanager-flaw-exploited-in-attacks/
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from bleepingcomputer
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-11
+- **Headline / event:** Exposed ransomware server reveals 238 compromised FortiGate firewalls
+- **Source URL:** https://www.bleepingcomputer.com/news/security/exposed-ransomware-server-reveals-238-compromised-fortigate-firewalls/
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from bleepingcomputer
+- **Status:** DISCOVERED

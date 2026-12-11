@@ -160,7 +160,9 @@
       "https://www.cisa.gov/news-events/alerts/2026/12/03/cisa-adds-one-known-exploited-vulnerability-catalog",
       "https://www.cisa.gov/news-events/alerts/2026/12/04/cisa-adds-three-known-exploited-vulnerabilities-catalog",
       "https://www.cisa.gov/news-events/alerts/2026/12/07/cisa-adds-one-known-exploited-vulnerability-catalog",
-      "https://www.cisa.gov/news-events/alerts/2026/12/09/cisa-adds-six-known-exploited-vulnerabilities-catalog"
+      "https://www.cisa.gov/news-events/alerts/2026/12/09/cisa-adds-six-known-exploited-vulnerabilities-catalog",
+      "https://www.cisa.gov/news-events/alerts/2026/12/10/cisa-adds-four-known-exploited-vulnerabilities-catalog",
+      "https://www.cisa.gov/news-events/alerts/2026/12/10/critical-vulnerability-impacting-aspnet-and-net-framework-requires-immediate-patching"
     ],
     "ico-news": [],
     "edpb-news": [
@@ -411,7 +413,8 @@
       "https://www.ftc.gov/news-events/news/press-releases/2026/12/spray-foam-genie-settles-ftc-charges-franchisor-violated-franchise-rule",
       "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-states-move-block-cintass-acquisition-rival-unifirst",
       "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-urges-court-reject-district-columbias-attempt-twist-deception-law-impose-liability-failure",
-      "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-order-will-help-preserve-competition-markets-retina-specialists"
+      "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-order-will-help-preserve-competition-markets-retina-specialists",
+      "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-states-take-action-against-rocket-money-over-deceptive-savings-claims-hard-cancel-subscriptions"
     ],
     "iso-insights": [
       "https://www.iso.org/contents/news/insights/information%20security/intellectual-property-rights.html",
@@ -763,7 +766,8 @@
       "https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-giant-squid-in-newfoundland-2.html",
       "https://www.schneier.com/blog/archives/2026/12/privacy-violations-in-llms.html",
       "https://www.schneier.com/blog/archives/2026/12/what-apple-knows-about-its-users.html",
-      "https://www.schneier.com/blog/archives/2026/12/ais-cryptography-breakthroughs-present-a-danger-and-an-opportunity.html"
+      "https://www.schneier.com/blog/archives/2026/12/ais-cryptography-breakthroughs-present-a-danger-and-an-opportunity.html",
+      "https://www.schneier.com/blog/archives/2026/12/character-ai-wants-to-sell-its-personal-data.html"
     ],
     "the-hacker-news": [
       "https://thehackernews.com/",
@@ -2494,7 +2498,12 @@
       "https://thehackernews.com/2026/12/26-year-old-glibc-flaw-could-let-local.html",
       "https://thehackernews.com/2026/12/new-turntag-malware-alters-alarm-and.html",
       "https://thehackernews.com/2026/12/researchers-chain-four-gvisor-flaws-to.html",
-      "https://thehackernews.com/2026/12/microsoft-patches-record-1329-security.html"
+      "https://thehackernews.com/2026/12/microsoft-patches-record-1329-security.html",
+      "https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html",
+      "https://thehackernews.com/2026/12/critical-fortinet-flaw-allowing.html",
+      "https://thehackernews.com/2026/12/palo-alto-networks-warns-of-exploited.html",
+      "https://thehackernews.com/2026/12/threatsday-nvidia-zero-click-rce-linux.html",
+      "https://thehackernews.com/2026/12/python-library-with-238-million-monthly.html"
     ],
     "reddit-security": [
       "https://old.reddit.com/r/security/comments/1rpjcuw/mobile_patrol_paladin_security/",
@@ -4081,7 +4090,12 @@
       "https://www.bleepingcomputer.com/news/security/bare-metal-host-latitudesh-breach-led-to-customer-server-hacks/",
       "https://www.bleepingcomputer.com/news/security/clickfix-attacks-install-opencode-ai-agent-to-steal-victims-data/",
       "https://www.bleepingcomputer.com/news/security/windows-iis2bleed-flaw-lets-hackers-steal-aspnet-keys-gain-rce/",
-      "https://www.bleepingcomputer.com/news/security/what-social-engineering-attacks-in-2026-taught-us-about-identity-security/"
+      "https://www.bleepingcomputer.com/news/security/what-social-engineering-attacks-in-2026-taught-us-about-identity-security/",
+      "https://www.bleepingcomputer.com/news/security/microsoft-releases-emergency-patch-for-new-iis-zero-day-exploited-in-attacks/",
+      "https://www.bleepingcomputer.com/news/security/critical-nemesiis-microsoft-flaw-now-widely-exploited-in-attacks/",
+      "https://www.bleepingcomputer.com/news/security/shinyhunters-fbi-breach-exposed-sensitive-data-of-at-least-100-000-people/",
+      "https://www.bleepingcomputer.com/news/security/fortinet-warns-of-critical-fortimanager-flaw-exploited-in-attacks/",
+      "https://www.bleepingcomputer.com/news/security/exposed-ransomware-server-reveals-238-compromised-fortigate-firewalls/"
     ]
   }
 }
