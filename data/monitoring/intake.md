@@ -30628,3 +30628,123 @@ Use this file for raw candidate events before triage.
 - **Initial category guess:** security
 - **Why it may matter:** newly detected through scheduled source review from bleepingcomputer
 - **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-12
+- **Headline / event:** CISA Adds One Known Exploited Vulnerability to Catalog
+- **Source URL:** https://www.cisa.gov/news-events/alerts/2026/12/11/cisa-adds-one-known-exploited-vulnerability-catalog
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from cisa cybersecurity advisories
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-12
+- **Headline / event:** Critical Vulnerabilities Impacting ASP.NET and .NET Framework Require Immediate Patching
+- **Source URL:** https://www.cisa.gov/news-events/alerts/2026/12/10/critical-vulnerabilities-impacting-aspnet-and-net-framework-require-immediate-patching
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from cisa cybersecurity advisories
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-12
+- **Headline / event:** Sanctioned Exchange Cryptomus Rebrands, Embraces Botnet Model
+- **Source URL:** https://krebsonsecurity.com/2026/12/sanctioned-exchange-cryptomus-rebrands-embraces-botnet-model/
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from krebs on security
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-12
+- **Headline / event:** Friday Squid Blogging: Giant Squid Photo from Antarctic Ocean
+- **Source URL:** https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-giant-squid-photo-from-antarctic-ocean.html
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from schneier on security
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-12
+- **Headline / event:** Stealing Cryptocurrency Using Look-Alike Addresses
+- **Source URL:** https://www.schneier.com/blog/archives/2026/12/stealing-cryptocurrency-using-look-alike-addresses.html
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from schneier on security
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-12
+- **Headline / event:** Hackers Exploit Critical Vite Flaw to Deploy Havoc via Shellcode Hidden in Battery Chemistry Data Dec 11, 2026 Vulnerability / Windows Security Threat actors have been observed exploiting a critical security flaw in Vite , a frontend build tool and development server, to deliver a Rust-based shellcode loader designed to deploy the Havoc command-and-control (C2) framework on compromised hosts. The vulnerability in question is CVE-2026-140097 (CVSS score: 9.1), an improper escaping vulnerability in Vite that could be exploited to achieve arbitrary file reads and remote code execution by sending an HTTP request to a dev server. A fix for the security hole was released by Vite last month. "Attackers abused virtual-module injection to stage a steganographic Rust loader hiding shellcode inside battery chemistry data tables," Palo Alto Networks Unit 42 said in an X post. According to the network security company, attack chains have been found to target exposed Vite dev servers as an entry point to execute arbitrary operating system commands. Upon successful exploitation, the unknown attackers behind the activity...
+- **Source URL:** https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from the hacker news
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-12
+- **Headline / event:** Hackers Begin Probing Microsoft IIS2Bleed Flaw as NemesIIS Attacks Hit Over 3,200 Servers Dec 11, 2026 Vulnerability / Windows Security Threat actors have been observed probing for a newly patched Microsoft HTTP.sys vulnerability called IIS2Bleed , according to Previdian . The threat intelligence firm said it detected activity targeting CVE-2026-145705 (CVSS score: 7.5) against its decoy honeypots. The vulnerability is a high-severity out-of-bounds read in the Windows HTTP.sys driver that could be exploited to leak the contents of web.config, including its machineKey, which an attacker can use to run commands on the server. It was patched by Microsoft as part of its December 2026 Patch Tuesday updates. As of writing, Previdian has recorded 61 exploitation attempts from seven unique IP addresses located in China, Germany, Finland, India, South Korea, Switzerland, and the U.S. "The requests are consistent with scanning for the vulnerability, which can expose sensitive server memory to unauthenticated attackers," Ryan Dewhurst said in a statement shared with The Hacker News. "Under certain IIS co...
+- **Source URL:** https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from the hacker news
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-12
+- **Headline / event:** Inside Pentera Apps: How an AI Agent Reasons Through an Attack Dec 11, 2026 Application Security / Vulnerability Everything looked right. A television was listed at $599.99, the shopping cart showed the correct price, and checkout worked the way it should. But an AI agent testing the retail site challenged whether checkout would accept a different price supplied by the customer. It placed an order for 1 cent, and the store confirmed it. The investigation was part of a 202-minute assessment by Pentera Apps, Pentera's agentic web app pentesting solution. What comes next traces each step of the agent's reasoning, from learning how checkout was supposed to work to proving that it didn't, and shows what engineering received to reproduce the attack and confirm the fix. Define what the agents can test An assessment starts with the application's URL and accounts for the user roles to be tested. Those accounts determine which functions the agents can reach and which permission boundaries they can probe. The scope also sets which actions testing may take and how any changes it mak...
+- **Source URL:** https://thehackernews.com/2026/12/inside-pentera-apps-how-ai-agent.html
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from the hacker news
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-12
+- **Headline / event:** GitHub Confirms Enterprise Customer Data Exposure in Breach of About 4,300 Internal Repositories Dec 11, 2026 Data Breach / Software Security The May supply chain attack on GitHub exposed information that some of its enterprise customers had supplied to the company. The theft is now put at about 4,300 internal repositories, around 500 more than first reported. Affected customers were notified yesterday, when the Microsoft-owned developer platform published the findings of its completed review. That information sat in the company's own repositories, not in customer accounts. "No data hosted within customer enterprises, organizations, or repositories was impacted," it said in the update. The exposed data is mainly operational and administrative, covering account setup, support, platform administration and configuration. Some records include names and business contact details. The company describes the amount as limited and has not said how many customers are affected. Notices went to each affected organization's designated security contact. An organization that was not contacted had no customer in...
+- **Source URL:** https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from the hacker news
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-12
+- **Headline / event:** SharePoint 0-Day Exploited 2 Months Pre-Patch, NetScaler Hit With Firmware-Resistant Bootkit Dec 11, 2026 Vulnerability / Cyber Espionage A security flaw impacting Microsoft SharePoint Server was exploited as a zero-day by a suspected China-nexus cyber espionage cluster dubbed Plume Castle (formerly UNC6851) two months before it was patched by Microsoft. That's according to new findings from Google Threat Intelligence Group (GTIG) and Mandiant, which attributed the group to multiple months-long intrusions targeting telecommunications, aerospace, and other organizations in North America and Europe. The activity shares overlaps with a threat actor that Microsoft tracks as Storm-2562. "In addition to exploiting a zero-day vulnerability, Plume Castle's campaigns are highly persistent; standard patching or rebooting alone will not evict the threat actor once access is established," the tech giant's threat intelligence and incident response teams said in a report shared with The Hacker News. "The stealthy tradecraft, long-term access, and theft of data including intellectual property from se...
+- **Source URL:** https://thehackernews.com/2026/12/sharepoint-0-day-exploited-2-months-pre.html
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from the hacker news
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-12
+- **Headline / event:** Ryanair data breach at payment provider impacts 500,000 passengers
+- **Source URL:** https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from bleepingcomputer
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-12
+- **Headline / event:** New TurnTag ICS malware changed settings in attacks on water utilities
+- **Source URL:** https://www.bleepingcomputer.com/news/security/new-turntag-ics-malware-changed-settings-in-attacks-on-water-utilities/
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from bleepingcomputer
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-12
+- **Headline / event:** Czech government shuts down IT systems to contain cyberattack
+- **Source URL:** https://www.bleepingcomputer.com/news/security/czech-government-shuts-down-it-systems-to-contain-cyberattack/
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from bleepingcomputer
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-12
+- **Headline / event:** Unpatched critical orjson Python library flaws allow code execution
+- **Source URL:** https://www.bleepingcomputer.com/news/security/unpatched-critical-orjson-python-library-flaws-allow-code-execution/
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from bleepingcomputer
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-12
+- **Headline / event:** FL Studio tells users 'please update' to fix code execution flaw
+- **Source URL:** https://www.bleepingcomputer.com/news/security/fl-studio-tells-users-please-update-to-fix-code-execution-flaw/
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from bleepingcomputer
+- **Status:** DISCOVERED
