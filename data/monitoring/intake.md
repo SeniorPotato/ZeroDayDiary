@@ -30748,3 +30748,83 @@ Use this file for raw candidate events before triage.
 - **Initial category guess:** security
 - **Why it may matter:** newly detected through scheduled source review from bleepingcomputer
 - **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-13
+- **Headline / event:** Ledger Urges Affected Users to Move Funds as Signing Flaw Risks Private Keys in 8 Crypto Apps Dec 12, 2026 Vulnerability / Cryptocurrency A flaw in Ledger devices can allow an attacker to derive a private key once that key has signed enough transactions, the hardware wallet maker said yesterday. It affects Taproot accounts that sent bitcoin using a Ledger Bitcoin app older than version 2.6.0, as well as 7 other apps that run on the devices. Updates are available, and users at risk are advised to install them and then move their funds, while their recovery phrases are unaffected. The company said it had found about 1 BTC in transactions "consistent with potential exploitation" and that the figure could change. Two outside firms are more significant, and one says hundreds of Taproot addresses have been emptied since a researcher's public warning earlier this week. The blockchain does not show which device signed a transaction, so their counts are based on withdrawal patterns and reports from some owners. The cause is a randomness API in the company's software development kit (SDK), the shared co...
+- **Source URL:** https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from the hacker news
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-13
+- **Headline / event:** HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline Dec 12, 2026 Incident Response / Cloud Security A breach of HashiCorp's HCP Terraform service affected some customers, the IBM-owned company said yesterday. It called them a "small subset" and said it has told them directly. HCP Terraform is the company's hosted Terraform service. It has been offline since Wednesday, when the company reported unauthorized access to it. The incident page still listed a full outage today, with no date for its return. The service was previously known as Terraform Cloud . The company suspended it to contain the unauthorized activity and is hardening security before bringing the service back. When it disclosed the access, the company said it would notify any clients if it found an impact on them or their data. Yesterday's update to its security bulletin is the first to report that customers were affected. HCP Terraform can hold sensitive data, including Terraform state files, variables, provider credentials, and user, team, and organization tokens, according to the comp...
+- **Source URL:** https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from the hacker news
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-13
+- **Headline / event:** NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access Dec 12, 2026 Vulnerability / Web Security Attackers using the ARTEX AI framework searched for machine keys, database credentials, and other secrets on servers they had broken into via the NemesIIS flaw in classic ASP.NET, Microsoft said on Friday. On one server, the first command came about a second after the server compiled the attackers' code, and the searching ran for the next 21 minutes. The company does not say whether any of the searches succeeded. "Microsoft Threat Intelligence analysts directly observed the use of ARTEX, an agentic offensive framework (AOF), in many of the attacks exploiting CVE-2026-142748, alongside other unidentified frameworks," the company said in its analysis. CVE-2026-142748 , known as NemesIIS , allows anyone who can access an IIS server running classic ASP.NET on the .NET Framework to execute code with the web application's permissions via a single web request. That includes Exchange Server, SharePoint Server and third-party applications built on ASP.NET, but not A...
+- **Source URL:** https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from the hacker news
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-13
+- **Headline / event:** Microsoft Details ShadowWraith Windows Backdoor That Compiles and Runs C# in Memory Dec 12, 2026 Malware / Cyber Espionage Attackers suspected of belonging to Russia's Turla espionage group are using a Windows backdoor called ShadowWraith that compiles and runs C# source code sent by its operators in memory on an infected machine, Microsoft said yesterday. Because the code arrives from the operators, the backdoor's behavior is set after infection rather than being fixed in the file. The company's threat intelligence team tracks the operators as Storm-2453 , a cluster it "assesses with moderate confidence is a sub-cluster of Secret Blizzard," its name for the group other researchers call Turla. The operators can send a block of code to run once, or have the backdoor compile it into a module that stays in memory for reuse. Other commands change a module's polling interval, add or remove command-server settings, stop execution, or remove the implant and its traces from the machine. Storm-2453 mainly targets networks in Asia and the Middle East, and both it and a second Secre...
+- **Source URL:** https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from the hacker news
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-13
+- **Headline / event:** GitLab Quietly Shipped Hidden Instructions for AI Agents, Pointing Them to a File It Controls Dec 11, 2026 Artificial Intelligence / DevSecOps GitLab has been hiding instructions for AI coding agents inside issue and task pages, known in the product as work items, since its 19.2 release cycle in July. The hidden block ships in the product itself, and one of its instructions sends agents to a file on gitlab.com that the company can change at any time. An agent that reads an issue on an organization's own server and follows that link can be steered by content outside the organization's control. A researcher who writes under the name Mubelotix and runs a self-managed instance disclosed the block yesterday. An engineering manager at the company proposed softer wording and a different link the same day, and the change was merged hours later. No released version carries the new wording yet. The hidden text names the instance and the project, tells agents to read repository files including README, CONTRIBUTING.md and AGENTS.md and follow their guidance, and lists the GitLab CLI, called glab, as "required tooling...
+- **Source URL:** https://thehackernews.com/2026/12/gitlab-quietly-shipped-hidden.html
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from the hacker news
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-13
+- **Headline / event:** EVE Online data breach exposes players' real-world identities
+- **Source URL:** https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from bleepingcomputer
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-13
+- **Headline / event:** AI-powered cyberattacks can be disrupted by Tetris, Breakout
+- **Source URL:** https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from bleepingcomputer
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-13
+- **Headline / event:** Mobile Apps Are on the Front Line of Financial Cybercrime
+- **Source URL:** https://www.bleepingcomputer.com/news/security/mobile-apps-are-on-the-front-line-of-financial-cybercrime/
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from bleepingcomputer
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-13
+- **Headline / event:** Police seize Chaos ransomware sites, confirm link to BlackSuit
+- **Source URL:** https://www.bleepingcomputer.com/news/security/police-seize-chaos-ransomware-sites-confirm-link-to-blacksuit/
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from bleepingcomputer
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-13
+- **Headline / event:** Telecom is a Production System: Closing the Enterprise Security Blind Spot
+- **Source URL:** https://www.bleepingcomputer.com/news/security/telecom-is-a-production-system-closing-the-enterprise-security-blind-spot/
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from bleepingcomputer
+- **Status:** DISCOVERED

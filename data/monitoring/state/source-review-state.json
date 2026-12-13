@@ -2513,7 +2513,12 @@
       "https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html",
       "https://thehackernews.com/2026/12/inside-pentera-apps-how-ai-agent.html",
       "https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html",
-      "https://thehackernews.com/2026/12/sharepoint-0-day-exploited-2-months-pre.html"
+      "https://thehackernews.com/2026/12/sharepoint-0-day-exploited-2-months-pre.html",
+      "https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html",
+      "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html",
+      "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html",
+      "https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html",
+      "https://thehackernews.com/2026/12/gitlab-quietly-shipped-hidden.html"
     ],
     "reddit-security": [
       "https://old.reddit.com/r/security/comments/1rpjcuw/mobile_patrol_paladin_security/",
@@ -4110,7 +4115,12 @@
       "https://www.bleepingcomputer.com/news/security/new-turntag-ics-malware-changed-settings-in-attacks-on-water-utilities/",
       "https://www.bleepingcomputer.com/news/security/czech-government-shuts-down-it-systems-to-contain-cyberattack/",
       "https://www.bleepingcomputer.com/news/security/unpatched-critical-orjson-python-library-flaws-allow-code-execution/",
-      "https://www.bleepingcomputer.com/news/security/fl-studio-tells-users-please-update-to-fix-code-execution-flaw/"
+      "https://www.bleepingcomputer.com/news/security/fl-studio-tells-users-please-update-to-fix-code-execution-flaw/",
+      "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/",
+      "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/",
+      "https://www.bleepingcomputer.com/news/security/mobile-apps-are-on-the-front-line-of-financial-cybercrime/",
+      "https://www.bleepingcomputer.com/news/security/police-seize-chaos-ransomware-sites-confirm-link-to-blacksuit/",
+      "https://www.bleepingcomputer.com/news/security/telecom-is-a-production-system-closing-the-enterprise-security-blind-spot/"
     ]
   }
 }
