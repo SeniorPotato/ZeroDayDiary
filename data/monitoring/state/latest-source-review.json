@@ -1,104 +1,44 @@
 {
-  "generatedAt": "2026-12-13T04:31:34.315Z",
-  "packetPath": "data/monitoring/review-packets/2026-12-13T043134Z.md",
+  "generatedAt": "2026-12-14T03:47:45.573Z",
+  "packetPath": "data/monitoring/review-packets/2026-12-14T034745Z.md",
   "candidates": [
     {
-      "discovered": "2026-12-13",
-      "title": "Ledger Urges Affected Users to Move Funds as Signing Flaw Risks Private Keys in 8 Crypto Apps Dec 12, 2026 Vulnerability / Cryptocurrency A flaw in Ledger devices can allow an attacker to derive a private key once that key has signed enough transactions, the hardware wallet maker said yesterday. It affects Taproot accounts that sent bitcoin using a Ledger Bitcoin app older than version 2.6.0, as well as 7 other apps that run on the devices. Updates are available, and users at risk are advised to install them and then move their funds, while their recovery phrases are unaffected. The company said it had found about 1 BTC in transactions \"consistent with potential exploitation\" and that the figure could change. Two outside firms are more significant, and one says hundreds of Taproot addresses have been emptied since a researcher's public warning earlier this week. The blockchain does not show which device signed a transaction, so their counts are based on withdrawal patterns and reports from some owners. The cause is a randomness API in the company's software development kit (SDK), the shared co...",
-      "link": "https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html",
+      "discovered": "2026-12-14",
+      "title": "China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200 Dec 13, 2026 Cyber Espionage / Windows Security A China-nexus threat actor has been observed leveraging lures related to the August 2026 Nepal-Tibet floods to target Tibetan organizations with an aim to deliver the Sliver implant. The targeted spear-phishing campaigns have been attributed to a cyber espionage group that Volexity tracks as StormBamboo (formerly StormCloud), which overlaps with clusters known as Bronze Highland, Daggerfly, and Evasive Panda. Although it was first publicly documented in 2020, the threat actor is assessed to be operational since at least 2012, specifically focusing on individuals, government, and NGO entities in Asia, and Africa, including China, Tibet, Hong Kong, Macao, Myanmar, the Philippines, Taiwan, Vietnam, India, and Malaysia. In one of the campaigns, StormBamboo is said to have sent the emails from a compromised email account belonging to the Bagmati Provincial Government in Nepal in an attempt to make the messages more convincing. In addition, the emails contained links to mali...",
+      "link": "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html",
       "tier": "Tier 1",
       "category": "security",
-      "slug": "ledger-urges-affected-users-to-move-funds-as-signing-flaw-risks-private-keys-in-8-crypto-a",
+      "slug": "china-linked-hackers-use-nepal-tibet-flood-lures-in-sliver-phishing-campaign-targeting-ove",
       "sourceId": "the-hacker-news",
       "source": "The Hacker News"
     },
     {
-      "discovered": "2026-12-13",
-      "title": "HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline Dec 12, 2026 Incident Response / Cloud Security A breach of HashiCorp's HCP Terraform service affected some customers, the IBM-owned company said yesterday. It called them a \"small subset\" and said it has told them directly. HCP Terraform is the company's hosted Terraform service. It has been offline since Wednesday, when the company reported unauthorized access to it. The incident page still listed a full outage today, with no date for its return. The service was previously known as Terraform Cloud . The company suspended it to contain the unauthorized activity and is hardening security before bringing the service back. When it disclosed the access, the company said it would notify any clients if it found an impact on them or their data. Yesterday's update to its security bulletin is the first to report that customers were affected. HCP Terraform can hold sensitive data, including Terraform state files, variables, provider credentials, and user, team, and organization tokens, according to the comp...",
-      "link": "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html",
+      "discovered": "2026-12-14",
+      "title": "Thai Opposition Leader's iPhone Hacked With Spyware Built to Survive Reboots and iOS Updates Dec 11, 2026 Mobile Security / Spyware The iPhone of Thai opposition leader Natthaphong Ruengpanyawut was hacked at least 5 times between February and June with spyware made by Paragon, the University of Toronto's Citizen Lab said in a report published yesterday. Some functions of the spyware, including message theft, were designed to survive restarts and iOS updates. The lab has not attributed the attacks to any customer of the spyware's maker. Natthaphong leads the progressive People's Party and ran for prime minister in the February 8 election, where his party came second. \"We find with high confidence that his device was infected with Paragon's mercenary spyware,\" the report says. Natthaphong posted screenshots on November 3 of an Apple threat notification that read, \"Apple detected that you are being targeted by a mercenary spyware attack.\" A government spokesman called the opposition's suggestion of state involvement baseless at the time, and former prime minister Abh...",
+      "link": "https://thehackernews.com/2026/12/thai-opposition-leaders-iphone-hacked.html",
       "tier": "Tier 1",
       "category": "security",
-      "slug": "hashicorp-confirms-hcp-terraform-breach-impacted-customers-as-service-remains-offline-dec-",
+      "slug": "thai-opposition-leader-s-iphone-hacked-with-spyware-built-to-survive-reboots-and-ios-updat",
       "sourceId": "the-hacker-news",
       "source": "The Hacker News"
     },
     {
-      "discovered": "2026-12-13",
-      "title": "NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access Dec 12, 2026 Vulnerability / Web Security Attackers using the ARTEX AI framework searched for machine keys, database credentials, and other secrets on servers they had broken into via the NemesIIS flaw in classic ASP.NET, Microsoft said on Friday. On one server, the first command came about a second after the server compiled the attackers' code, and the searching ran for the next 21 minutes. The company does not say whether any of the searches succeeded. \"Microsoft Threat Intelligence analysts directly observed the use of ARTEX, an agentic offensive framework (AOF), in many of the attacks exploiting CVE-2026-142748, alongside other unidentified frameworks,\" the company said in its analysis. CVE-2026-142748 , known as NemesIIS , allows anyone who can access an IIS server running classic ASP.NET on the .NET Framework to execute code with the web application's permissions via a single web request. That includes Exchange Server, SharePoint Server and third-party applications built on ASP.NET, but not A...",
-      "link": "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html",
+      "discovered": "2026-12-14",
+      "title": "Cloudflare to stop its 1.1.1.1 DNS service in Belgium on January 2",
+      "link": "https://www.bleepingcomputer.com/news/security/cloudflare-to-stop-its-1111-dns-service-in-belgium-on-january-2/",
       "tier": "Tier 1",
       "category": "security",
-      "slug": "nemesiis-hackers-use-artex-ai-to-hunt-for-asp-net-keys-that-could-preserve-post-patch-acce",
-      "sourceId": "the-hacker-news",
-      "source": "The Hacker News"
-    },
-    {
-      "discovered": "2026-12-13",
-      "title": "Microsoft Details ShadowWraith Windows Backdoor That Compiles and Runs C# in Memory Dec 12, 2026 Malware / Cyber Espionage Attackers suspected of belonging to Russia's Turla espionage group are using a Windows backdoor called ShadowWraith that compiles and runs C# source code sent by its operators in memory on an infected machine, Microsoft said yesterday. Because the code arrives from the operators, the backdoor's behavior is set after infection rather than being fixed in the file. The company's threat intelligence team tracks the operators as Storm-2453 , a cluster it \"assesses with moderate confidence is a sub-cluster of Secret Blizzard,\" its name for the group other researchers call Turla. The operators can send a block of code to run once, or have the backdoor compile it into a module that stays in memory for reuse. Other commands change a module's polling interval, add or remove command-server settings, stop execution, or remove the implant and its traces from the machine. Storm-2453 mainly targets networks in Asia and the Middle East, and both it and a second Secre...",
-      "link": "https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html",
-      "tier": "Tier 1",
-      "category": "security",
-      "slug": "microsoft-details-shadowwraith-windows-backdoor-that-compiles-and-runs-c-in-memory-dec-12-",
-      "sourceId": "the-hacker-news",
-      "source": "The Hacker News"
-    },
-    {
-      "discovered": "2026-12-13",
-      "title": "GitLab Quietly Shipped Hidden Instructions for AI Agents, Pointing Them to a File It Controls Dec 11, 2026 Artificial Intelligence / DevSecOps GitLab has been hiding instructions for AI coding agents inside issue and task pages, known in the product as work items, since its 19.2 release cycle in July. The hidden block ships in the product itself, and one of its instructions sends agents to a file on gitlab.com that the company can change at any time. An agent that reads an issue on an organization's own server and follows that link can be steered by content outside the organization's control. A researcher who writes under the name Mubelotix and runs a self-managed instance disclosed the block yesterday. An engineering manager at the company proposed softer wording and a different link the same day, and the change was merged hours later. No released version carries the new wording yet. The hidden text names the instance and the project, tells agents to read repository files including README, CONTRIBUTING.md and AGENTS.md and follow their guidance, and lists the GitLab CLI, called glab, as \"required tooling...",
-      "link": "https://thehackernews.com/2026/12/gitlab-quietly-shipped-hidden.html",
-      "tier": "Tier 1",
-      "category": "security",
-      "slug": "gitlab-quietly-shipped-hidden-instructions-for-ai-agents-pointing-them-to-a-file-it-contro",
-      "sourceId": "the-hacker-news",
-      "source": "The Hacker News"
-    },
-    {
-      "discovered": "2026-12-13",
-      "title": "EVE Online data breach exposes players' real-world identities",
-      "link": "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/",
-      "tier": "Tier 1",
-      "category": "security",
-      "slug": "eve-online-data-breach-exposes-players-real-world-identities",
+      "slug": "cloudflare-to-stop-its-1-1-1-1-dns-service-in-belgium-on-january-2",
       "sourceId": "bleepingcomputer",
       "source": "BleepingComputer"
     },
     {
-      "discovered": "2026-12-13",
-      "title": "AI-powered cyberattacks can be disrupted by Tetris, Breakout",
-      "link": "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/",
+      "discovered": "2026-12-14",
+      "title": "GitHub says hackers breached 4,300 internal repos in May incident",
+      "link": "https://www.bleepingcomputer.com/news/security/github-says-hackers-breached-4-300-internal-repos-in-may-incident/",
       "tier": "Tier 1",
       "category": "security",
-      "slug": "ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout",
-      "sourceId": "bleepingcomputer",
-      "source": "BleepingComputer"
-    },
-    {
-      "discovered": "2026-12-13",
-      "title": "Mobile Apps Are on the Front Line of Financial Cybercrime",
-      "link": "https://www.bleepingcomputer.com/news/security/mobile-apps-are-on-the-front-line-of-financial-cybercrime/",
-      "tier": "Tier 1",
-      "category": "security",
-      "slug": "mobile-apps-are-on-the-front-line-of-financial-cybercrime",
-      "sourceId": "bleepingcomputer",
-      "source": "BleepingComputer"
-    },
-    {
-      "discovered": "2026-12-13",
-      "title": "Police seize Chaos ransomware sites, confirm link to BlackSuit",
-      "link": "https://www.bleepingcomputer.com/news/security/police-seize-chaos-ransomware-sites-confirm-link-to-blacksuit/",
-      "tier": "Tier 1",
-      "category": "security",
-      "slug": "police-seize-chaos-ransomware-sites-confirm-link-to-blacksuit",
-      "sourceId": "bleepingcomputer",
-      "source": "BleepingComputer"
-    },
-    {
-      "discovered": "2026-12-13",
-      "title": "Telecom is a Production System: Closing the Enterprise Security Blind Spot",
-      "link": "https://www.bleepingcomputer.com/news/security/telecom-is-a-production-system-closing-the-enterprise-security-blind-spot/",
-      "tier": "Tier 1",
-      "category": "security",
-      "slug": "telecom-is-a-production-system-closing-the-enterprise-security-blind-spot",
+      "slug": "github-says-hackers-breached-4-300-internal-repos-in-may-incident",
       "sourceId": "bleepingcomputer",
       "source": "BleepingComputer"
     }

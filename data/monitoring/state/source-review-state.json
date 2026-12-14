@@ -2518,7 +2518,9 @@
       "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html",
       "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html",
       "https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html",
-      "https://thehackernews.com/2026/12/gitlab-quietly-shipped-hidden.html"
+      "https://thehackernews.com/2026/12/gitlab-quietly-shipped-hidden.html",
+      "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html",
+      "https://thehackernews.com/2026/12/thai-opposition-leaders-iphone-hacked.html"
     ],
     "reddit-security": [
       "https://old.reddit.com/r/security/comments/1rpjcuw/mobile_patrol_paladin_security/",
@@ -4120,7 +4122,9 @@
       "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/",
       "https://www.bleepingcomputer.com/news/security/mobile-apps-are-on-the-front-line-of-financial-cybercrime/",
       "https://www.bleepingcomputer.com/news/security/police-seize-chaos-ransomware-sites-confirm-link-to-blacksuit/",
-      "https://www.bleepingcomputer.com/news/security/telecom-is-a-production-system-closing-the-enterprise-security-blind-spot/"
+      "https://www.bleepingcomputer.com/news/security/telecom-is-a-production-system-closing-the-enterprise-security-blind-spot/",
+      "https://www.bleepingcomputer.com/news/security/cloudflare-to-stop-its-1111-dns-service-in-belgium-on-january-2/",
+      "https://www.bleepingcomputer.com/news/security/github-says-hackers-breached-4-300-internal-repos-in-may-incident/"
     ]
   }
 }

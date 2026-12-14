@@ -30828,3 +30828,35 @@ Use this file for raw candidate events before triage.
 - **Initial category guess:** security
 - **Why it may matter:** newly detected through scheduled source review from bleepingcomputer
 - **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-14
+- **Headline / event:** China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200 Dec 13, 2026 Cyber Espionage / Windows Security A China-nexus threat actor has been observed leveraging lures related to the August 2026 Nepal-Tibet floods to target Tibetan organizations with an aim to deliver the Sliver implant. The targeted spear-phishing campaigns have been attributed to a cyber espionage group that Volexity tracks as StormBamboo (formerly StormCloud), which overlaps with clusters known as Bronze Highland, Daggerfly, and Evasive Panda. Although it was first publicly documented in 2020, the threat actor is assessed to be operational since at least 2012, specifically focusing on individuals, government, and NGO entities in Asia, and Africa, including China, Tibet, Hong Kong, Macao, Myanmar, the Philippines, Taiwan, Vietnam, India, and Malaysia. In one of the campaigns, StormBamboo is said to have sent the emails from a compromised email account belonging to the Bagmati Provincial Government in Nepal in an attempt to make the messages more convincing. In addition, the emails contained links to mali...
+- **Source URL:** https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from the hacker news
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-14
+- **Headline / event:** Thai Opposition Leader's iPhone Hacked With Spyware Built to Survive Reboots and iOS Updates Dec 11, 2026 Mobile Security / Spyware The iPhone of Thai opposition leader Natthaphong Ruengpanyawut was hacked at least 5 times between February and June with spyware made by Paragon, the University of Toronto's Citizen Lab said in a report published yesterday. Some functions of the spyware, including message theft, were designed to survive restarts and iOS updates. The lab has not attributed the attacks to any customer of the spyware's maker. Natthaphong leads the progressive People's Party and ran for prime minister in the February 8 election, where his party came second. "We find with high confidence that his device was infected with Paragon's mercenary spyware," the report says. Natthaphong posted screenshots on November 3 of an Apple threat notification that read, "Apple detected that you are being targeted by a mercenary spyware attack." A government spokesman called the opposition's suggestion of state involvement baseless at the time, and former prime minister Abh...
+- **Source URL:** https://thehackernews.com/2026/12/thai-opposition-leaders-iphone-hacked.html
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from the hacker news
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-14
+- **Headline / event:** Cloudflare to stop its 1.1.1.1 DNS service in Belgium on January 2
+- **Source URL:** https://www.bleepingcomputer.com/news/security/cloudflare-to-stop-its-1111-dns-service-in-belgium-on-january-2/
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from bleepingcomputer
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-14
+- **Headline / event:** GitHub says hackers breached 4,300 internal repos in May incident
+- **Source URL:** https://www.bleepingcomputer.com/news/security/github-says-hackers-breached-4-300-internal-repos-in-may-incident/
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from bleepingcomputer
+- **Status:** DISCOVERED
