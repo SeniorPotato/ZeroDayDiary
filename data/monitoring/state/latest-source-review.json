@@ -1,44 +1,114 @@
 {
-  "generatedAt": "2026-12-14T03:47:45.573Z",
-  "packetPath": "data/monitoring/review-packets/2026-12-14T034745Z.md",
+  "generatedAt": "2026-12-15T10:05:46.705Z",
+  "packetPath": "data/monitoring/review-packets/2026-12-15T100546Z.md",
   "candidates": [
     {
-      "discovered": "2026-12-14",
-      "title": "China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200 Dec 13, 2026 Cyber Espionage / Windows Security A China-nexus threat actor has been observed leveraging lures related to the August 2026 Nepal-Tibet floods to target Tibetan organizations with an aim to deliver the Sliver implant. The targeted spear-phishing campaigns have been attributed to a cyber espionage group that Volexity tracks as StormBamboo (formerly StormCloud), which overlaps with clusters known as Bronze Highland, Daggerfly, and Evasive Panda. Although it was first publicly documented in 2020, the threat actor is assessed to be operational since at least 2012, specifically focusing on individuals, government, and NGO entities in Asia, and Africa, including China, Tibet, Hong Kong, Macao, Myanmar, the Philippines, Taiwan, Vietnam, India, and Malaysia. In one of the campaigns, StormBamboo is said to have sent the emails from a compromised email account belonging to the Bagmati Provincial Government in Nepal in an attempt to make the messages more convincing. In addition, the emails contained links to mali...",
-      "link": "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html",
+      "discovered": "2026-12-15",
+      "title": "AI Solves J.O. Mauborgone’s 1915 Cipher",
+      "link": "https://www.schneier.com/blog/archives/2026/12/ai-solves-j-o-mauborgones-1915-cipher.html",
       "tier": "Tier 1",
       "category": "security",
-      "slug": "china-linked-hackers-use-nepal-tibet-flood-lures-in-sliver-phishing-campaign-targeting-ove",
+      "slug": "ai-solves-j-o-mauborgone-s-1915-cipher",
+      "sourceId": "schneier-on-security",
+      "source": "Schneier on Security"
+    },
+    {
+      "discovered": "2026-12-15",
+      "title": "Self-Spreading Worm Exploits Critical ASP.NET RCE Flaw to Infect Microsoft IIS Servers Dec 15, 2026 Vulnerability / Threat Intelligence Cybersecurity researchers have disclosed details of a self-spreading worm that exploits the newly patched critical Microsoft ASP.NET flaw to breach vulnerable servers. The worm, according to ESET, exploits CVE-2026-142748 (CVSS score: 9.8), also known as NemesIIS , which allows unauthenticated remote code execution. \"Named NemesIIS Autohunt by its authors, the worm is designed to discover, exploit, and report internet-facing Microsoft IIS / ASP.NET web servers,\" ESET said in a series of X posts. The malware supports both attacker-specified targets and automatic victim selection. For the latter, it randomly selects countries, with a nearly 70% probability of choosing from a preferred list of 34 countries, including the U.S., China, Russia, the U.K., France, Germany, the Netherlands, Canada, Australia, and Japan, among others. The has a 30% probability of choosing from a broader list of 74 countries, such as Vietnam, Thailand, Turkey, Romania, Indonesia, Philippines,...",
+      "link": "https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html",
+      "tier": "Tier 1",
+      "category": "security",
+      "slug": "self-spreading-worm-exploits-critical-asp-net-rce-flaw-to-infect-microsoft-iis-servers-dec",
       "sourceId": "the-hacker-news",
       "source": "The Hacker News"
     },
     {
-      "discovered": "2026-12-14",
-      "title": "Thai Opposition Leader's iPhone Hacked With Spyware Built to Survive Reboots and iOS Updates Dec 11, 2026 Mobile Security / Spyware The iPhone of Thai opposition leader Natthaphong Ruengpanyawut was hacked at least 5 times between February and June with spyware made by Paragon, the University of Toronto's Citizen Lab said in a report published yesterday. Some functions of the spyware, including message theft, were designed to survive restarts and iOS updates. The lab has not attributed the attacks to any customer of the spyware's maker. Natthaphong leads the progressive People's Party and ran for prime minister in the February 8 election, where his party came second. \"We find with high confidence that his device was infected with Paragon's mercenary spyware,\" the report says. Natthaphong posted screenshots on November 3 of an Apple threat notification that read, \"Apple detected that you are being targeted by a mercenary spyware attack.\" A government spokesman called the opposition's suggestion of state involvement baseless at the time, and former prime minister Abh...",
-      "link": "https://thehackernews.com/2026/12/thai-opposition-leaders-iphone-hacked.html",
+      "discovered": "2026-12-15",
+      "title": "19 Malicious Firefox Extensions Target Corporate Banking Passwords, Cookies, and One-Time Codes Dec 15, 2026 Browser Security / Malware Cybersecurity researchers have discovered a set of 19 malicious add-ons for Mozilla Firefox that's designed to steal banking credentials from Banco do Brasil corporate customers. The add-ons, available on the official add-ons site, pose as diagnostic tools to trick users into installing them, according to Socket. Once installed, the extensions are capable of harvesting internet banking credentials, session cookies and one-time codes from corporate customers of the bank (\"autoatendimento.bb.com[.]br\"). The extensions were published from 19 throwaway developer accounts in 89 public versions between February 11 and December 7, 2026. The list of add-ons, which have 53 average daily users, is below - verificacao-chavej@chavejverificacao[.]com: Verificação Completa Chave chavej-verificacao-completa@chavejverificacao[.]com: Verificação diagnostico-usuario@chavejverificacao[.]com: Diagnostico Usuario diagnostico-usuarios@websessiondiagnostic[.]com: GF Diagnosti...",
+      "link": "https://thehackernews.com/2026/12/19-malicious-firefox-extensions-target.html",
       "tier": "Tier 1",
       "category": "security",
-      "slug": "thai-opposition-leader-s-iphone-hacked-with-spyware-built-to-survive-reboots-and-ios-updat",
+      "slug": "19-malicious-firefox-extensions-target-corporate-banking-passwords-cookies-and-one-time-co",
       "sourceId": "the-hacker-news",
       "source": "The Hacker News"
     },
     {
-      "discovered": "2026-12-14",
-      "title": "Cloudflare to stop its 1.1.1.1 DNS service in Belgium on January 2",
-      "link": "https://www.bleepingcomputer.com/news/security/cloudflare-to-stop-its-1111-dns-service-in-belgium-on-january-2/",
+      "discovered": "2026-12-15",
+      "title": "Microsoft 365 Flaw Let Attackers Spoof Over 100 Brands and Bypass Email Authentication Dec 14, 2026 Email Security / Cybercrime Attackers impersonated over 100 trusted brands, including GitHub, Cisco, Accenture, Hilton, American Airlines, and UBS, in a months-long malicious campaign that abused Microsoft 365 to bypass email authentication checks and land on users' inboxes. The campaign, which started in October 2026, has been codenamed SoftSeal by Guardio. The activity is estimated to have sent tens of millions of fully authenticated emails. \"Using a malicious Microsoft 365 tenant, the attackers found a way to make Microsoft seal their forged emails as genuine. The emails passed every security check (SPF, DMARC, and ARC), even though every impersonated brand had properly configured email authentication,\" Guardio security researcher Shaked Biner said in a report shared with The Hacker News. Following responsible disclosure on November 9, 2026, Microsoft shipped an out-of-band fix for Microsoft Defender for Office 365 on December 6, 2026. The Windows maker said it has also taken action ag...",
+      "link": "https://thehackernews.com/2026/12/microsoft-365-flaw-let-attackers-spoof.html",
       "tier": "Tier 1",
       "category": "security",
-      "slug": "cloudflare-to-stop-its-1-1-1-1-dns-service-in-belgium-on-january-2",
+      "slug": "microsoft-365-flaw-let-attackers-spoof-over-100-brands-and-bypass-email-authentication-dec",
+      "sourceId": "the-hacker-news",
+      "source": "The Hacker News"
+    },
+    {
+      "discovered": "2026-12-15",
+      "title": "Police Seize Over 300 Servers and Domains, €3 Million in Akira Ransomware Takedown Dec 14, 2026 Ransomware / Cybercrime An international law enforcement operation dubbed Dystopia has announced the takedown of infrastructure operated by Akira , a notorious ransomware group responsible for hundreds of victims globally and hundreds of millions of dollars in extorted funds. The effort, carried out on December 9, 2026, also led to the arrest of a 25-year-old Ukrainian citizen in Romania in connection with operating a bulletproof hosting provider for the gang and other cybercrime groups. An arrest warrant for the suspect was issued by Swiss authorities, followed by the Bucharest Court of Appeal ordering his provisional arrest on December 10, 2026. \"Switzerland played a key role: an arrest warrant issued by the OAG had been issued against the arrested individual,\" the Federal Office of Police (aka Fedpol) said . \"On this basis, the Federal Office of Justice submitted a request for arrest and extradition to the Romanian authorities.\" Other actions taken include the seizure of over 3...",
+      "link": "https://thehackernews.com/2026/12/police-seize-over-300-servers-and.html",
+      "tier": "Tier 1",
+      "category": "security",
+      "slug": "police-seize-over-300-servers-and-domains-3-million-in-akira-ransomware-takedown-dec-14-20",
+      "sourceId": "the-hacker-news",
+      "source": "The Hacker News"
+    },
+    {
+      "discovered": "2026-12-15",
+      "title": "⚡ Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More Dec 14, 2026 Cybersecurity News / Hacking A lot of security advice boils down to checking who sent you something. This week, that wouldn't have helped much. Attackers used a plugin’s own notice board to spread malicious code. A cloud service asked an AI assistant to send over private data from a user’s computer. Some hardware wallets had been tampered with before buyers even opened the box. And attackers used a company’s own bots to steal passwords and other secrets. We’ve also got stolen data up for sale, spyware on a politician’s phone, and a long list of bugs to patch. Might as well start at the top. ⚡ Threat of the Week New Microsoft Flaws Come Under Attack — Three different Microsoft flaws – CVE-2026-105519, CVE-2026-145705 aka IIS2Bleed , CVE-2026-142748 aka NemesIIS – are either witnessing active probing or exploitation attempts, with the former exploited as a zero-day. Attacks exploiting CVE-2026-142748 have been found to deliver a wide range of payloads, including miners, trojans, and ransomware, sugg...",
+      "link": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html",
+      "tier": "Tier 1",
+      "category": "security",
+      "slug": "recap-microsoft-iis-0-day-iphone-spyware-crypto-wallet-implants-fake-ai-tools-and-more-dec",
+      "sourceId": "the-hacker-news",
+      "source": "The Hacker News"
+    },
+    {
+      "discovered": "2026-12-15",
+      "title": "Official Windows Mailbird installer compromised to push",
+      "link": "https://www.bleepingcomputer.com/news/security/official-windows-mailbird-installer-compromised-to-push-malware/",
+      "tier": "Tier 1",
+      "category": "security",
+      "slug": "official-windows-mailbird-installer-compromised-to-push",
       "sourceId": "bleepingcomputer",
       "source": "BleepingComputer"
     },
     {
-      "discovered": "2026-12-14",
-      "title": "GitHub says hackers breached 4,300 internal repos in May incident",
-      "link": "https://www.bleepingcomputer.com/news/security/github-says-hackers-breached-4-300-internal-repos-in-may-incident/",
+      "discovered": "2026-12-15",
+      "title": "Akira ransomware disrupted in global takedown of 300 servers, domains",
+      "link": "https://www.bleepingcomputer.com/news/security/akira-ransomware-disrupted-in-global-takedown-of-300-servers-domains/",
       "tier": "Tier 1",
       "category": "security",
-      "slug": "github-says-hackers-breached-4-300-internal-repos-in-may-incident",
+      "slug": "akira-ransomware-disrupted-in-global-takedown-of-300-servers-domains",
+      "sourceId": "bleepingcomputer",
+      "source": "BleepingComputer"
+    },
+    {
+      "discovered": "2026-12-15",
+      "title": "Hackers automate NemesIIS exploitation with self-spreading",
+      "link": "https://www.bleepingcomputer.com/news/security/hackers-automate-nemesiis-exploitation-with-self-spreading-malware/",
+      "tier": "Tier 1",
+      "category": "security",
+      "slug": "hackers-automate-nemesiis-exploitation-with-self-spreading",
+      "sourceId": "bleepingcomputer",
+      "source": "BleepingComputer"
+    },
+    {
+      "discovered": "2026-12-15",
+      "title": "Barnes & Noble discloses data breach exposing customer info",
+      "link": "https://www.bleepingcomputer.com/news/security/barnes-and-noble-discloses-data-breach-exposing-customer-info/",
+      "tier": "Tier 1",
+      "category": "security",
+      "slug": "barnes-noble-discloses-data-breach-exposing-customer-info",
+      "sourceId": "bleepingcomputer",
+      "source": "BleepingComputer"
+    },
+    {
+      "discovered": "2026-12-15",
+      "title": "Hackers poison Popup Maker plugin feed to backdoor WordPress websites",
+      "link": "https://www.bleepingcomputer.com/news/security/hackers-poison-popup-maker-plugin-feed-to-backdoor-wordpress-websites/",
+      "tier": "Tier 1",
+      "category": "security",
+      "slug": "hackers-poison-popup-maker-plugin-feed-to-backdoor-wordpress-websites",
       "sourceId": "bleepingcomputer",
       "source": "BleepingComputer"
     }

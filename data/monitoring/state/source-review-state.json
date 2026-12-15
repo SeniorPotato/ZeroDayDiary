@@ -772,7 +772,8 @@
       "https://www.schneier.com/blog/archives/2026/12/ais-cryptography-breakthroughs-present-a-danger-and-an-opportunity.html",
       "https://www.schneier.com/blog/archives/2026/12/character-ai-wants-to-sell-its-personal-data.html",
       "https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-giant-squid-photo-from-antarctic-ocean.html",
-      "https://www.schneier.com/blog/archives/2026/12/stealing-cryptocurrency-using-look-alike-addresses.html"
+      "https://www.schneier.com/blog/archives/2026/12/stealing-cryptocurrency-using-look-alike-addresses.html",
+      "https://www.schneier.com/blog/archives/2026/12/ai-solves-j-o-mauborgones-1915-cipher.html"
     ],
     "the-hacker-news": [
       "https://thehackernews.com/",
@@ -2520,7 +2521,12 @@
       "https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html",
       "https://thehackernews.com/2026/12/gitlab-quietly-shipped-hidden.html",
       "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html",
-      "https://thehackernews.com/2026/12/thai-opposition-leaders-iphone-hacked.html"
+      "https://thehackernews.com/2026/12/thai-opposition-leaders-iphone-hacked.html",
+      "https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html",
+      "https://thehackernews.com/2026/12/19-malicious-firefox-extensions-target.html",
+      "https://thehackernews.com/2026/12/microsoft-365-flaw-let-attackers-spoof.html",
+      "https://thehackernews.com/2026/12/police-seize-over-300-servers-and.html",
+      "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html"
     ],
     "reddit-security": [
       "https://old.reddit.com/r/security/comments/1rpjcuw/mobile_patrol_paladin_security/",
@@ -4124,7 +4130,12 @@
       "https://www.bleepingcomputer.com/news/security/police-seize-chaos-ransomware-sites-confirm-link-to-blacksuit/",
       "https://www.bleepingcomputer.com/news/security/telecom-is-a-production-system-closing-the-enterprise-security-blind-spot/",
       "https://www.bleepingcomputer.com/news/security/cloudflare-to-stop-its-1111-dns-service-in-belgium-on-january-2/",
-      "https://www.bleepingcomputer.com/news/security/github-says-hackers-breached-4-300-internal-repos-in-may-incident/"
+      "https://www.bleepingcomputer.com/news/security/github-says-hackers-breached-4-300-internal-repos-in-may-incident/",
+      "https://www.bleepingcomputer.com/news/security/official-windows-mailbird-installer-compromised-to-push-malware/",
+      "https://www.bleepingcomputer.com/news/security/akira-ransomware-disrupted-in-global-takedown-of-300-servers-domains/",
+      "https://www.bleepingcomputer.com/news/security/hackers-automate-nemesiis-exploitation-with-self-spreading-malware/",
+      "https://www.bleepingcomputer.com/news/security/barnes-and-noble-discloses-data-breach-exposing-customer-info/",
+      "https://www.bleepingcomputer.com/news/security/hackers-poison-popup-maker-plugin-feed-to-backdoor-wordpress-websites/"
     ]
   }
 }

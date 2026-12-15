@@ -30860,3 +30860,91 @@ Use this file for raw candidate events before triage.
 - **Initial category guess:** security
 - **Why it may matter:** newly detected through scheduled source review from bleepingcomputer
 - **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-15
+- **Headline / event:** AI Solves J.O. Mauborgone’s 1915 Cipher
+- **Source URL:** https://www.schneier.com/blog/archives/2026/12/ai-solves-j-o-mauborgones-1915-cipher.html
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from schneier on security
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-15
+- **Headline / event:** Self-Spreading Worm Exploits Critical ASP.NET RCE Flaw to Infect Microsoft IIS Servers Dec 15, 2026 Vulnerability / Threat Intelligence Cybersecurity researchers have disclosed details of a self-spreading worm that exploits the newly patched critical Microsoft ASP.NET flaw to breach vulnerable servers. The worm, according to ESET, exploits CVE-2026-142748 (CVSS score: 9.8), also known as NemesIIS , which allows unauthenticated remote code execution. "Named NemesIIS Autohunt by its authors, the worm is designed to discover, exploit, and report internet-facing Microsoft IIS / ASP.NET web servers," ESET said in a series of X posts. The malware supports both attacker-specified targets and automatic victim selection. For the latter, it randomly selects countries, with a nearly 70% probability of choosing from a preferred list of 34 countries, including the U.S., China, Russia, the U.K., France, Germany, the Netherlands, Canada, Australia, and Japan, among others. The has a 30% probability of choosing from a broader list of 74 countries, such as Vietnam, Thailand, Turkey, Romania, Indonesia, Philippines,...
+- **Source URL:** https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from the hacker news
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-15
+- **Headline / event:** 19 Malicious Firefox Extensions Target Corporate Banking Passwords, Cookies, and One-Time Codes Dec 15, 2026 Browser Security / Malware Cybersecurity researchers have discovered a set of 19 malicious add-ons for Mozilla Firefox that's designed to steal banking credentials from Banco do Brasil corporate customers. The add-ons, available on the official add-ons site, pose as diagnostic tools to trick users into installing them, according to Socket. Once installed, the extensions are capable of harvesting internet banking credentials, session cookies and one-time codes from corporate customers of the bank ("autoatendimento.bb.com[.]br"). The extensions were published from 19 throwaway developer accounts in 89 public versions between February 11 and December 7, 2026. The list of add-ons, which have 53 average daily users, is below - verificacao-chavej@chavejverificacao[.]com: Verificação Completa Chave chavej-verificacao-completa@chavejverificacao[.]com: Verificação diagnostico-usuario@chavejverificacao[.]com: Diagnostico Usuario diagnostico-usuarios@websessiondiagnostic[.]com: GF Diagnosti...
+- **Source URL:** https://thehackernews.com/2026/12/19-malicious-firefox-extensions-target.html
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from the hacker news
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-15
+- **Headline / event:** Microsoft 365 Flaw Let Attackers Spoof Over 100 Brands and Bypass Email Authentication Dec 14, 2026 Email Security / Cybercrime Attackers impersonated over 100 trusted brands, including GitHub, Cisco, Accenture, Hilton, American Airlines, and UBS, in a months-long malicious campaign that abused Microsoft 365 to bypass email authentication checks and land on users' inboxes. The campaign, which started in October 2026, has been codenamed SoftSeal by Guardio. The activity is estimated to have sent tens of millions of fully authenticated emails. "Using a malicious Microsoft 365 tenant, the attackers found a way to make Microsoft seal their forged emails as genuine. The emails passed every security check (SPF, DMARC, and ARC), even though every impersonated brand had properly configured email authentication," Guardio security researcher Shaked Biner said in a report shared with The Hacker News. Following responsible disclosure on November 9, 2026, Microsoft shipped an out-of-band fix for Microsoft Defender for Office 365 on December 6, 2026. The Windows maker said it has also taken action ag...
+- **Source URL:** https://thehackernews.com/2026/12/microsoft-365-flaw-let-attackers-spoof.html
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from the hacker news
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-15
+- **Headline / event:** Police Seize Over 300 Servers and Domains, €3 Million in Akira Ransomware Takedown Dec 14, 2026 Ransomware / Cybercrime An international law enforcement operation dubbed Dystopia has announced the takedown of infrastructure operated by Akira , a notorious ransomware group responsible for hundreds of victims globally and hundreds of millions of dollars in extorted funds. The effort, carried out on December 9, 2026, also led to the arrest of a 25-year-old Ukrainian citizen in Romania in connection with operating a bulletproof hosting provider for the gang and other cybercrime groups. An arrest warrant for the suspect was issued by Swiss authorities, followed by the Bucharest Court of Appeal ordering his provisional arrest on December 10, 2026. "Switzerland played a key role: an arrest warrant issued by the OAG had been issued against the arrested individual," the Federal Office of Police (aka Fedpol) said . "On this basis, the Federal Office of Justice submitted a request for arrest and extradition to the Romanian authorities." Other actions taken include the seizure of over 3...
+- **Source URL:** https://thehackernews.com/2026/12/police-seize-over-300-servers-and.html
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from the hacker news
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-15
+- **Headline / event:** ⚡ Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More Dec 14, 2026 Cybersecurity News / Hacking A lot of security advice boils down to checking who sent you something. This week, that wouldn't have helped much. Attackers used a plugin’s own notice board to spread malicious code. A cloud service asked an AI assistant to send over private data from a user’s computer. Some hardware wallets had been tampered with before buyers even opened the box. And attackers used a company’s own bots to steal passwords and other secrets. We’ve also got stolen data up for sale, spyware on a politician’s phone, and a long list of bugs to patch. Might as well start at the top. ⚡ Threat of the Week New Microsoft Flaws Come Under Attack — Three different Microsoft flaws – CVE-2026-105519, CVE-2026-145705 aka IIS2Bleed , CVE-2026-142748 aka NemesIIS – are either witnessing active probing or exploitation attempts, with the former exploited as a zero-day. Attacks exploiting CVE-2026-142748 have been found to deliver a wide range of payloads, including miners, trojans, and ransomware, sugg...
+- **Source URL:** https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from the hacker news
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-15
+- **Headline / event:** Official Windows Mailbird installer compromised to push
+- **Source URL:** https://www.bleepingcomputer.com/news/security/official-windows-mailbird-installer-compromised-to-push-malware/
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from bleepingcomputer
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-15
+- **Headline / event:** Akira ransomware disrupted in global takedown of 300 servers, domains
+- **Source URL:** https://www.bleepingcomputer.com/news/security/akira-ransomware-disrupted-in-global-takedown-of-300-servers-domains/
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from bleepingcomputer
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-15
+- **Headline / event:** Hackers automate NemesIIS exploitation with self-spreading
+- **Source URL:** https://www.bleepingcomputer.com/news/security/hackers-automate-nemesiis-exploitation-with-self-spreading-malware/
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from bleepingcomputer
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-15
+- **Headline / event:** Barnes & Noble discloses data breach exposing customer info
+- **Source URL:** https://www.bleepingcomputer.com/news/security/barnes-and-noble-discloses-data-breach-exposing-customer-info/
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from bleepingcomputer
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-15
+- **Headline / event:** Hackers poison Popup Maker plugin feed to backdoor WordPress websites
+- **Source URL:** https://www.bleepingcomputer.com/news/security/hackers-poison-popup-maker-plugin-feed-to-backdoor-wordpress-websites/
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from bleepingcomputer
+- **Status:** DISCOVERED
