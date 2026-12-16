@@ -31068,3 +31068,91 @@ Use this file for raw candidate events before triage.
 - **Initial category guess:** security
 - **Why it may matter:** newly detected through scheduled source review from bleepingcomputer
 - **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-16
+- **Headline / event:** FTC Will Require Google to Pay Record $1 Billion to Settle Charges it Violated Children’s Privacy Law by Turning its Gemini Service on by Default for Children
+- **Source URL:** https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-will-require-google-pay-record-1-billion-settle-charges-it-violated-childrens-privacy-law
+- **Source tier:** Tier 1
+- **Initial category guess:** privacy
+- **Why it may matter:** newly detected through scheduled source review from ftc press releases
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-16
+- **Headline / event:** New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions Dec 16, 2026 Linux / Vulnerability A newly disclosed flaw in the Linux kernel, called Dirty Wrap , lets an unprivileged local user gain root on affected systems. A security researcher also reported using it to escape from Docker containers to the host under certain conditions. The flaw is tracked as CVE-2026-145930 and sits in kTLS, the part of the kernel that handles TLS encryption for programs. Its vulnerable code dates back to December 2018. The Linux kernel project published the CVE yesterday, after fixes reached all supported stable kernels earlier this week, and a public exploit is now available. Security researcher Juan Agustin Niccolini , who released the exploit, reported that it gained root access on 6 major Linux distribution families in their default configurations, including Ubuntu, Debian, Red Hat Enterprise Linux, and Fedora. Reaching root this way needs an attacker who can already run code on the machine, so it is not a remote, internet-based attack. The bug matters most where people who are ...
+- **Source URL:** https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from the hacker news
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-16
+- **Headline / event:** Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls Dec 16, 2026 Network Security / Vulnerability A critical flaw in Cisco Secure Firewall ASA and FTD software has been exploited in the wild, Cisco warned yesterday. Tracked as CVE-2026-131524 (CVSS score: 10.0), the bug could allow a remote attacker with no login access to run code as root or crash the device. It sits in the VPN web server, which runs when remote-access VPN is turned on. The company said it learned of the attacks in November. The fix has existed since September 16: it shipped in a scheduled hardening release, where bug fixes share grouped CVEs instead of getting their own. The flaw received its own CVE and a public advisory, only yesterday. Those September releases do not cover four more VPN flaws disclosed alongside them yesterday, one of which could allow an attacker to connect to a VPN without authentication. A firewall patched in September can therefore still need the newer updates. A device is vulnerable if it runs an affected release and has SSL VPN enabled, or IKEv2 remote-access VPN with client se...
+- **Source URL:** https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from the hacker news
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-16
+- **Headline / event:** Germany Sends Security Alerts to Keenadu-Infected Android Devices Using the Backdoor Itself Dec 16, 2026 Mobile Security / Malware Germany's Federal Office for Information Security (BSI) has begun displaying a warning on the screens of Android devices infected with Keenadu , a backdoor that ships from the factory in the firmware and preinstalled apps of low-cost tablets. The agency said it sends commands to the malware itself, over connections it has rerouted to its own servers, and the malware draws the warning on the screen. The notices began appearing today. The agency says it has never before warned users directly on their devices, and it has not said how many devices the notice has reached. The warning also removes nothing: an infected device still needs a clean firmware update. The genuine notice asks for nothing. It needs no tap on a link, no password, and no banking details, and a pop-up that asks for any of those is not the agency's. In its English version, the banner opens with the words "Potential malware has been detected on this device!", according to the notification code ...
+- **Source URL:** https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from the hacker news
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-16
+- **Headline / event:** Hackers Breach Julia Programming Language CI Systems, Steal AWS Keys and PyPI Tokens Dec 16, 2026 Supply Chain Security / DevSecOps Attackers stole live secrets from the continuous integration (CI) systems that build and ship the Julia programming language , including 4 AWS access keys and 2 PyPI publishing tokens, the project's maintainers disclosed this week. The access issue has been mitigated, and the maintainers do not believe users need to take any action. The project's own checks have turned up no tampered artifacts and no malicious releases of the Python packages those tokens could publish, but gaps in its logging mean the theft of package server access logs cannot be ruled out. It is the second compromise of the project's CI secrets this year, and it spread because a sealing key exposed in the earlier incident was reused for ecosystem-wide secrets and leaked again. Julia is an open-source language whose project says has been downloaded more than 100 million times. The trouble surfaced on the day of the disclosure, when the security team at turbopuffer , a vector-search company, repor...
+- **Source URL:** https://thehackernews.com/2026/12/hackers-breach-julia-programming.html
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from the hacker news
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-16
+- **Headline / event:** New Pendlock Rust Backdoor Runs Only on Attacker-Approved Computers to Evade Detection Dec 16, 2026 Cyber Espionage / Threat Intelligence Cybersecurity researchers have disclosed details of a new Rust backdoor called Pendlock that executes only on machines the operator has approved. The backdoor, according to Bitdefender, has been detected in two intrusions at a U.K. and an Italian organization. The malware was first detected in October 2026. "The stager fingerprints the host and waits as the server holds it in 'pending,' and only on approval does it receive the main implant," Bitdefender said . "That implant arrives re-encrypted with a fresh key and locked to the computer name the stager reported, so a copy taken anywhere else exits immediately." The approval gate mechanism is significant as it evades sandboxes and ensures each download is unique, thereby defeating hash-based detection. If the server response is "denied," no payload is released, and the stager exits. The attack leverages a known technique called environmental keying, which uses cryptography to constrain ex...
+- **Source URL:** https://thehackernews.com/2026/12/new-pendlock-rust-backdoor-runs-only-on.html
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from the hacker news
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-16
+- **Headline / event:** 24-year-old Oracle24Shell database flaw lets remote hackers run commands
+- **Source URL:** https://www.bleepingcomputer.com/news/security/24-year-old-oracle24shell-database-flaw-lets-remote-hackers-run-commands/
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from bleepingcomputer
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-16
+- **Headline / event:** RandReaper UEFI data wiper poses as Windows CHKDSK while erasing drives
+- **Source URL:** https://www.bleepingcomputer.com/news/security/randreaper-uefi-data-wiper-poses-as-windows-chkdsk-while-erasing-drives/
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from bleepingcomputer
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-16
+- **Headline / event:** Insurance giant MetLife discloses breach of groups benefits portals
+- **Source URL:** https://www.bleepingcomputer.com/news/security/insurance-giant-metlife-discloses-breach-of-groups-benefits-portals/
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from bleepingcomputer
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-16
+- **Headline / event:** CISA: Ransomware gangs now exploiting VMware auth bypass flaw
+- **Source URL:** https://www.bleepingcomputer.com/news/security/cisa-vmware-auth-bypass-flaw-now-exploited-in-ransomware-attacks/
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from bleepingcomputer
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-16
+- **Headline / event:** Resy dining reservation service taken offline after security incident
+- **Source URL:** https://www.bleepingcomputer.com/news/security/resy-dining-reservation-service-taken-offline-after-security-incident/
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from bleepingcomputer
+- **Status:** DISCOVERED
