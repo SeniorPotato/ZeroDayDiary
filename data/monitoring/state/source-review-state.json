@@ -422,7 +422,8 @@
       "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-gives-final-approval-order-requiring-fleetcor-pay-100-million-charging-unauthorized-fees",
       "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-secures-16-million-order-against-buy-now-pay-later-fintech-klarna-falsely-promising-buyer",
       "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-will-require-google-pay-record-1-billion-settle-charges-it-violated-childrens-privacy-law",
-      "https://www.ftc.gov/news-events/news/press-releases/2026/12/statements-closing-ftcs-investigation-syscos-proposed-acquisition-restaurant-depot"
+      "https://www.ftc.gov/news-events/news/press-releases/2026/12/statements-closing-ftcs-investigation-syscos-proposed-acquisition-restaurant-depot",
+      "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-announces-claims-process-companies-harmed-accessibes-deceptive-promises-about-its-automated-web"
     ],
     "iso-insights": [
       "https://www.iso.org/contents/news/insights/information%20security/intellectual-property-rights.html",
@@ -781,7 +782,8 @@
       "https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-giant-squid-photo-from-antarctic-ocean.html",
       "https://www.schneier.com/blog/archives/2026/12/stealing-cryptocurrency-using-look-alike-addresses.html",
       "https://www.schneier.com/blog/archives/2026/12/ai-solves-j-o-mauborgones-1915-cipher.html",
-      "https://www.schneier.com/blog/archives/2026/12/ai-recovers-typing-from-audio.html"
+      "https://www.schneier.com/blog/archives/2026/12/ai-recovers-typing-from-audio.html",
+      "https://www.schneier.com/blog/archives/2026/12/new-cryptanalytic-results-against-ecc.html"
     ],
     "the-hacker-news": [
       "https://thehackernews.com/",
@@ -2549,7 +2551,12 @@
       "https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html",
       "https://thehackernews.com/2026/12/rebuild-planet.html",
       "https://thehackernews.com/2026/12/gitlab-patches-critical-exiftool-flaw.html",
-      "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html"
+      "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html",
+      "https://thehackernews.com/2026/12/php-patches-four-potential-rce-flaws.html",
+      "https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html",
+      "https://thehackernews.com/2026/12/ai-generated-attack-on-bitcoin-and.html",
+      "https://thehackernews.com/2026/12/candiru-linked-wechat-exploit-enabled.html",
+      "https://thehackernews.com/2026/12/hackers-abuse-jsdelivr-and-lowes-cdns.html"
     ],
     "reddit-security": [
       "https://old.reddit.com/r/security/comments/1rpjcuw/mobile_patrol_paladin_security/",
@@ -4173,7 +4180,12 @@
       "https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/",
       "https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/",
       "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/",
-      "https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/"
+      "https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/",
+      "https://www.bleepingcomputer.com/news/security/germany-sends-android-device-alerts-to-keenadu-malware-victims/",
+      "https://www.bleepingcomputer.com/news/security/php-fixes-two-critical-rce-flaws-in-apache-mod-php/",
+      "https://www.bleepingcomputer.com/news/security/ftc-seeks-1-billion-google-settlement-over-childrens-gemini-privacy/",
+      "https://www.bleepingcomputer.com/news/security/nemesiis-exploitation-from-reconnaissance-to-ransomware/",
+      "https://www.bleepingcomputer.com/news/security/hackers-now-exploit-max-severity-sap-netweaver-flaw-in-attacks/"
     ]
   }
 }

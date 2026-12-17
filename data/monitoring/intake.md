@@ -31252,3 +31252,99 @@ Use this file for raw candidate events before triage.
 - **Initial category guess:** security
 - **Why it may matter:** newly detected through scheduled source review from bleepingcomputer
 - **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-17
+- **Headline / event:** FTC Announces Claims Process for Companies Harmed by accessiBe’s Deceptive Promises About its Automated Web Accessibility Tool
+- **Source URL:** https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-announces-claims-process-companies-harmed-accessibes-deceptive-promises-about-its-automated-web
+- **Source tier:** Tier 1
+- **Initial category guess:** privacy
+- **Why it may matter:** newly detected through scheduled source review from ftc press releases
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-17
+- **Headline / event:** New Cryptanalytic Results Against ECC
+- **Source URL:** https://www.schneier.com/blog/archives/2026/12/new-cryptanalytic-results-against-ecc.html
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from schneier on security
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-17
+- **Headline / event:** PHP Patches 5 Critical Flaws, Including Decades-Old Command Execution Bugs in Its Apache Module Dec 17, 2026 Vulnerability / Web Security The PHP development team has fixed 15 security flaws across all supported versions of the language, five of them rated critical. Two of the five have been part of PHP's Apache module since 2003 and 2005, according to the advisories published today. Where a server's setup allows it, each of the two lets an attacker without an account crash a worker process, and command execution has been demonstrated through both. The fixes are in PHP 8.2.37, 8.3.38, 8.4.29, 8.5.14, and 8.6.1. "The issues rated CRITICAL require either non-default configuration or uncommon setups," the security team said yesterday, and none of the advisories report attacks using the flaws. These are the five critical and three high-severity vulnerabilities, along with the project's CVSS 4.0 scores and the conditions required for exploitation: CVE-2026-151070 (CVSS score: 9.3) - An SQL command injection vulnerability that can allow an attacker to change the SQL statement that the applicat...
+- **Source URL:** https://thehackernews.com/2026/12/php-patches-four-potential-rce-flaws.html
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from the hacker news
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-17
+- **Headline / event:** AI Agents at Fortune 500 Firms Download Researcher-Planted Packages in Supply Chain Experiment Dec 17, 2026 AI Security / Enterprise Security Cybersecurity researchers have disclosed details of a new software supply chain attack vector that enables attackers to potentially deliver malicious code into Fortune 500 companies through their artificial intelligence (AI) agents without the need for compromising a single repository, modifying agent instructions, or requiring human interaction. At the heart of the attack lie AI agent skills, which are nothing but modular, reusable packages of instructions, scripts, and context, written in natural language, that extend an agent's capabilities. For instance, these skills can instruct the agent to install a package, clone a repository, or fetch specific documents. But as software projects get deleted or unpublished, repositories get renamed, or domains expire, and a skill now points to a name that no individual or entity owns, it opens the door to a new type of supply chain abuse, where an attacker can claim it and trick the agent to follow their instructions. Enter skill rot...
+- **Source URL:** https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from the hacker news
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-17
+- **Headline / event:** AI-Generated Attack on Bitcoin and Ethereum Cryptography Goes Public but Stays Impractical Dec 17, 2026 Cryptography / Cryptocurrency A new algorithm for breaking elliptic curve cryptography , the signature math that secures Bitcoin , Ethereum , and much else online, went public this week. Its author says it is mostly the work of an AI, and that no human has fully checked it. By his own rough estimate, it also cannot crack a real key faster than existing attacks, which are themselves far out of reach. Ethereum's developers are not waiting for the checking to finish. The Ethereum Foundation said last week, before the paper appeared, that it has put post-quantum security ahead of everything else on its roadmap, and test networks for the upgrade are already running. Kaiyi Zhang , a postdoctoral researcher at Tsinghua University , released the work on Tuesday. The paper claims a classical algorithm, needing no quantum computer, for the elliptic curve discrete logarithm problem, the hard math that stops anyone from computing a private key from a public one. The claimed running time is subexponential, meaning ...
+- **Source URL:** https://thehackernews.com/2026/12/ai-generated-attack-on-bitcoin-and.html
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from the hacker news
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-17
+- **Headline / event:** Candiru-Linked WeChat Exploit Enabled Zero-Click Code Execution on Android via Friend Requests Dec 17, 2026 Spyware / Mobile Security A friend request that the recipient never accepted was enough to allow an attacker to run code inside WeChat for Android once the target later opened or switched back to the app. Researchers at the University of Toronto's Citizen Lab reconstructed the attack, linked it to the spyware maker Candiru , and say Tencent fixed the underlying flaws in October. Candiru is an Israeli company that sells spyware to governments and has been on a U.S. trade blacklist since 2021 for tools used against government officials, journalists, and activists. The researchers found the exploit console in late September, on an internet-exposed server they tie to the company. The server surfaced while the lab was mapping Candiru infrastructure for an earlier investigation into spyware delivered through targeted ads, according to the report it published today. Logs exposed on the server showed the exploit had been fired at phone numbers in Israel, Finland, China, and Yemen. Neither the logs nor t...
+- **Source URL:** https://thehackernews.com/2026/12/candiru-linked-wechat-exploit-enabled.html
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from the hacker news
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-17
+- **Headline / event:** Hackers Abuse jsDelivr and Lowe's CDNs to Deploy WebRTC Payment Card Skimmers Dec 17, 2026 Cybercrime / Web Security Cybersecurity researchers have disclosed details of a WebRTC-based skimmer malware on eight sites by abusing the jsDelivr content delivery network (CDN). "It serves malicious JavaScript from the genuine jsDelivr CDN, disguised as Vue, jQuery and Bootstrap," Reflectiz security researcher Or Sahar said . "The loader opens a WebRTC data channel on UDP port 40000 and runs code it receives with eval." The activity mirrors a campaign called PaperCut that Guardio reported late last month, in which about 80 U.S. newspaper websites, including the Boston Herald, the Denver Post and the New York Daily News, were targeted through a shared checkout form hosted by the payment processor Payway. The November campaign involved the attackers making a single-line change to the card form: adding a tag pointing to a 12 KB JavaScript file ("jQuery.1.3.1.js") hosted on GitHub that's delivered via jsDelivr. The GitHub payload, for its part, is a remo... </body>
+- **Source URL:** https://thehackernews.com/2026/12/hackers-abuse-jsdelivr-and-lowes-cdns.html
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from the hacker news
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-17
+- **Headline / event:** Germany sends Android device alerts to Keenadu malware victims
+- **Source URL:** https://www.bleepingcomputer.com/news/security/germany-sends-android-device-alerts-to-keenadu-malware-victims/
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from bleepingcomputer
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-17
+- **Headline / event:** PHP fixes two critical RCE flaws in Apache mod_php
+- **Source URL:** https://www.bleepingcomputer.com/news/security/php-fixes-two-critical-rce-flaws-in-apache-mod-php/
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from bleepingcomputer
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-17
+- **Headline / event:** FTC seeks $1 billion Google settlement over children’s Gemini
+- **Source URL:** https://www.bleepingcomputer.com/news/security/ftc-seeks-1-billion-google-settlement-over-childrens-gemini-privacy/
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from bleepingcomputer
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-17
+- **Headline / event:** NemesIIS exploitation: From reconnaissance to
+- **Source URL:** https://www.bleepingcomputer.com/news/security/nemesiis-exploitation-from-reconnaissance-to-ransomware/
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from bleepingcomputer
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-17
+- **Headline / event:** Hackers now exploit max-severity SAP NetWeaver flaw in attacks
+- **Source URL:** https://www.bleepingcomputer.com/news/security/hackers-now-exploit-max-severity-sap-netweaver-flaw-in-attacks/
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from bleepingcomputer
+- **Status:** DISCOVERED
