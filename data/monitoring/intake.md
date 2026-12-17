@@ -31156,3 +31156,99 @@ Use this file for raw candidate events before triage.
 - **Initial category guess:** security
 - **Why it may matter:** newly detected through scheduled source review from bleepingcomputer
 - **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-17
+- **Headline / event:** CISA Adds 22 Known Exploited Vulnerabilities to Catalog
+- **Source URL:** https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from cisa cybersecurity advisories
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-17
+- **Headline / event:** Statements on the Closing of the FTC’s Investigation of Sysco’s Proposed Acquisition of Restaurant Depot
+- **Source URL:** https://www.ftc.gov/news-events/news/press-releases/2026/12/statements-closing-ftcs-investigation-syscos-proposed-acquisition-restaurant-depot
+- **Source tier:** Tier 1
+- **Initial category guess:** privacy
+- **Why it may matter:** newly detected through scheduled source review from ftc press releases
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-17
+- **Headline / event:** Hackers Exploit Critical FortiWeb Flaw to Plant Admin Backdoors that Survive Patching Dec 17, 2026 Vulnerability / Network Security A newly patched critical security flaw impacting Fortinet FortiWeb has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-142383 (CVSS score: 9.8), refers to a path traversal flaw in the GUI component of FortiWeb that could allow a remote unauthenticated attacker to bypass authentication and execute any requests as an administrator. Patches for the vulnerability were released last week. It affects the following versions - FortiWeb 8.0.2 through 8.0.5 (Upgrade to 8.0.6 or above) FortiWeb 7.6.5 through 7.6.9 (Upgrade to 7.6.10 or above) FortiWeb 7.4.10 through 7.4.13 (Upgrade to 7.4.14 or above) FortiWeb 7.2.12 (Upgrade to 7.2.13 or above) According to Lava Security, the first signs of active exploitation of the flaw targeting its honeypots were detected on December 15, 2026, with unknown attackers leveraging the flaw to create backdoor administrator accounts on the FortiWeb. "A day later, an intruder logged in with a backdoor ...
+- **Source URL:** https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from the hacker news
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-17
+- **Headline / event:** Two Redis Engineers' GitHub Accounts Hijacked in Attack Targeting Linux Package-Signing Key Dec 16, 2026 DevSecOps / Supply Chain Security An attacker used two Redis engineers' GitHub accounts on Monday to push secret-dumping workflows to nine of Redis's code repositories, according to two security firms. Redis confirmed the attack on December 16. Two of those workflows reached for the part of Redis's build system that holds the key used to sign its Linux software packages. The attacker did obtain secrets. In a statement published December 16, Redis said the malicious workflows exposed credentials in its internal repositories, and that the attacker separately retrieved backup data from 26 customer databases. No tampered software release has turned up. Redis says it has found no confirmed tampering of its packages or container images in the records reviewed so far, and that its release review continues. Redis now traces the intrusion to December 13, the day before the pushes, when the attacker gained access to a service the company uses to manage software test results and, later that day, used a compro...
+- **Source URL:** https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from the hacker news
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-17
+- **Headline / event:** Rebuild the planet Dec 16, 2026 Software Security / Vulnerability Research For the last twelve months, I’ve worried that I was overestimating how fast this would change. Every time I looked back, I’d underestimated it. I hope I’m not making that mistake again right now. Every single person and company I’ve talked to with frontier access is staring at a wall. We are too. We’re finding more terrible vulnerabilities than we know how to upstream, and they’re coming in faster than they’re getting out. Except we’re all locked in a car headed straight at that wall, and it’s speeding up. The open models are three months behind the frontier ones today. This week’s shitstorm of vulnerabilities in PHP, Brotli, GitLab, and more was all discovered three months ago. We’re kind of out of time already. We’re all so numb to the vulnerabilities themselves that it’s basically “RCE or bust.” No one is even trying to report things without a full kit. The maintainers and vendors are even more numb because they got inundated with slop reports for a year, and right when...
+- **Source URL:** https://thehackernews.com/2026/12/rebuild-planet.html
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from the hacker news
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-17
+- **Headline / event:** GitLab Patches Critical ExifTool Flaw That Could Enable Code Execution via Crafted Images Dec 16, 2026 Vulnerability / DevSecOps GitLab has released security updates for Community Edition (CE) and Enterprise Edition (EE) to address a critical flaw in the Image::ExifTool library that could be exploited to execute arbitrary Perl code. The vulnerability , tracked as CVE-2026-151084, affects Image::ExifTool versions from 13.20 before 13.68 for Perl. "This release addresses the security issue CVE-2026-151084, a vulnerability in ExifTool versions from 13.20 before 13.68 that evaluates Perl code from a specially crafted JSON object in image metadata when copying tags," GitLab said in an advisory. "The fix updates the version of ExifTool bundled with GitLab. This issue has been remediated on GitLab.com, and in GitLab CE/EE versions 19.6.4, 19.5.11, and 19.4.13. In GitLab, under certain conditions, this could have resulted in code execution." The shortcoming affects the following versions of GitLab CE/EE - From 18.7.0 before 19.4.13 From 19.5 before 19.5.11 From 19.6 before 19.6....
+- **Source URL:** https://thehackernews.com/2026/12/gitlab-patches-critical-exiftool-flaw.html
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from the hacker news
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-17
+- **Headline / event:** Hackers Exploit CVSS 10.0 SAP NetWeaver Flaw to Target Privileged Accounts Dec 16, 2026 Vulnerability / Enterprise Security Threat actors are actively exploiting a now-patched, maximum-severity security flaw impacting the SAP NetWeaver AS ABAP and ABAP Platform, according to Onapsis . The vulnerability in question is CVE-2026-120017 (CVSS score: 10.0), which relates to a case of missing authentication in SAP NetWeaver AS ABAP and ABAP Platform. It was patched by SAP last month. "SAP NetWeaver AS ABAP and ABAP Platform does not perform sufficient verification of incoming authentication assertions under certain configurations," according to a description of the vulnerability on CVE.org. "An unauthenticated attacker could submit specially crafted data to bypass authentication and impersonate arbitrary users, including privileged accounts. Successful exploitation could cause a full system compromise, with the impact potentially extending to connected components and systems beyond the affected system." In the second week of December 2026, SAP security company Onapsis said it dete...
+- **Source URL:** https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from the hacker news
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-17
+- **Headline / event:** US Justice Department confirms cyberattack amid AI hacking wave
+- **Source URL:** https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from bleepingcomputer
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-17
+- **Headline / event:** Luxury watchmaker OMEGA discloses data breach impacting customers
+- **Source URL:** https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from bleepingcomputer
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-17
+- **Headline / event:** Hostelworld data breach exposes guest bookings, contact details
+- **Source URL:** https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from bleepingcomputer
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-17
+- **Headline / event:** Hackers exploit critical FortiWeb flaw to create rogue admin accounts
+- **Source URL:** https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from bleepingcomputer
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-17
+- **Headline / event:** Cisco warns of max severity ASA, FTD firewall flaw exploited in attacks
+- **Source URL:** https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from bleepingcomputer
+- **Status:** DISCOVERED
