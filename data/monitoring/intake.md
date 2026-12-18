@@ -31436,3 +31436,99 @@ Use this file for raw candidate events before triage.
 - **Initial category guess:** security
 - **Why it may matter:** newly detected through scheduled source review from bleepingcomputer
 - **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-18
+- **Headline / event:** Joint statement on the increased level of cyber threat activities across the Union
+- **Source URL:** https://www.enisa.europa.eu/news/joint-statement-on-the-increased-level-of-cyber-threat-activities-across-the-union
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from enisa news
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-18
+- **Headline / event:** AI Used to Recover Shredded Documents
+- **Source URL:** https://www.schneier.com/blog/archives/2026/12/ai-used-to-recover-shredded-documents.html
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from schneier on security
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-18
+- **Headline / event:** Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft Dec 18, 2026 AI Security / Vulnerability Flaws in the LiteLLM proxy could let a caller with any valid key take full administrative control of the gateway and read the secrets it holds, including AI provider keys and its master key, the project's maintainers disclosed today in five security advisories. LiteLLM is an open-source AI gateway that sits between a company's applications and its AI model providers, holding the keys for those providers and issuing its own limited keys, called virtual keys, to callers. Two of the advisories are rated critical, at 9.9 and 9.8 out of 10. Releases 1.108.33, 1.112.9, 1.113.7 and 1.114.1 fix the full set. One of the two critical paths needed no key at all on older versions of the proxy. The maintainers closed that route in releases 1.108.21 and 1.111.1, separately and earlier than the rest of the fixes. The 9.9-rated flaw is the most direct route. A caller with any virtual key, even one limited to a single model, could point a provider request at an address of their choosin...
+- **Source URL:** https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from the hacker news
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-18
+- **Headline / event:** Suspected Iranian Hackers Use Fake Atlantic Council and CBS News Sites to Deliver Backdoors Dec 18, 2026 Cyber Espionage / Malware A suspected Iranian cyber espionage campaign has leveraged fake Atlantic Council and CBS News pages to host macOS and Windows backdoors, according to new findings from Iru. It's assessed that the goal of the campaign is to target think-tank fellows, former officials, and outside experts. First signs of the activity were recorded in July 2026. "The July and December infrastructure point to the same audience: each lure and command-and-control (C2) domain names a policy institution, a news outlet, or politics, while the download name RandApp borrows the RAND Corporation's name," Iru security researcher Cristian Molina said. "Both lures mimic the meeting and guest-booking routines these experts follow in their work—routines that documented espionage campaigns have exploited since 2021." The lookalike Atlantic Council portal ("meet.atlanticcouncil[.]co") is designed to serve a bogus Cloudflare verification check that employs a ClickFix-style l...
+- **Source URL:** https://thehackernews.com/2026/12/suspected-iranian-hackers-use-fake.html
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from the hacker news
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-18
+- **Headline / event:** How to Prove Your AI Guardrails Stop Real Attacks Dec 18, 2026 AI Security / Threat Simulation Security teams test their firewalls, EDR systems, and email gateways on a schedule, because experience has taught them that a configured control is not necessarily an effective one. The controls around AI applications haven't progressed to the same standard yet. Most went into production configured, switched on, and reported as done, without facing a real prompt injection or jailbreak. And when one fails, the application still returns a normal text response or takes an action, at normal latency, with no error or alert. That response can contain its system prompt or a customer record, and that action can be an agent disabling multi-factor authentication (MFA) or running a remote shell script. So when leadership asks whether the AI is secure, the answer most teams have is "well, we turned the guardrail on." Replacing that answer with evidence takes three steps: test the guardrail the way a real attacker would, fix the gaps where things slip through, and run a valida...
+- **Source URL:** https://thehackernews.com/2026/12/how-to-prove-your-ai-guardrails-stop.html
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from the hacker news
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-18
+- **Headline / event:** Apache Traffic Server Patches 39 Vulnerabilities, Including Two CVSS 3.1 Flaws Scoring 10.0 Dec 18, 2026 Vulnerability / Web Security The Apache Software Foundation has fixed 39 security flaws in Apache Traffic Server , an open-source caching proxy that sits in front of websites and content delivery networks. Two of the most serious let an attacker slip hidden requests past the proxy, and a third makes it skip IP-based access rules in some 10.2.x configurations. The fixes are in versions 9.2.17 and 10.2.2, released on Tuesday. Two flaws carry the maximum CVSS 3.1 score of 10.0, though the project rates both as Important and they drop to 7.8 under CVSS 4.0. No exploitation of any of the 39 has been reported so far. The 10.0 scores belong to CVE-2026-150577 , one of the two smuggling flaws, and CVE-2026-150543 , the access-rule flaw. The third headline issue, CVE-2026-150536 , scores 9.3 under CVSS 3.1 and 9.2 under CVSS 4.0, and it affects far more releases than either. Apache rates 5 of the 39 Important, 33 Moderate and 1 Low. Eight reach a critical-range score of 9.0 or higher under at least one of the t...
+- **Source URL:** https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from the hacker news
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-18
+- **Headline / event:** CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal Dec 18, 2026 Vulnerability / Network Security The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has added three security flaws impacting Ping Identity PingAM, Barracuda Email Security Gateway (ESG), and Drupal Core to its Known Exploited Vulnerabilities ( KEV ) catalog, citing evidence of active exploitation. The first vulnerability is CVE-2026-133146 (CVSS score: 9.5), an incomplete list of disallowed inputs vulnerability in Ping Identity PingAM that could allow an attacker to register a username matching a reserved identity and gain temporary, unintended elevated access. "The issue affects default, unhardened self-hosted deployments when self-service registration is exposed in the top-level realm, including certain deployments using PingIDM or ForgeOps," CISA said about CVE-2026-133146. The addition of the vulnerability to the KEV catalog comes as CISA removed CVE-2026-80325 and CVE-2026-80326 (CVSS scores: 9.3), two critical flaws affecting Ping Identity PingIDM (formerly ForgeRock Identity Mana...
+- **Source URL:** https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from the hacker news
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-18
+- **Headline / event:** Chatbots Are Your Frontline and Your Biggest Risk
+- **Source URL:** https://www.bleepingcomputer.com/news/security/chatbots-are-your-frontline-and-your-biggest-risk/
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from bleepingcomputer
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-18
+- **Headline / event:** New Barracuda ESG vulnerability exploited in zero-day attacks
+- **Source URL:** https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from bleepingcomputer
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-18
+- **Headline / event:** Deloitte data breach exposed info of nearly 390,000 employees
+- **Source URL:** https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from bleepingcomputer
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-18
+- **Headline / event:** SonicWall warns of critical SMA1000 flaw targeted in attacks
+- **Source URL:** https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from bleepingcomputer
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-18
+- **Headline / event:** 1Password links November security breach to fake job interview
+- **Source URL:** https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from bleepingcomputer
+- **Status:** DISCOVERED
