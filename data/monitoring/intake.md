@@ -31348,3 +31348,91 @@ Use this file for raw candidate events before triage.
 - **Initial category guess:** security
 - **Why it may matter:** newly detected through scheduled source review from bleepingcomputer
 - **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-18
+- **Headline / event:** CISA Adds Three Known Exploited Vulnerabilities to Catalog
+- **Source URL:** https://www.cisa.gov/news-events/alerts/2026/12/17/cisa-adds-three-known-exploited-vulnerabilities-catalog
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from cisa cybersecurity advisories
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-18
+- **Headline / event:** FTC, DOJ Issue Antitrust Policy Statement on ‘Reverse Acquihires’
+- **Source URL:** https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-doj-issue-antitrust-policy-statement-reverse-acquihires
+- **Source tier:** Tier 1
+- **Initial category guess:** privacy
+- **Why it may matter:** newly detected through scheduled source review from ftc press releases
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-18
+- **Headline / event:** Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution Dec 18, 2026 Vulnerability / Enterprise Security ServiceNow has shipped updates to fix three security flaws in the ServiceNow AI Platform, including one critical-rated flaw that could allow arbitrary code execution on an affected instance. Tracked as CVE-2026-138442 (CVSS score: 9.3), the vulnerability is a sandbox escape flaw that could enable an unauthenticated user to bypass script sandbox restrictions and execute arbitrary code. "ServiceNow detected limited exploitation of this vulnerability prior to remediation, and customers identified as affected were notified directly," according to a description of the flaw on CVE.org. "We recommend customers promptly apply appropriate updates or upgrade to a patched release if they have not already done so." The company did not disclose when the attacks began, how many organizations are affected, and whether these efforts were successful. ServiceNow has deployed an update to hosted instances, and provided the update to its partners and self-hosted customers. ...
+- **Source URL:** https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from the hacker news
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-18
+- **Headline / event:** SonicWall Warns of Suspected Exploitation Attempts Targeting Critical SMA 1000 Vulnerability Dec 18, 2026 Vulnerability / Network Security SonicWall has released security fixes to address a critical vulnerability impacting SMA 1000 Series appliances that's believed to have witnessed exploitation attempts in the wild. The vulnerability, tracked as CVE-2026-152654 (CVSS score: 9.8), has been described as a case of authentication bypass in the management API. "The management console REST API of SonicWall SMA 1000 Series appliances running firmware version 12.4.x has an authentication bypass vulnerability," SonicWall said in an advisory. "A remote, unauthenticated attacker who can reach the management interface can read the appliance configuration, including can change security-relevant settings. On appliances where SSH is reachable, the attacker may be able to take control of the underlying operating system." The issue impacts SMA 1000 models 6210, 7210, and 8200v running 12.4.3-03670 (platform-hotfix) and older versions. It does not affect the following products - SMA1000 models 6210...
+- **Source URL:** https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from the hacker news
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-18
+- **Headline / event:** Four Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts Dec 18, 2026 Virtualization / Vulnerability Broadcom on Thursday released updates to address 13 security vulnerabilities impacting VMware ESX, vCenter, Workstation, Fusion, and Remote Console, including four critical issues that could be exploited to execute arbitrary code on the system. The vulnerabilities are listed below - CVE-2026-149556 (CVSS score: 9.3) - A heap out-of-bounds memory access vulnerability in the SVGA device virtual PCI graphics adapter of VMware ESX, Workstation, and Fusion that could allow a malicious actor with local administrative privileges on a virtual machine that has 3D graphics acceleration enabled to execute code on the host. (Fixed in CVE-2026-149557 (CVSS score: 9.3) - A heap-overflow vulnerability in the shared folders feature supporting 9PFS of VMware Workstation and Fusion that could allow a malicious actor with local administrative privileges on a virtual machine that has shared folders enabled to execute code on the host. (The 9PFS feature is disabled by default.) CVE-20...
+- **Source URL:** https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from the hacker news
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-18
+- **Headline / event:** Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution Dec 17, 2026 Vulnerability / Software Security A critical flaw in the JSON.parse() function built into Node.js 26 lets a remote attacker who can send JSON to an application crash it, no login needed. One privately reported exploit, reproduced by the Node.js project's security team, went further and ran code on the server. The project disclosed the flaw yesterday and urges everyone on the 26 line to upgrade to version 26.15.1 and restart their services. Node.js 22 and 24 are not affected. The flaw, tracked as CVE-2026-143945 , is a memory corruption bug in V8, the engine that runs JavaScript inside Node.js. That puts it in the runtime itself, not in an npm package or in an application's own code. The OpenJS Foundation, which assigned the CVE, scores the flaw 9.8 out of 10 in its CVE record . Every 26.x release before 26.15.1 is affected, according to the security advisory . That includes 26.15.0, which arrived in last week's earlier security release carrying fixes for 17 other flaws. The lines and their ...
+- **Source URL:** https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from the hacker news
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-18
+- **Headline / event:** ThreatsDay: 18-Second Account Hijack, AI-Powered Bank Hacks, 100+ Critical Flaws and 17 More Stories Dec 17, 2026 Hacking News / Cybersecurity How much work does a hacker actually have to do these days? Less than you might think. Taking over an account can be a matter of seconds. Finding vulnerable servers has become a numbers game. And AI is getting rather good at handling the tedious bits of breaking into things. What's interesting this week is how little some of these attacks depend on new technology. Old bugs are still paying off. Fake downloads still work. Medical records are still sitting where strangers can reach them. Even software meant for investigating cybercrime is being used as bait. Meanwhile, researchers are finding weaknesses in the very AI tools that are supposed to help with security. There's quite a bit worth knowing before everyone disappears for the holidays. Here are the stories.
+- **Source URL:** https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from the hacker news
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-18
+- **Headline / event:** Redis suffers security breach exposing customer database backups
+- **Source URL:** https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from bleepingcomputer
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-18
+- **Headline / event:** TikTok fined $2 bilion in Europe over addictive design
+- **Source URL:** https://www.bleepingcomputer.com/news/security/eu-fines-tiktok-record-2-billion-over-addictive-design/
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from bleepingcomputer
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-18
+- **Headline / event:** New GhostBroker Android malware uses 133 exploits to root devices
+- **Source URL:** https://www.bleepingcomputer.com/news/security/new-ghostbroker-android-malware-uses-133-exploits-to-root-devices/
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from bleepingcomputer
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-18
+- **Headline / event:** Booking.com warns of third-party breach exposing ID verification data
+- **Source URL:** https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from bleepingcomputer
+- **Status:** DISCOVERED
