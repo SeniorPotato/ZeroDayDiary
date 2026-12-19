@@ -31532,3 +31532,83 @@ Use this file for raw candidate events before triage.
 - **Initial category guess:** security
 - **Why it may matter:** newly detected through scheduled source review from bleepingcomputer
 - **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-19
+- **Headline / event:** CISA Adds 10 Known Exploited Vulnerabilities to Catalog
+- **Source URL:** https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from cisa cybersecurity advisories
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-19
+- **Headline / event:** Friday Squid Blogging: Two Hours of Squid
+- **Source URL:** https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-two-hours-of-squid.html
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from schneier on security
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-19
+- **Headline / event:** New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks Dec 18, 2026 Malware / Cyber Attacks ClickFix social engineering lures served on compromised WordPress sites and delivered via the KongTuke traffic distribution system ( TDS ) are being used to deploy a new Rust-based backdoor called SUOMIRAT . "SUOMIRAT is delivered as a malicious loader DLL that decrypts, decompresses, and manually maps an embedded Rust agent into memory," Elastic Security Labs researchers Daniel Stepanic and Jia Yu Chan wrote in a technical report shared with The Hacker News. "Observed samples abuse a legitimately signed Embarcadero binary as the host executable that runs the loader DLL." The activity is being tracked by Elastic under the moniker REF1732 , describing the malware as an evolution of a DLL artifact that Palo Alto Networks Unit 42 first documented in August 2026 as being distributed using ClickFix attacks and launched via DLL sideloading ("mozglue.dll") using legitimate signed Mozilla Firefox binaries ("plugin-container.exe"). The malwar...
+- **Source URL:** https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from the hacker news
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-19
+- **Headline / event:** Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs Dec 18, 2026 Vulnerability / Cyber Attack Mitel on Thursday confirmed that threat actors are exploiting eight vulnerabilities in MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI), days after it released an updated hardening script to help customers mitigate their exposure. The list of exploited vulnerabilities is below - CVE-2026-146888 (CVSS score: 9.0) - A command injection vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an unauthenticated remote attacker with prior knowledge of an active conference call identifier to execute arbitrary commands within the context of the system due to insufficient parameter sanitization and achieve remote code execution. CVE-2026-146879 (CVSS score: 6.5) - A use of hard-coded credentials vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an unauthenticated remote attacker to gain unauthorized access to conferencing functionality due to the embedded service account credentials, and crea...
+- **Source URL:** https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from the hacker news
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-19
+- **Headline / event:** 1Password Hack Began With a Fake Job Interview and Led to Customer Account Data Theft Dec 18, 2026 DevSecOps / Social Engineering An attacker used a stolen developer token to push unreviewed code to one of 1Password 's production services and download customer account records before responders rolled the service back, the password manager said in two reports published yesterday. The company found no evidence that encrypted vaults or the keys that protect them were accessed or downloaded. The company disclosed the theft on November 25 and said an employee's corporate GitHub account had been compromised, but not how. The new reports supply the answer, starting with a fake job interview. The intrusion began on LinkedIn, where a fake recruiter approached one of the company's developers about a backend job at a large European financial technology company and sent a coding exercise. The developer ran it on a personal computer on November 14, and the exercise carried malicious code. From that computer, "our investigation indicates," the attacker crossed an existing SSH connection to the d...
+- **Source URL:** https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from the hacker news
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-19
+- **Headline / event:** Hackers Exploit Two More Acronis Backup Flaws in cPanel Privilege Escalation Attacks Dec 18, 2026 Vulnerability / Cyber Attack Attackers have used two more flaws in the Acronis Backup plugin for cPanel & WHM in "limited, targeted attacks," Acronis, the backup and data protection company, said this week. Both are high-severity privilege escalation flaws, meaning an attacker who already holds a low-privileged account on an affected Linux hosting server could use them to gain more access. A fixed build, 1.9.3.1039, is available. The plugin connects servers managed via cPanel and WHM to the company's cloud backup service, backing up and restoring hosting accounts, websites, databases, and mailboxes. The two flaws received public CVE records yesterday, as CVE-2026-152070 and CVE-2026-152079 , each rated 8.8 out of 10 by the company. The Canadian Centre for Cyber Security issued an alert about them the same day. CVE-2026-152070 ( security advisory ) comes from improper authorization in the plugin's system log collection. CVE-2026-152079 ( advisory entry ) is an operating system com...
+- **Source URL:** https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from the hacker news
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-19
+- **Headline / event:** Polish energy giants hit by cyberattacks disrupting gas station sales
+- **Source URL:** https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from bleepingcomputer
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-19
+- **Headline / event:** Quest Diagnostics breach exposes health data of 2.45 million patients
+- **Source URL:** https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from bleepingcomputer
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-19
+- **Headline / event:** FreshBooks takes accounting platform offline after security threat
+- **Source URL:** https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from bleepingcomputer
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-19
+- **Headline / event:** Side-channel attack could leak 1Password vault data to any site
+- **Source URL:** https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from bleepingcomputer
+- **Status:** DISCOVERED
