@@ -1,104 +1,54 @@
 {
-  "generatedAt": "2026-12-19T05:18:26.822Z",
-  "packetPath": "data/monitoring/review-packets/2026-12-19T051826Z.md",
+  "generatedAt": "2026-12-19T17:08:10.798Z",
+  "packetPath": "data/monitoring/review-packets/2026-12-19T170810Z.md",
   "candidates": [
     {
       "discovered": "2026-12-19",
-      "title": "CISA Adds 10 Known Exploited Vulnerabilities to Catalog",
-      "link": "https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog",
+      "title": "Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP Dec 19, 2026 Linux / Vulnerability A critical flaw in the Linux kernel's TCP code has been triggered over a single ordinary TCP connection, in a lab test that Google Project Zero researcher Jann Horn published yesterday. The result shows that a server is not out of the flaw's reach just because Multipath TCP is switched off. A kernel fix has been available since October. Horn ran the test on a modified kernel that widened the flaw's timing window, and his report does not claim the technique is practical for real attacks. The flaw, tracked as CVE-2026-98432 , is a race in the code that sets up new IPv4 TCP connections. The kernel hands a connection request's IP options to the new socket without copying them, and a badly timed retransmission can leave one processor core reading those options after another has freed them, a bug type called a use-after-free. The bug has been present since kernel version 4.4, which means unpatched systems going back years carry it wherever they accept inbound IPv4 T...",
+      "link": "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html",
       "tier": "Tier 1",
       "category": "security",
-      "slug": "cisa-adds-10-known-exploited-vulnerabilities-to-catalog",
-      "sourceId": "cisa-advisories",
-      "source": "CISA Cybersecurity Advisories"
-    },
-    {
-      "discovered": "2026-12-19",
-      "title": "Friday Squid Blogging: Two Hours of Squid",
-      "link": "https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-two-hours-of-squid.html",
-      "tier": "Tier 1",
-      "category": "security",
-      "slug": "friday-squid-blogging-two-hours-of-squid",
-      "sourceId": "schneier-on-security",
-      "source": "Schneier on Security"
-    },
-    {
-      "discovered": "2026-12-19",
-      "title": "New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks Dec 18, 2026 Malware / Cyber Attacks ClickFix social engineering lures served on compromised WordPress sites and delivered via the KongTuke traffic distribution system ( TDS ) are being used to deploy a new Rust-based backdoor called SUOMIRAT . \"SUOMIRAT is delivered as a malicious loader DLL that decrypts, decompresses, and manually maps an embedded Rust agent into memory,\" Elastic Security Labs researchers Daniel Stepanic and Jia Yu Chan wrote in a technical report shared with The Hacker News. \"Observed samples abuse a legitimately signed Embarcadero binary as the host executable that runs the loader DLL.\" The activity is being tracked by Elastic under the moniker REF1732 , describing the malware as an evolution of a DLL artifact that Palo Alto Networks Unit 42 first documented in August 2026 as being distributed using ClickFix attacks and launched via DLL sideloading (\"mozglue.dll\") using legitimate signed Mozilla Firefox binaries (\"plugin-container.exe\"). The malwar...",
-      "link": "https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html",
-      "tier": "Tier 1",
-      "category": "security",
-      "slug": "new-rust-based-suomirat-backdoor-with-worming-capabilities-deployed-via-clickfix-attacks-d",
+      "slug": "google-finds-new-way-to-trigger-critical-linux-kernel-flaw-without-multipath-tcp-dec-19-20",
       "sourceId": "the-hacker-news",
       "source": "The Hacker News"
     },
     {
       "discovered": "2026-12-19",
-      "title": "Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs Dec 18, 2026 Vulnerability / Cyber Attack Mitel on Thursday confirmed that threat actors are exploiting eight vulnerabilities in MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI), days after it released an updated hardening script to help customers mitigate their exposure. The list of exploited vulnerabilities is below - CVE-2026-146888 (CVSS score: 9.0) - A command injection vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an unauthenticated remote attacker with prior knowledge of an active conference call identifier to execute arbitrary commands within the context of the system due to insufficient parameter sanitization and achieve remote code execution. CVE-2026-146879 (CVSS score: 6.5) - A use of hard-coded credentials vulnerability in the Audio, Web and Video Conferencing (AWV) component that could allow an unauthenticated remote attacker to gain unauthorized access to conferencing functionality due to the embedded service account credentials, and crea...",
-      "link": "https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html",
+      "title": "Five Fake Meta Muse Apps on Apple's App Store Hijack Facebook Accounts Despite 2FA Dec 19, 2026 Artificial Intelligence / Data Privacy Meta is introducing a new optional feature called Interests to its Muse artificial intelligence (AI) agent that lets it share users' interests and shopping preferences with Facebook and Instagram. \"This will help personalise your experience and show you better content, including more relevant ads and shopping recommendations,\" the social media giant said . The company has described Interests as a summary of a user's conversations with Muse, noting that it's rolling out the feature to work with partners and solicit user feedback. It also stressed that the content will not be used to serve personalized ads before March 31, 2027. The fundamental idea is that information gleaned from a user's chat with Muse will be used to deliver tailored content or ads they see on Facebook or Instagram. As an example, Meta said a user might see more Reels featuring scenic trails and ads about hiking gear if they have been chatting with Muse about hiking. In addition, Me...",
+      "link": "https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html",
       "tier": "Tier 1",
       "category": "security",
-      "slug": "hackers-exploit-eight-mitel-micollab-and-mivoice-flaws-including-critical-rce-bugs-dec-18-",
+      "slug": "five-fake-meta-muse-apps-on-apple-s-app-store-hijack-facebook-accounts-despite-2fa-dec-19-",
       "sourceId": "the-hacker-news",
       "source": "The Hacker News"
     },
     {
       "discovered": "2026-12-19",
-      "title": "1Password Hack Began With a Fake Job Interview and Led to Customer Account Data Theft Dec 18, 2026 DevSecOps / Social Engineering An attacker used a stolen developer token to push unreviewed code to one of 1Password 's production services and download customer account records before responders rolled the service back, the password manager said in two reports published yesterday. The company found no evidence that encrypted vaults or the keys that protect them were accessed or downloaded. The company disclosed the theft on November 25 and said an employee's corporate GitHub account had been compromised, but not how. The new reports supply the answer, starting with a fake job interview. The intrusion began on LinkedIn, where a fake recruiter approached one of the company's developers about a backend job at a large European financial technology company and sent a coding exercise. The developer ran it on a personal computer on November 14, and the exercise carried malicious code. From that computer, \"our investigation indicates,\" the attacker crossed an existing SSH connection to the d...",
-      "link": "https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html",
+      "title": "Hackers Exploit Two Acronis Backup Plugin Flaws Threatening Linux Hosting Servers Dec 19, 2026 Cyber Attacks / Vulnerability The U.S. Cybersecurity and Infrastructure Security Agency (CISA), on Friday, added two high-severity security vulnerabilities impacting impacting Acronis Backup plugin for cPanel and WebHost Manager (WHM) to its Known Exploited Vulnerabilities ( KEV ) catalog, following reports of active exploitation. The pair of vulnerabilities affects the Acronis Backup plugin for cPanel and WHM for Linux before build 1.9.3.1039. They have been patched in version 1.9.3 HF5 released earlier this week. CVE-2026-152070 (CVSS score: 8.8) has been described as an improper authorization vulnerability in the system log collection component that could lead to local privilege escalation. CVE-2026-152079 (CVSS score: 8.8) is an operating system command injection bug that also allows for local privilege escalation. As previously reported by The Hacker News, their addition to the KEV catalog comes after the Canadian Centre for Cyber Security noted in an advisory that \"CVE-2026-152070 and CVE-2026-1...",
+      "link": "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html",
       "tier": "Tier 1",
       "category": "security",
-      "slug": "1password-hack-began-with-a-fake-job-interview-and-led-to-customer-account-data-theft-dec-",
+      "slug": "hackers-exploit-two-acronis-backup-plugin-flaws-threatening-linux-hosting-servers-dec-19-2",
       "sourceId": "the-hacker-news",
       "source": "The Hacker News"
     },
     {
       "discovered": "2026-12-19",
-      "title": "Hackers Exploit Two More Acronis Backup Flaws in cPanel Privilege Escalation Attacks Dec 18, 2026 Vulnerability / Cyber Attack Attackers have used two more flaws in the Acronis Backup plugin for cPanel & WHM in \"limited, targeted attacks,\" Acronis, the backup and data protection company, said this week. Both are high-severity privilege escalation flaws, meaning an attacker who already holds a low-privileged account on an affected Linux hosting server could use them to gain more access. A fixed build, 1.9.3.1039, is available. The plugin connects servers managed via cPanel and WHM to the company's cloud backup service, backing up and restoring hosting accounts, websites, databases, and mailboxes. The two flaws received public CVE records yesterday, as CVE-2026-152070 and CVE-2026-152079 , each rated 8.8 out of 10 by the company. The Canadian Centre for Cyber Security issued an alert about them the same day. CVE-2026-152070 ( security advisory ) comes from improper authorization in the plugin's system log collection. CVE-2026-152079 ( advisory entry ) is an operating system com...",
-      "link": "https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html",
+      "title": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push",
+      "link": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
       "tier": "Tier 1",
       "category": "security",
-      "slug": "hackers-exploit-two-more-acronis-backup-flaws-in-cpanel-privilege-escalation-attacks-dec-1",
-      "sourceId": "the-hacker-news",
-      "source": "The Hacker News"
-    },
-    {
-      "discovered": "2026-12-19",
-      "title": "Polish energy giants hit by cyberattacks disrupting gas station sales",
-      "link": "https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/",
-      "tier": "Tier 1",
-      "category": "security",
-      "slug": "polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales",
+      "slug": "fake-fixes-in-openai-codex-claude-code-github-issues-push",
       "sourceId": "bleepingcomputer",
       "source": "BleepingComputer"
     },
     {
       "discovered": "2026-12-19",
-      "title": "Quest Diagnostics breach exposes health data of 2.45 million patients",
-      "link": "https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/",
+      "title": "Konami breach impacts up to 2.24 million accounts dating back to 2003",
+      "link": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
       "tier": "Tier 1",
       "category": "security",
-      "slug": "quest-diagnostics-breach-exposes-health-data-of-2-45-million-patients",
-      "sourceId": "bleepingcomputer",
-      "source": "BleepingComputer"
-    },
-    {
-      "discovered": "2026-12-19",
-      "title": "FreshBooks takes accounting platform offline after security threat",
-      "link": "https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/",
-      "tier": "Tier 1",
-      "category": "security",
-      "slug": "freshbooks-takes-accounting-platform-offline-after-security-threat",
-      "sourceId": "bleepingcomputer",
-      "source": "BleepingComputer"
-    },
-    {
-      "discovered": "2026-12-19",
-      "title": "Side-channel attack could leak 1Password vault data to any site",
-      "link": "https://www.bleepingcomputer.com/news/security/side-channel-attack-could-leak-1password-vault-data-to-any-site/",
-      "tier": "Tier 1",
-      "category": "security",
-      "slug": "side-channel-attack-could-leak-1password-vault-data-to-any-site",
+      "slug": "konami-breach-impacts-up-to-2-24-million-accounts-dating-back-to-2003",
       "sourceId": "bleepingcomputer",
       "source": "BleepingComputer"
     }
