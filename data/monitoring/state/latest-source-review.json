@@ -1,5 +1,16 @@
 {
-  "generatedAt": "2026-12-20T05:08:14.430Z",
-  "packetPath": "data/monitoring/review-packets/2026-12-20T050814Z.md",
-  "candidates": []
+  "generatedAt": "2026-12-20T17:21:23.419Z",
+  "packetPath": "data/monitoring/review-packets/2026-12-20T172123Z.md",
+  "candidates": [
+    {
+      "discovered": "2026-12-20",
+      "title": "Hacker sentenced for Russian-backed attacks on U.S. energy sector",
+      "link": "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/",
+      "tier": "Tier 1",
+      "category": "security",
+      "slug": "hacker-sentenced-for-russian-backed-attacks-on-u-s-energy-sector",
+      "sourceId": "bleepingcomputer",
+      "source": "BleepingComputer"
+    }
+  ]
 }
