@@ -789,7 +789,8 @@
       "https://www.schneier.com/blog/archives/2026/12/ai-recovers-typing-from-audio.html",
       "https://www.schneier.com/blog/archives/2026/12/new-cryptanalytic-results-against-ecc.html",
       "https://www.schneier.com/blog/archives/2026/12/ai-used-to-recover-shredded-documents.html",
-      "https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-two-hours-of-squid.html"
+      "https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-two-hours-of-squid.html",
+      "https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html"
     ],
     "the-hacker-news": [
       "https://thehackernews.com/",
@@ -2579,7 +2580,12 @@
       "https://thehackernews.com/2026/12/hackers-exploit-two-more-acronis-backup.html",
       "https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html",
       "https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html",
-      "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html"
+      "https://thehackernews.com/2026/12/hackers-exploit-two-acronis-backup.html",
+      "https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html",
+      "https://thehackernews.com/2026/12/shinyhunters-suspect-accused-of.html",
+      "https://thehackernews.com/2026/12/researcher-chains-rcs-attachment-flaw.html",
+      "https://thehackernews.com/2026/12/suspected-silver-fox-hackers-target.html",
+      "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html"
     ],
     "reddit-security": [
       "https://old.reddit.com/r/security/comments/1rpjcuw/mobile_patrol_paladin_security/",
@@ -4225,7 +4231,12 @@
       "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
       "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
       "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/",
-      "https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/"
+      "https://www.bleepingcomputer.com/news/security/critical-keycloak-flaw-reportedly-exploited-to-hijack-accounts/",
+      "https://www.bleepingcomputer.com/news/security/ai-powered-artex-attacks-target-us-chipmakers-federal-agencies/",
+      "https://www.bleepingcomputer.com/news/security/lastpass-warns-of-new-phishing-attacks-targeting-master-passwords/",
+      "https://www.bleepingcomputer.com/news/security/coinbase-discloses-vendor-data-breach-exposing-kyc-verification-info/",
+      "https://www.bleepingcomputer.com/news/security/why-infostealer-stolen-passwords-outlive-the-infection/",
+      "https://www.bleepingcomputer.com/news/security/openai-pauses-eim1-model-after-ai-agents-go-off-task-plan-wedding/"
     ]
   }
 }

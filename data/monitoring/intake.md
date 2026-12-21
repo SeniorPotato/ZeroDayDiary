@@ -31668,3 +31668,91 @@ Use this file for raw candidate events before triage.
 - **Initial category guess:** security
 - **Why it may matter:** newly detected through scheduled source review from bleepingcomputer
 - **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-21
+- **Headline / event:** Meta Spies on Muse Conversations
+- **Source URL:** https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from schneier on security
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-21
+- **Headline / event:** Ivanti Takes Cloud ITSM Offline After Attackers Use Stolen Credentials to Access Microsoft 365 Dec 21, 2026 Incident Response / Enterprise Security Ivanti has suspended its cloud-hosted IT Service Management (ITSM) service after attackers accessed a database of credentials that customers shared with the platform, the company said in a customer advisory. Credentials harvested in the attack have been used against a limited number of customer environments, it said, and Nomios UK, a security firm and partner of the company, saw them used in sign-ins to customers' Microsoft 365. The company announced the suspension on its cloud status page at 03:22 UTC yesterday. "To contain a security incident, Ivanti has proactively suspended ITSM service," the notice reads, and near-hourly updates through 18:05 UTC yesterday repeated it. There is no restoration estimate: the advisory says the company does not want to give customers "a date we cannot stand behind." The credentials belong to integrations, the connections that tie the hosted service desk into a customer's own systems, such as email and directories. ...
+- **Source URL:** https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from the hacker news
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-21
+- **Headline / event:** ShinyHunters Suspect Accused of Plotting to Kill Former Google Researcher and Ex-Group Member Dec 21, 2026 Threat Intelligence / Cybercrime A suspected ShinyHunters hacker tried to have two people killed, Dutch prosecutors said in court today: a researcher who investigated the data theft group at Google , and one of the group's own former members. They named the targets for the first time at the suspect's first public hearing in Rotterdam, identifying the researcher as Austin Larsen , a threat intelligence specialist who worked at Google until this month. The suspect, 24-year-old convicted hacker Pepijn van der Stap , denies the allegations. The other target is Adel E. , described in court as a former ShinyHunters member from France who is currently detained there. Van der Stap promised payment for the killings and shared information about the targets, prosecutors said. The person he allegedly hired used the name "Alex," according to WIRED, which first reported Larsen's naming. Van der Stap has called the murder orders "not seriously intended," a remark translated from Dutch and rep...
+- **Source URL:** https://thehackernews.com/2026/12/shinyhunters-suspect-accused-of.html
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from the hacker news
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-21
+- **Headline / event:** Researcher Chains RCS Attachment Flaw to Zero-Click Code Execution in Google Messages Dec 21, 2026 Vulnerability / Mobile Security A flaw in Google Messages could let an attacker run code inside the app on an Android phone through RCS messages, without the phone's owner tapping or opening anything, security researcher Gabriele Digregorio has shown. The attack begins with a bug in how the app saves incoming attachments, chains several other weaknesses, and Google has changed Google Messages in more recent versions to break it. RCS is the messaging standard Google Messages uses in place of SMS, and the app downloads incoming RCS attachments in the background by default, before the user opens the chat. The entry point is a path traversal, a bug that lets a filename escape its intended folder. The app saved an attachment under the name the sender supplied without removing path characters, so a name starting with ../ wrote the file outside the attachment folder. From there, the attacker plants files elsewhere in the app's private storage, including forged copies of two internal settings files that Goog...
+- **Source URL:** https://thehackernews.com/2026/12/researcher-chains-rcs-attachment-flaw.html
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from the hacker news
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-21
+- **Headline / event:** Suspected Silver Fox Hackers Target Belarus With ValleyRAT in Telegram Phishing Attacks Dec 21, 2026 Malware / Cyber Espionage A threat actor known for primarily attacking Asian countries and Russia has been observed targeting Belarus, suggesting a possible expansion of the group's victimology footprint. The activity, observed by Russian security vendor Kaspersky in October 2026, involves the deployment of ValleyRAT (aka Winos 4.0), a remote access trojan (RAT) with broader information gathering capabilities. The activity has been attributed to a Chinese hacking group called Silver Fox with medium confidence. While attacks mounted by the group have leveraged tax-themed phishing emails and bogus websites offering malware-laced installers for popular software as initial access vectors, recent attacks have indicated that the threat actor is capable of switching up its tactics to trick users into installing the malware. In August 2026, Kaspersky said it observed ValleyRAT being distributed under the guise of an installer for a modified version of QN Wallpaper, a signed Chinese adware application....
+- **Source URL:** https://thehackernews.com/2026/12/suspected-silver-fox-hackers-target.html
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from the hacker news
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-21
+- **Headline / event:** ⚡ Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More Dec 21, 2026 Cybersecurity News / Hacking Somewhere in an old database, a security bug survived for 24 years. That's a long time for something nobody wants to find. And now that it's public, people are already poking at it. The newer stuff isn't much more reassuring. A job interview can end in a company breach. An official software download can come with malware. Even a simple friend request can put a phone at risk without the owner doing much of anything. Then there are the emails that pass security checks despite coming from someone they shouldn't. What's odd about this week is how much trouble starts with perfectly normal online activity. Nothing looks particularly wrong until someone digs a little deeper. By then, there may already be some cleaning up to do. Here's what caught our attention this week. ⚡ Threat of the Week Microsoft 365 Flaw Lets Attackers Spoof Over 100 Brands and Bypass Email Authentication — Microsoft addressed a flaw that allowed attackers to impersonate over 100 tru...
+- **Source URL:** https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from the hacker news
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-21
+- **Headline / event:** AI-powered ARTEX attacks target US chipmakers, federal agencies
+- **Source URL:** https://www.bleepingcomputer.com/news/security/ai-powered-artex-attacks-target-us-chipmakers-federal-agencies/
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from bleepingcomputer
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-21
+- **Headline / event:** LastPass warns of new phishing attacks targeting master passwords
+- **Source URL:** https://www.bleepingcomputer.com/news/security/lastpass-warns-of-new-phishing-attacks-targeting-master-passwords/
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from bleepingcomputer
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-21
+- **Headline / event:** Coinbase discloses vendor data breach exposing KYC verification info
+- **Source URL:** https://www.bleepingcomputer.com/news/security/coinbase-discloses-vendor-data-breach-exposing-kyc-verification-info/
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from bleepingcomputer
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-21
+- **Headline / event:** Why Infostealer-Stolen Passwords Outlive the Infection
+- **Source URL:** https://www.bleepingcomputer.com/news/security/why-infostealer-stolen-passwords-outlive-the-infection/
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from bleepingcomputer
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-21
+- **Headline / event:** OpenAI pauses EIM1 model after AI agents go off-task, plan wedding
+- **Source URL:** https://www.bleepingcomputer.com/news/security/openai-pauses-eim1-model-after-ai-agents-go-off-task-plan-wedding/
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from bleepingcomputer
+- **Status:** DISCOVERED
