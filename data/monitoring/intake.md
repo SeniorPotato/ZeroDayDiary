@@ -31836,3 +31836,99 @@ Use this file for raw candidate events before triage.
 - **Initial category guess:** security
 - **Why it may matter:** newly detected through scheduled source review from bleepingcomputer
 - **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-22
+- **Headline / event:** FTC Warns Four Companies About Compliance with Children’s Privacy Law
+- **Source URL:** https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-warns-four-companies-about-compliance-childrens-privacy-law
+- **Source tier:** Tier 1
+- **Initial category guess:** privacy
+- **Why it may matter:** newly detected through scheduled source review from ftc press releases
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-22
+- **Headline / event:** FTC, States Sue Roblox for Putting Children at Risk of Online Sexual Predation, Deceiving Users about Safety and Control Features and Violating Children’s
+- **Source URL:** https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-states-sue-roblox-putting-children-risk-online-sexual-predation-deceiving-users-about-safety
+- **Source tier:** Tier 1
+- **Initial category guess:** privacy
+- **Why it may matter:** newly detected through scheduled source review from ftc press releases
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-22
+- **Headline / event:** Hacker Breaches W3C via Critical HTML Validator Flaw, Steals Account Password Hashes Dec 22, 2026 Vulnerability / Data Breach The World Wide Web Consortium (W3C), the web standards organization, has reset every account password after an attacker broke into its network through its public HTML validator and copied its store of hashed account passwords, the organization said yesterday. The attacker got in late last week and moved through internal systems for 32 hours before being cut off. The attacker also read or copied several staff and board mailboxes, and member records, internal documents, and source code were within reach. The flaw is in the Nu HTML Checker , the open-source software behind the validator, which organizations can also run as their own web service. Its maintainers released a fix today and told anyone running the checker as a web service to upgrade and to look for signs that their own servers were attacked. The flaw lets anyone who can send requests to a checker running as a web service run commands on the server, with no login or user interaction needed, the maintainers said in t...
+- **Source URL:** https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from the hacker news
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-22
+- **Headline / event:** New Demon Cookies Phishing Kit Enables Microsoft 365 Account Takeover Despite MFA Dec 22, 2026 Phishing / Cybercrime Cybersecurity researchers have disclosed details of a previously unreported adversary-in-the-middle (AitM) phishing kit called Demon Cookies that's used to steal access to Microsoft 365 accounts even with multi-factor authentication (MFA) enabled. The discovery, reported by ZeroBEC, comes after it identified a phishing campaign on December 11, 2026, disguised as an Adobe Sign request lure containing a funding agreement PDF and a calendar invitation for a payment reminder. "The recipient could open 'the document' in the PDF or select Join the meeting in the invitation," ZeroBEC said in a report shared with The Hacker News. "Both links led to the same address on noacss[.]pk. The invitation gave the sender a second chance to reach the recipient." The link redirects the victim to a fake Adobe sign-in page that prompts them to enter their email address, after which it displays a nine-digit verification code and instructs them to provide it in a verif...
+- **Source URL:** https://thehackernews.com/2026/12/new-demon-cookies-phishing-kit-enables.html
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from the hacker news
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-22
+- **Headline / event:** Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials Dec 22, 2026 Supply Chain Security / Malware Cybersecurity researchers have disclosed a software supply chain attack targeting PyMilvus, the official Python SDK for Zilliz's open-source Milvus vector database. According to reports from Aikido , Endor Labs , JFrog , SafeDep , Socket , and StepSecurity , version 3.0.6 of the PyPI package has been found to ship with a buggy credential stealer through the project's own release pipeline. The malicious version was live on the package repository for about 30 minutes on December 22, 2026, before it was removed. The latest safe version is 3.0.5. The project's workflow also uploaded version 3.1.0rc122 to TestPyPI before 3.0.6 was uploaded to PyPI. "The stealer starts when Python code runs 'import pymilvus,'" SafeDep researcher Kunal Singh said. "The stealer has a bug. It crashes while collecting files and never reaches the code that sends them. The published version should not leak any data." The attack has been traced back to a single Git...
+- **Source URL:** https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from the hacker news
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-22
+- **Headline / event:** Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities Dec 22, 2026 Artificial Intelligence / Vulnerability Research Anthropic and OpenAI unveiled new artificial intelligence (AI) models with strong cybersecurity capabilities, days after Google released Gemini Titanium , its new frontier cybersecurity model. Anthropic, which unveiled Claude Opus 5.6 and Sonnet 5.6 , said both models are major improvements over their predecessors, Claude Opus 5.5 and Sonnet 5.5. "Like previous models, Opus 5.6 and Sonnet 5.6 both show strong cybersecurity capabilities," Anthropic said. "We've therefore applied the same classifiers as we did to previous models (including Opus 5.5 and Sonnet 5.5), designed to prevent them from engaging in tasks like writing software exploits." The AI company also said it improved the cybersecurity classifiers for the Defense Access tier under its Cyber Verification Program to reduce false positives by at least 60%. According to Artificial Analysis' Intelligence Index , Claude Opus 5.6 leads with a score of 65, surpassing OpenAI GPT-6.3 Astra and Gemin...
+- **Source URL:** https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from the hacker news
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-22
+- **Headline / event:** Tophant's MopMonk Security LLM Lifts DeepSeek Score by 58% on ExploitGym Dec 22, 2026 Artificial Intelligence / Offensive Security Shanghai-based cybersecurity and AI security firm Tophant Technology has detailed the technical architecture and dual-use safeguards behind MopMonk-DS-1.0-Preview —a domain-specific large language model developed by its MopMonk AI research unit for offensive security, specifically engineered for authorized red-teaming, penetration testing, and automated binary and web vulnerability validation. Built through domain-adaptive continuous pre-training and supervised post-training atop DeepSeek-V4.1-Flash , the model resolved 211 of 869 real-world exploit targets on ExploitGym , widely considered one of the most demanding end-to-end exploitation benchmarks in cybersecurity. That 24.3% pass rate represents a 58% relative improvement over the base model's 15.3% reported score. Figure 1: Vulnerability Exploitation Benchmarks, exploit success rate (%) on ExploitGym and capability coverage (%) on ExploitBench. Source / Image courtesy of: MopMonk AI (Tophant Technology) & ExploitG...
+- **Source URL:** https://thehackernews.com/2026/12/tophants-mopmonk-security-llm-lifts.html
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from the hacker news
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-22
+- **Headline / event:** Vercel removes 9,100 malicious AI skills stealing Windows credentials
+- **Source URL:** https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from bleepingcomputer
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-22
+- **Headline / event:** USPS confirms cyberattack after 'The Cabal' claims data theft
+- **Source URL:** https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from bleepingcomputer
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-22
+- **Headline / event:** Archetyp dark web marketplace admin gets nine years in prison
+- **Source URL:** https://www.bleepingcomputer.com/news/security/archetyp-dark-web-marketplace-admin-gets-nine-years-in-prison/
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from bleepingcomputer
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-22
+- **Headline / event:** Ivanti shuts down ITSM cloud services after AI-driven cyberattack
+- **Source URL:** https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from bleepingcomputer
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-22
+- **Headline / event:** Apple patches MobileBackup zero-day flaw exploited in attacks
+- **Source URL:** https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks/
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from bleepingcomputer
+- **Status:** DISCOVERED
