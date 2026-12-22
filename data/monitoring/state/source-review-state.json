@@ -427,7 +427,8 @@
       "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-will-require-google-pay-record-1-billion-settle-charges-it-violated-childrens-privacy-law",
       "https://www.ftc.gov/news-events/news/press-releases/2026/12/statements-closing-ftcs-investigation-syscos-proposed-acquisition-restaurant-depot",
       "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-announces-claims-process-companies-harmed-accessibes-deceptive-promises-about-its-automated-web",
-      "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-doj-issue-antitrust-policy-statement-reverse-acquihires"
+      "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-doj-issue-antitrust-policy-statement-reverse-acquihires",
+      "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-order-puts-private-equity-roll-sleep-requiring-us-anesthesia-partners-unwind-acquisition-spree"
     ],
     "iso-insights": [
       "https://www.iso.org/contents/news/insights/information%20security/intellectual-property-rights.html",
@@ -534,7 +535,8 @@
       "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/",
       "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/",
       "https://krebsonsecurity.com/2026/12/sanctioned-exchange-cryptomus-rebrands-embraces-botnet-model/",
-      "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/"
+      "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+      "https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/"
     ],
     "schneier-on-security": [
       "https://www.schneier.com/blog/about/",
@@ -2585,7 +2587,12 @@
       "https://thehackernews.com/2026/12/shinyhunters-suspect-accused-of.html",
       "https://thehackernews.com/2026/12/researcher-chains-rcs-attachment-flaw.html",
       "https://thehackernews.com/2026/12/suspected-silver-fox-hackers-target.html",
-      "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html"
+      "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html",
+      "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
+      "https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html",
+      "https://thehackernews.com/2026/12/clickdimensions-takes-platform-offline.html",
+      "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html",
+      "https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html"
     ],
     "reddit-security": [
       "https://old.reddit.com/r/security/comments/1rpjcuw/mobile_patrol_paladin_security/",
@@ -4236,7 +4243,10 @@
       "https://www.bleepingcomputer.com/news/security/lastpass-warns-of-new-phishing-attacks-targeting-master-passwords/",
       "https://www.bleepingcomputer.com/news/security/coinbase-discloses-vendor-data-breach-exposing-kyc-verification-info/",
       "https://www.bleepingcomputer.com/news/security/why-infostealer-stolen-passwords-outlive-the-infection/",
-      "https://www.bleepingcomputer.com/news/security/openai-pauses-eim1-model-after-ai-agents-go-off-task-plan-wedding/"
+      "https://www.bleepingcomputer.com/news/security/openai-pauses-eim1-model-after-ai-agents-go-off-task-plan-wedding/",
+      "https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/",
+      "https://www.bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts/",
+      "https://www.bleepingcomputer.com/news/security/european-railway-operator-eurostar-discloses-data-breach/"
     ]
   }
 }

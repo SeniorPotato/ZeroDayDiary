@@ -31756,3 +31756,83 @@ Use this file for raw candidate events before triage.
 - **Initial category guess:** security
 - **Why it may matter:** newly detected through scheduled source review from bleepingcomputer
 - **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-22
+- **Headline / event:** FTC Order Puts Private Equity Roll-up to Sleep by Requiring U.S. Anesthesia Partners to Unwind Acquisition Spree in Texas
+- **Source URL:** https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-order-puts-private-equity-roll-sleep-requiring-us-anesthesia-partners-unwind-acquisition-spree
+- **Source tier:** Tier 1
+- **Initial category guess:** privacy
+- **Why it may matter:** newly detected through scheduled source review from ftc press releases
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-22
+- **Headline / event:** Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge
+- **Source URL:** https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from krebs on security
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-22
+- **Headline / event:** Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks Dec 22, 2026 Mobile Security / Vulnerability Apple on Monday released a new version of iOS and iPadOS to address a security flaw that it said may have been exploited in sophisticated attacks. The vulnerability, tracked as CVE-2026-145459 (CVSS score: 7.0), impacts MobileBackup and could allow arbitrary code execution when processing a maliciously crafted SQLite database. The iPhone maker said the issue was addressed by restricting folders where SQLite databases are processed during backup. "Apple is aware of a report that this issue may have been exploited in an extremely sophisticated attack against specific targeted individuals on versions of iOS before iOS 27.3," the company said. Maddie Stone of OpenAI and Bill Marczak of The Citizen Lab at The University of Toronto's Munk School have been credited with discovering and reporting the flaw. Although Apple has not disclosed any specifics about these attacks, the fact that it was reported by the Citizen Lab suggests that the security hole may have been ...
+- **Source URL:** https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from the hacker news
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-22
+- **Headline / event:** Microsoft Links Ivanti Credential Abuse to Suspected AI-Assisted Storm-3429 Campaign Dec 22, 2026 Cloud Security / Threat Intelligence Microsoft on Monday disclosed details of an artificial intelligence (AI)-assisted campaign that has targeted Ivanti's service principals and application integrations created under Entra ID tenants since December 19, 2026. The campaign is being tracked by the tech giant under the moniker Storm-3429 . "The activity involved unauthorized access and use of application credentials used to access Microsoft Graph, conduct reconnaissance, search mailboxes, and establish persistent access," Microsoft said in an X post. The development comes as Ivanti has taken its cloud-hosted IT Service Management (ITSM) service offline in response to a security incident involving suspicious login activity from Hong Kong, China, and Singapore. As part of its containment process, Ivanti has stopped VPN, BIDS, and Anonymous User service as a proactive measure. "We are only aware of a handful of customers whose data may have been impacted, and we have been in contact with these cust...
+- **Source URL:** https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from the hacker news
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-22
+- **Headline / event:** ClickDimensions Takes Platform Offline as Hackers Abuse App Secrets Across 18 Tenants Dec 22, 2026 Cyber Attack / Enterprise Security Marketing automation platform Click (formerly ClickDimensions) has taken its service offline amid reports of "unauthorized abuse" of customer application secrets. "As a precautionary measure, we have temporarily taken our platform offline while our technical teams investigate and assess unusual activity," Click said in an alert. "We are treating this matter as a high priority and are working to restore services as soon as it is safe and appropriate to do so." Out of an abundance of caution, the company is asking customers to perform the following actions - Online customers: Remove the client secret (password) associated with the Click application registration in Microsoft Entra ID. Do not create or enter a replacement secret into Click until further notice. On-premises customers: Change the service account password associated with the Click application. The development comes as Huntress said it observed a threat actor engaging in a ...
+- **Source URL:** https://thehackernews.com/2026/12/clickdimensions-takes-platform-offline.html
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from the hacker news
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-22
+- **Headline / event:** Nearly 5,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer Dec 21, 2026 AI Security / Threat Intelligence Thousands of fake skills for AI coding agents have flooded skills.sh , a skill directory credited to Vercel, software supply chain security company JFrog said today. The campaign is built to install an information stealer on Windows machines, and it pushed the site's rankings up based on install counts that the researchers say look artificial. A coding agent that installs one of the skills is told to run a bundled script straight away, as a required install step. The researchers had seen no victims by the time they published. "This is an ongoing attack," they said. The count stood at 3,778 skills across 33 free surge.sh sites, and "3,778 is a floor and not a total," the company said. About 1,200 more skills appeared today in 100 GitHub repositories with names ending in "-kit", putting the entries tied to the campaign at 4,980 or more, according to the company's technical analysis . During checks today, the site's own total for its Ho...
+- **Source URL:** https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from the hacker news
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-22
+- **Headline / event:** Attackers Run Malicious Code in Gemini CLI and Other Builds via Unmerged Pull Requests Dec 21, 2026 Supply Chain Security / DevSecOps Pull requests that nobody merged ran attacker code in the builds of Gemini CLI, Genesis, tRPC, and other open-source projects late last week, researchers found, and a near-identical wave followed yesterday. The clearest exposure is the API key that the Gemini CLI 's test jobs use, which one script captured in an encrypted file that anyone could download. No stolen secret has been confirmed from either wave. Security firm SafeDep and CI security company StepSecurity reconstructed the first wave from public GitHub records. One account, massimotest2028 , opened 20 pull requests against 11 repositories between Friday evening and Saturday evening UTC, and closed all of them, most within a minute. Each pull request looked like a routine fix but changed one build or install command, so the projects' own automation ran the attacker's script with nothing merged. The code ran in 9 of the 11, the researchers found: in GitHub Actions jobs that held secrets at Gemini CLI and ...
+- **Source URL:** https://thehackernews.com/2026/12/attackers-run-malicious-code-in-gemini.html
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from the hacker news
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-22
+- **Headline / event:** Yazio data breach exposes personal data of 26.5 million users
+- **Source URL:** https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from bleepingcomputer
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-22
+- **Headline / event:** Nestlé data breach exposed information of 1 million accounts
+- **Source URL:** https://www.bleepingcomputer.com/news/security/nestl-data-breach-exposed-information-of-1-million-accounts/
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from bleepingcomputer
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-22
+- **Headline / event:** European railway operator Eurostar discloses data breach
+- **Source URL:** https://www.bleepingcomputer.com/news/security/european-railway-operator-eurostar-discloses-data-breach/
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from bleepingcomputer
+- **Status:** DISCOVERED
