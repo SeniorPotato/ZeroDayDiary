@@ -169,7 +169,8 @@
       "https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog",
       "https://www.cisa.gov/news-events/alerts/2026/12/17/cisa-adds-three-known-exploited-vulnerabilities-catalog",
       "https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog",
-      "https://www.cisa.gov/news-events/alerts/2026/12/22/cisa-adds-two-known-exploited-vulnerabilities-catalog"
+      "https://www.cisa.gov/news-events/alerts/2026/12/22/cisa-adds-two-known-exploited-vulnerabilities-catalog",
+      "https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog"
     ],
     "ico-news": [],
     "edpb-news": [
@@ -796,7 +797,8 @@
       "https://www.schneier.com/blog/archives/2026/12/new-cryptanalytic-results-against-ecc.html",
       "https://www.schneier.com/blog/archives/2026/12/ai-used-to-recover-shredded-documents.html",
       "https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-two-hours-of-squid.html",
-      "https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html"
+      "https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html",
+      "https://www.schneier.com/blog/archives/2026/12/anthropics-offer-to-fund-biology-research.html"
     ],
     "the-hacker-news": [
       "https://thehackernews.com/",
@@ -2603,7 +2605,12 @@
       "https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html",
       "https://thehackernews.com/2026/12/tophants-mopmonk-security-llm-lifts.html",
       "https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html",
-      "https://thehackernews.com/2026/12/us-unseals-shinyhunters-indictment-over.html"
+      "https://thehackernews.com/2026/12/us-unseals-shinyhunters-indictment-over.html",
+      "https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html",
+      "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html",
+      "https://thehackernews.com/2026/12/grafana-patches-critical-sql.html",
+      "https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html",
+      "https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html"
     ],
     "reddit-security": [
       "https://old.reddit.com/r/security/comments/1rpjcuw/mobile_patrol_paladin_security/",
@@ -4265,7 +4272,12 @@
       "https://www.bleepingcomputer.com/news/security/apple-patches-mobilebackup-zero-day-flaw-exploited-in-attacks/",
       "https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/",
       "https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/",
-      "https://www.bleepingcomputer.com/news/security/us-charges-shinyhunters-members-over-breachforums-operation/"
+      "https://www.bleepingcomputer.com/news/security/us-charges-shinyhunters-members-over-breachforums-operation/",
+      "https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/",
+      "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/",
+      "https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks/",
+      "https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users/",
+      "https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info/"
     ]
   }
 }

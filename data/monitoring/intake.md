@@ -31988,3 +31988,99 @@ Use this file for raw candidate events before triage.
 - **Initial category guess:** security
 - **Why it may matter:** newly detected through scheduled source review from bleepingcomputer
 - **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-23
+- **Headline / event:** CISA Adds Four Known Exploited Vulnerabilities to Catalog
+- **Source URL:** https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from cisa cybersecurity advisories
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-23
+- **Headline / event:** Anthropic’s Offer to Fund Biology Research
+- **Source URL:** https://www.schneier.com/blog/archives/2026/12/anthropics-offer-to-fund-biology-research.html
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from schneier on security
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-23
+- **Headline / event:** New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords Dec 23, 2026 Cybercrime / Malware Cybersecurity researchers have disclosed details of a large WhatsApp account-theft operation targeting small and medium businesses in the Asia-Pacific region, particularly in Southeast Asia. "Via a single corrupted agent, a single or small group of threat actors are taking over corporate WhatsApp accounts, sending fake invoices to customers and stealing further email, cloud and bank account information," Acronis Threat Research Unit (TRU) security researcher Oleg Ishanov said . In the attack campaign, victims receive a fake business document over WhatsApp that, when opened through WhatsApp Web or the WhatsApp Desktop app, installs a legitimate remote access software called ManageEngine Endpoint Central agent. The agent establishes communication with a remote server through which the attacker conducts hands-on operations to copy the victim's WhatsApp Web session using previously undocumented tools like WA Extractor and WA Sync. This, in turn, allows the operator t...
+- **Source URL:** https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from the hacker news
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-23
+- **Headline / event:** Critical MongoDB Ops Manager Flaw Lets Unauthenticated Attackers Reset Admin Passwords Dec 23, 2026 Database Security / Vulnerability A critical flaw in MongoDB Ops Manager lets an attacker without a login set the password of another local user account, including the Global Owner, the management console's most privileged account. MongoDB disclosed the flaw, tracked as CVE-2026-155101 , yesterday and says it affects installations that let new users register themselves, a setting the company calls the default. Ops Manager is software that organizations run on their own systems to monitor and back up their MongoDB servers. Its user accounts are separate from MongoDB database users, and the flaw concerns these local console accounts, not database credentials. Both builds listed as stable for download, 8.0.29 and 9.0.3, fall within the affected ranges, which span those exact versions. An administrator who installed either one is running an affected release. As of today, no fixed version is named in the company's security alert , the CVE record , or the download page . The public record does not rule out...
+- **Source URL:** https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from the hacker news
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-23
+- **Headline / event:** Grafana Patches Critical SQL Expressions Flaw That Could Let Viewers Execute Arbitrary Code Dec 23, 2026 Vulnerability / Server Security Grafana Labs has patched a critical vulnerability in Grafana , its monitoring and dashboard software, that could crash a server and "could be used to execute arbitrary code as the Grafana process," the company said in an advisory yesterday. The flaw is reachable by any user with the Viewer role, which lets someone view dashboards but not edit them, and by visitors without accounts on installations that grant anonymous users Viewer access. The vulnerability, tracked as CVE-2026-142621 (CVSS score: 9.2), is a race condition in SQL Expressions, a feature that runs SQL against data source query results on the Grafana server itself. The feature is enabled by default in Grafana 13.1.0, and earlier versions are vulnerable only when the sqlExpressions toggle is turned on. Fixed builds are available for six release lines, and the company credited OpenAI with reporting the flaw. Viewers can query data sources directly, even when they cannot edit a dashboard, and, by defaul...
+- **Source URL:** https://thehackernews.com/2026/12/grafana-patches-critical-sql.html
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from the hacker news
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-23
+- **Headline / event:** Attacker Uses AI to Hijack Five Gaming and Software Download Sites to Spread Windows Malware Dec 23, 2026 Artificial Intelligence / Malware Cybersecurity researchers have disclosed details of a campaign in which a Russian-language operator used an artificial intelligence (AI)-powered penetration testing tool to compromise five gaming and software download websites and replace legitimate downloads with malware that grants the attacker remote access to infected computers. The five affected sites are Vimm's Lair, MyRealGames, Ziperto, Windows10Download, and ETS2World. The download substitution activity is part of a broader effort that targeted 36 domains. "Their download links were changed to return the operator's Windows executables," Censys researchers Andrew Northern and Mark Ellzey said . "The operator also copied account data from MemuPlay and from an employee application run by SoftDeluxe." The campaign came to light after the attack surface management platform discovered more than 3,060 files left publicly accessible on the attacker's own infrastructure ("48.102.161[.]144...
+- **Source URL:** https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from the hacker news
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-23
+- **Headline / event:** DNSSEC Flaw Let Attackers Trick Major DNS Resolvers Into Authenticating Forged Answers Dec 23, 2026 Vulnerability / Network Security A flaw in DNSSEC validation allowed three widely used DNS resolvers, BIND, Knot Resolver, and PowerDNS Recursor, to return forged addresses for nonexistent names and mark the answers as authenticated. An attacker needed only a DNSSEC-signed domain of their own to make a vulnerable resolver serve forged answers for nonexistent names in the parent zone above it, without intercepted traffic or stolen keys. All four affected projects, Unbound among them, shipped fixes on July 22. The three resolvers set the Authenticated Data (AD) flag on the forged answers in tests by Palo Alto Networks' Unit 42 and researchers at Purdue University, the University of Texas at Dallas and the University of California, Irvine. That flag tells client software an answer passed DNSSEC validation, so anything trusting it could have accepted an address the parent domain's operator never published. DNSSEC has a resolver check answers against signatures that each zone's owner publishes. To sav...
+- **Source URL:** https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from the hacker news
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-23
+- **Headline / event:** W3C resets all account passwords after hackers breach its systems
+- **Source URL:** https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from bleepingcomputer
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-23
+- **Headline / event:** DigiCert, Barnes & Noble sites compromised to steal credit cards
+- **Source URL:** https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from bleepingcomputer
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-23
+- **Headline / event:** InfraTrust warns of exploited network device flaws, AI-powered attacks
+- **Source URL:** https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks/
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from bleepingcomputer
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-23
+- **Headline / event:** Game marketplace itch.io discloses data breach affecting early users
+- **Source URL:** https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users/
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from bleepingcomputer
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-23
+- **Headline / event:** Financial services giant Voya discloses data breach affecting advisors
+- **Source URL:** https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info/
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from bleepingcomputer
+- **Status:** DISCOVERED
