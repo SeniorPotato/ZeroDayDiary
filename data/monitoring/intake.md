@@ -31932,3 +31932,59 @@ Use this file for raw candidate events before triage.
 - **Initial category guess:** security
 - **Why it may matter:** newly detected through scheduled source review from bleepingcomputer
 - **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-23
+- **Headline / event:** CISA Adds Two Known Exploited Vulnerabilities to Catalog
+- **Source URL:** https://www.cisa.gov/news-events/alerts/2026/12/22/cisa-adds-two-known-exploited-vulnerabilities-catalog
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from cisa cybersecurity advisories
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-23
+- **Headline / event:** Federal Trade Commission Approves Order Preserving Competition in Market for Wound Care Products
+- **Source URL:** https://www.ftc.gov/news-events/news/press-releases/2026/12/federal-trade-commission-approves-order-preserving-competition-market-wound-care-products
+- **Source tier:** Tier 1
+- **Initial category guess:** privacy
+- **Why it may matter:** newly detected through scheduled source review from ftc press releases
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-23
+- **Headline / event:** OpenWrt Patches 13-Year-Old Router Web Interface Flaw That Can Give Attackers Root Access Dec 22, 2026 Vulnerability / Network Security OpenWrt released version 25.12.7 this week to fix a critical flaw that lets anyone able to reach a router's web interface run commands as root without logging in, the project said. The flaw is in uhttpd , the web server enabled by default alongside LuCI, the browser interface for managing OpenWrt routers. The default firewall blocks access to the web server from the internet, so with standard settings an attacker needs to be on the router's local network or on another network that is allowed to reach the web interface. The flaw, tracked as GHSA-788h-w5m4-j5xv , is rated 9.8 out of 10 on the CVSS scale, and root access has so far been demonstrated on a single build. The problem is not limited to the current release series. "The affected code dates back to 2013, so all OpenWrt releases that ship uhttpd-mod-ubus are affected," the project said, referring to the module that LuCI relies on. The fix shipped in OpenWrt 25.12.7 and later and in snapshot builds mad...
+- **Source URL:** https://thehackernews.com/2026/12/openwrt-patches-13-year-old-router-web.html
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from the hacker news
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-23
+- **Headline / event:** U.S. Unseals ShinyHunters Indictment Over Alleged Hacks of More Than 60 Companies Dec 22, 2026 Cybercrime / Law Enforcement The U.S. Department of Justice (DoJ) on Monday unsealed an indictment revealing the identities of two members of the notorious ShinyHunters hacking and extortion group. The indictment, originally returned in December 2025, has charged Adel Zohair El Mainy (aka Yuro and YuroSH), 23, of Bolbec, France, and Rafael Lenoir (aka Hollow, Clown Piece, and Trihash), 27, of Valdalliere, France, with two counts of conspiracy and conspiracy to commit wire fraud. El Mainy has also been charged with two counts of aggravated identity theft and five counts of wire fraud. El Mainy and Lenoir are accused of participation in a scheme to break into and siphon sensitive data from over 60 companies, including many American companies, between 2020 and 2021. In addition, El Mainy is said to have extorted at least 30 hacking victims between 2023 and 2025, demanding more than $30 million. He was allegedly paid over $6.9 million. The two defendants also allegedly operated the BreachForums cybercrime f...
+- **Source URL:** https://thehackernews.com/2026/12/us-unseals-shinyhunters-indictment-over.html
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from the hacker news
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-23
+- **Headline / event:** Insurance giant Sompo warns of breach exposing 27.6 million records
+- **Source URL:** https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from bleepingcomputer
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-23
+- **Headline / event:** Hackers breach Microsoft Cloud Partner environments at Dicker Data
+- **Source URL:** https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from bleepingcomputer
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-23
+- **Headline / event:** US charges ShinyHunters members with operating BreachForums hacker forum
+- **Source URL:** https://www.bleepingcomputer.com/news/security/us-charges-shinyhunters-members-over-breachforums-operation/
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from bleepingcomputer
+- **Status:** DISCOVERED
