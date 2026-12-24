@@ -798,7 +798,8 @@
       "https://www.schneier.com/blog/archives/2026/12/ai-used-to-recover-shredded-documents.html",
       "https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-two-hours-of-squid.html",
       "https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html",
-      "https://www.schneier.com/blog/archives/2026/12/anthropics-offer-to-fund-biology-research.html"
+      "https://www.schneier.com/blog/archives/2026/12/anthropics-offer-to-fund-biology-research.html",
+      "https://www.schneier.com/blog/archives/2026/12/anthropics-222-cryptography-research-results.html"
     ],
     "the-hacker-news": [
       "https://thehackernews.com/",
@@ -2615,7 +2616,12 @@
       "https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html",
       "https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html",
       "https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html",
-      "https://thehackernews.com/2026/12/why-helpdesk-verification-has-to-work.html"
+      "https://thehackernews.com/2026/12/why-helpdesk-verification-has-to-work.html",
+      "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
+      "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html",
+      "https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html",
+      "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html",
+      "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html"
     ],
     "reddit-security": [
       "https://old.reddit.com/r/security/comments/1rpjcuw/mobile_patrol_paladin_security/",
@@ -4285,7 +4291,11 @@
       "https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info/",
       "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/",
       "https://www.bleepingcomputer.com/news/security/australian-agencies-pause-online-services-over-holidays-to-thwart-hackers/",
-      "https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/"
+      "https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/",
+      "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/",
+      "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
+      "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
+      "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/"
     ]
   }
 }
