@@ -2610,7 +2610,12 @@
       "https://thehackernews.com/2026/12/critical-mongodb-ops-manager-flaw-lets.html",
       "https://thehackernews.com/2026/12/grafana-patches-critical-sql.html",
       "https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html",
-      "https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html"
+      "https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html",
+      "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html",
+      "https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html",
+      "https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html",
+      "https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html",
+      "https://thehackernews.com/2026/12/why-helpdesk-verification-has-to-work.html"
     ],
     "reddit-security": [
       "https://old.reddit.com/r/security/comments/1rpjcuw/mobile_patrol_paladin_security/",
@@ -4277,7 +4282,10 @@
       "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/",
       "https://www.bleepingcomputer.com/news/security/infratrust-warns-of-exploited-network-device-flaws-ai-powered-attacks/",
       "https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users/",
-      "https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info/"
+      "https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info/",
+      "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/",
+      "https://www.bleepingcomputer.com/news/security/australian-agencies-pause-online-services-over-holidays-to-thwart-hackers/",
+      "https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/"
     ]
   }
 }

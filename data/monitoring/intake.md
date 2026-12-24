@@ -32084,3 +32084,67 @@ Use this file for raw candidate events before triage.
 - **Initial category guess:** security
 - **Why it may matter:** newly detected through scheduled source review from bleepingcomputer
 - **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-24
+- **Headline / event:** Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files Dec 24, 2026 Web Security / Cyber Attacks The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added four vulnerabilities impacting Six Apart Movable Type and Quantum CatDV Server to its Known Exploited Vulnerabilities ( KEV ) catalog, citing evidence of active exploitation. The vulnerabilities are listed below - CVE-2026-156441 (CVSS v3 score: 9.1) - A missing authentication for critical function vulnerability in Quantum CatDV Server that could allow a remote unauthenticated attacker to create a user account, including an administrator account, and use the account to obtain authenticated access to the application. CVE-2026-156442 (CVSS v3 score: 7.7) - An SQL injection vulnerability impacting Quantum CatDV Server that could allow a highly privileged authenticated user to impact application confidentiality and integrity over the network. CVE-2026-125615 (CVSS v4 score: 9.3) - An operating system command injection vulnerability in Six Apart Movable Type's installation wizard (...
+- **Source URL:** https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from the hacker news
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-24
+- **Headline / event:** Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner Dec 23, 2026 Vulnerability / Artificial Intelligence Anthropic on Tuesday released an updated version of its OSS Scanner tool, stating open-source maintainers fixed 21,337 vulnerabilities reported using the opt-in vulnerability scanner since it was launched in October 2026. In total, OSS Scanner is estimated to have sent 85,077 vulnerability reports as of December 15, 2026. Across all patches, the median time to fix was 6.6 days across all findings and 4.7 for those that are high- and critical-severity. "Maintainers had patched 25% of all reported issues; of the 12,253 reports (14%) we rated high or critical severity, they'd patched 4,378 (36%)," Anthropic said . In tandem, the artificial intelligence (AI) company said it shared 1,338 manually validated vulnerabilities between April and early October 2026 as part of its efforts to find and disclose vulnerabilities in open-source software following the release of the Claude Mythos Preview model. Of these, maintainers have patched at least 496, accounting for about...
+- **Source URL:** https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from the hacker news
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-24
+- **Headline / event:** 548 Linux Kernel CVEs Land in One Day, Led by 14-Year-Old Local Kernel Memory Read Vulnerability Dec 23, 2026 Linux / Vulnerability The Linux kernel project announced 548 CVEs in a single day yesterday, 71% more than in the previous two weeks combined. Among them is a 14-year-old flaw in the TUN network driver that allows an unprivileged local user to read kernel memory on systems that allow that user to create the namespaces and virtual network devices the attack requires. The fix is already in the stable kernels released late last week, but Debian's security kernels do not yet include it. The project assigns CVEs for the kernel itself, and only after a fix has already reached one of its stable branches. Its own documentation calls the approach "overly cautious": any bugfix the team identifies can get an identifier. The dates therefore say when identifiers were assigned, not when the bugs were found. The notices for the four flaws in this story report no attacks. Nor was it a record day. Big batches follow from the assignment policy , which hands out identifiers as part of the stable relea...
+- **Source URL:** https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from the hacker news
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-24
+- **Headline / event:** Redis Confirms Stolen Credentials Were Used to Gain Unauthorized Access After Breach Dec 23, 2026 Cloud Security / Data Breach Credentials exposed in last week's breach of Redis's development systems have been used to gain unauthorized access, the company said yesterday. It has restricted the access it found, is still seeing attempts to use the exposed credentials, and has identified no additional affected customers. Which systems the credentials unlocked, when the access began, and who was behind it remain undisclosed. The company has found no evidence that its published software was modified, and has not confirmed any additional exposure of customer database contents beyond the backups disclosed last week. The company said it "identified and restricted access obtained using some of those credentials." It is verifying that the affected credentials and sessions can no longer be used. On Monday, the company detected and blocked automated password-guessing attempts against Redis Cloud sign-in, according to the incident update . Its investigation so far has found no evidence that a cust...
+- **Source URL:** https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from the hacker news
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-24
+- **Headline / event:** Why Helpdesk Verification Has to Work Both Ways Dec 23, 2026 AI Security / Enterprise Security A Teams message arrives from "IT Service Desk." Teams marks the sender as external, but the request sounds routine. There's a problem with the employee's mailbox, and IT needs a quick remote session to fix it. Could they open Quick Assist and enter the code IT is about to send? Add the time pressure most social engineering relies on, and it's the kind of request that can catch even a careful employee off guard. Attackers are increasingly exploiting the trust employees place in IT, betting that staff trained to cooperate with support won't stop to check. Most organizations have spent years applying Zero Trust to accounts, but many sensitive workflows between people still largely run on implied trust. That gap runs in both directions at the helpdesk; callers aren't always verified properly, and IT is rarely verified at all. The Trust Problem That Runs in Two Directions Social engineering at the helpdesk has become a key tactic for attackers in recen...
+- **Source URL:** https://thehackernews.com/2026/12/why-helpdesk-verification-has-to-work.html
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from the hacker news
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-24
+- **Headline / event:** Casio says Yotpo breach exposed 1.35 million customer records
+- **Source URL:** https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from bleepingcomputer
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-24
+- **Headline / event:** Australian agencies pause online services over holidays to thwart hackers
+- **Source URL:** https://www.bleepingcomputer.com/news/security/australian-agencies-pause-online-services-over-holidays-to-thwart-hackers/
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from bleepingcomputer
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-24
+- **Headline / event:** ServiceNow warns of AI Platform zero-day exploited in attacks
+- **Source URL:** https://www.bleepingcomputer.com/news/security/servicenow-warns-of-ai-platform-zero-day-exploited-in-attacks/
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from bleepingcomputer
+- **Status:** DISCOVERED
