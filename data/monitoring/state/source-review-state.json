@@ -2623,7 +2623,12 @@
       "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html",
       "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html",
       "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html",
-      "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html"
+      "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html",
+      "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
+      "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html",
+      "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
+      "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html",
+      "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html"
     ],
     "reddit-security": [
       "https://old.reddit.com/r/security/comments/1rpjcuw/mobile_patrol_paladin_security/",
@@ -4298,7 +4303,8 @@
       "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
       "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
       "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/",
-      "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/"
+      "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
+      "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/"
     ]
   }
 }

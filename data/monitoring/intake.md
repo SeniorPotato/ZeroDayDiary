@@ -32252,3 +32252,51 @@ Use this file for raw candidate events before triage.
 - **Initial category guess:** security
 - **Why it may matter:** newly detected through scheduled source review from bleepingcomputer
 - **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-25
+- **Headline / event:** Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites Dec 25, 2026 WordPress / Web Security Cybersecurity researchers have disclosed details of a large-scale campaign in which a threat actor used a firewall belonging to an Indonesian university's network as attack infrastructure to target WordPress websites. "The addresses 103.69.197[.]43 and 103.69.197[.]44 belong to an Indonesian university network and are one FreeBSD-based OPNsense firewall," Censys researchers Andrew Northern and Mark Ellzey said . "From December 22, 2026, the firewall served the operator's working directory, web shell payloads, and callback listeners." More than 351,000 websites are said to have been scanned in a single operation targeting the Drag and Drop Multiple File Upload for Contact Form 7 plugin for WordPress, followed by 54,029 websites for Forminator and 24,995 websites for File Manager. At a high level, the attack is designed to find WordPress sites running vulnerable plugins, exploit weaknesses in how those plugins handle file uploads, and use them to gain a...
+- **Source URL:** https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from the hacker news
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-25
+- **Headline / event:** Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds Dec 25, 2026 Cryptocurrency / Cybercrime Attackers exploited a bug in Coinbase's deposit processing today to steal the cryptocurrency exchange's own money, the company said. It called the loss "a small amount" of corporate cash and said the bug has been patched, that there was no access to its systems or accounts, and that customer funds were not affected. "Earlier this morning we detected a deposit processing bug that was exploited to take a small amount of our corporate cash," the exchange's chief security officer, Jeff Lunglhofer, said in a post on X. The exchange is pursuing the people responsible. "Thanks to everyone helping out on this on Christmas day, of all days," Lunglhofer added. A deposit service determines when an incoming payment earns a credit to an account, so a flaw there can cost a platform its own money even when no account or system is compromised. The exchange has not explained how the bug was used or released any technical details of the failure.
+- **Source URL:** https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from the hacker news
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-25
+- **Headline / event:** Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version Dec 25, 2026 Vulnerability / Container Security Adminer has released version 6.3.4 to close a critical flaw that allowed a visitor without an account to run code on the web server via the login page. The attack goes through the database management tool's PostgreSQL connection code. Its maintainer rates the flaw 9.8 out of 10 in a security advisory published today and says the official Docker image is affected as it ships. Updating the usual way is not yet enough for Docker users. Shortly after 3:30 p.m. UTC today, the image's latest tag still pointed at 6.3.2, an affected release whose standard build installs the driver the attack needs. The current tags were pushed last week, before the fix existed. Docker Hub counts more than 100 million pulls of the image, a figure for downloads rather than running copies. No attacks on real installations had been publicly reported by publication time, though the advisory includes a working proof of concept. The flaw lies in the order in which Adminer does its work. It opens a ...
+- **Source URL:** https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from the hacker news
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-25
+- **Headline / event:** Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords Dec 25, 2026 Malware / Cyber Espionage Cybersecurity researchers have identified a new generation of a backdoor called BLINDINGCAN that has been put to use by the North Korea-linked Lazarus Group (aka Hidden Cobra), targeting a machine in Japan in November 2026. "It keeps the command set and response formats of earlier builds, but its code is rewritten from scratch and now uses X25519 key agreement, ChaCha20 encryption, LZMA compression, libcurl for transport and indirect system calls," Gen Digital researcher Alexandru-Cristian Bardaș said in an analysis published this week. BLINDINGCAN, also referred to as AIRDRY aka ZetaNile, is a remote access trojan linked to Lazarus Group in connection with its Operation Dream Job campaigns since at least early 2020. It was first publicly documented by the U.S. Cybersecurity and Infrastructure Security Agency (CISA) in August 2020. Delivered via phishing emails through documents that masquerade as job offers and postings, the malware serves as a full-featured ba...
+- **Source URL:** https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from the hacker news
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-25
+- **Headline / event:** Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track Dec 25, 2026 Vulnerability / Web Server Security An nginx server that rejected a client's certificate accepted the same client's next request, because the failed first attempt had changed which certificate authorities the server trusted. The result, disclosed this week by security researcher Abhinav Agarwal , is one of three ways he found to get past client certificate authentication in wolfSSL , a TLS library that servers and embedded devices use in place of OpenSSL. Client certificate authentication, often called mutual TLS or mTLS, requires a server to verify every connecting client against a list of trusted certificate issuers. In his tests, each of the three flaws allowed a client who should have failed that check to get through. Two of the flaws were fixed in wolfSSL 5.9.4, dated September 25, and the third in 5.9.6 last week, according to his report. A review by The Hacker News of the project's release notes, changelog, and advisory index found no dedicated CVE identifier for any of the three, so a team that...
+- **Source URL:** https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from the hacker news
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-25
+- **Headline / event:** Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux
+- **Source URL:** https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from bleepingcomputer
+- **Status:** DISCOVERED

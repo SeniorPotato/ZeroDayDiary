@@ -1,34 +1,64 @@
 {
-  "generatedAt": "2026-12-25T06:09:25.201Z",
-  "packetPath": "data/monitoring/review-packets/2026-12-25T060925Z.md",
+  "generatedAt": "2026-12-25T18:44:46.629Z",
+  "packetPath": "data/monitoring/review-packets/2026-12-25T184446Z.md",
   "candidates": [
     {
       "discovered": "2026-12-25",
-      "title": "Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian Dec 25, 2026 Linux / Supply Chain Attacks Cybersecurity researchers have disclosed details of a backdoor inserted into Debian's anacron that's capable of running a small, preselected payload with root privileges. The modification, which originally occurred in December 2025, affects versions 2.3-46 through 2.3-53, Google security researcher Charlie Schaezlein reported on the oss-security mailing list. Anacron is a Linux time-based job scheduler that ensures recurring tasks are executed even if the system is powered off during the scheduled time. \"During an audit of Debian packages, we discovered a backdoor in anacron affecting versions 2.3-46 through 2.3-53,\" Schaezlein said. \"This backdoor allows an attacker to run a 4 KB payload matching a specific sha256 hash as root. The specific payload is unknown, but presumably is a stager that runs additional code.\" The implant was added in a commit on December 16, 2025, to address an issue reported by the author of the commit nearly a month befo...",
-      "link": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html",
+      "title": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites Dec 25, 2026 WordPress / Web Security Cybersecurity researchers have disclosed details of a large-scale campaign in which a threat actor used a firewall belonging to an Indonesian university's network as attack infrastructure to target WordPress websites. \"The addresses 103.69.197[.]43 and 103.69.197[.]44 belong to an Indonesian university network and are one FreeBSD-based OPNsense firewall,\" Censys researchers Andrew Northern and Mark Ellzey said . \"From December 22, 2026, the firewall served the operator's working directory, web shell payloads, and callback listeners.\" More than 351,000 websites are said to have been scanned in a single operation targeting the Drag and Drop Multiple File Upload for Contact Form 7 plugin for WordPress, followed by 54,029 websites for Forminator and 24,995 websites for File Manager. At a high level, the attack is designed to find WordPress sites running vulnerable plugins, exploit weaknesses in how those plugins handle file uploads, and use them to gain a...",
+      "link": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
       "tier": "Tier 1",
       "category": "security",
-      "slug": "google-uncovers-linux-backdoor-hidden-in-anacron-package-shipped-with-ubuntu-and-debian-de",
+      "slug": "attacker-abuses-university-s-firewall-in-wordpress-campaign-that-scanned-over-351-000-site",
       "sourceId": "the-hacker-news",
       "source": "The Hacker News"
     },
     {
       "discovered": "2026-12-25",
-      "title": "Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server Dec 24, 2026 Vulnerability / Network Security Windows 11 and Windows Server carry an unpatched flaw in SMB signing, the protection meant to stop file-sharing traffic from being tampered with in transit, Microsoft warned yesterday. An attacker who can intercept a session signed with the AES-GMAC algorithm could forge session traffic and read, change, or delete any files the signed-in user can access, without having an account on the server. \"Microsoft is developing a security update,\" the company said in its advisory, which lists three temporary options for administrators. Systems that run SMB over RDMA should use only one of them: requiring SMB encryption. The reason is a second, older bug. Using any signing algorithm other than AES-GMAC on an RDMA system can crash Windows with a stop error (Bug Check 0x27), the company said, and a separate fix for that is planned. Disabling SMB Multichannel is not an option for those systems either, because SMB Direct, the feature that carries SMB over RDMA, needs Multichannel ...",
-      "link": "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html",
+      "title": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds Dec 25, 2026 Cryptocurrency / Cybercrime Attackers exploited a bug in Coinbase's deposit processing today to steal the cryptocurrency exchange's own money, the company said. It called the loss \"a small amount\" of corporate cash and said the bug has been patched, that there was no access to its systems or accounts, and that customer funds were not affected. \"Earlier this morning we detected a deposit processing bug that was exploited to take a small amount of our corporate cash,\" the exchange's chief security officer, Jeff Lunglhofer, said in a post on X. The exchange is pursuing the people responsible. \"Thanks to everyone helping out on this on Christmas day, of all days,\" Lunglhofer added. A deposit service determines when an incoming payment earns a credit to an account, so a flaw there can cost a platform its own money even when no account or system is compromised. The exchange has not explained how the bug was used or released any technical details of the failure.",
+      "link": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html",
       "tier": "Tier 1",
       "category": "security",
-      "slug": "microsoft-warns-of-unpatched-smb-flaw-that-defeats-signing-in-windows-11-and-windows-serve",
+      "slug": "hackers-exploit-coinbase-deposit-processing-bug-to-steal-corporate-funds-dec-25-2026-crypt",
       "sourceId": "the-hacker-news",
       "source": "The Hacker News"
     },
     {
       "discovered": "2026-12-25",
-      "title": "Singapore healthcare data breach impacts 1.1 million people",
-      "link": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
+      "title": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version Dec 25, 2026 Vulnerability / Container Security Adminer has released version 6.3.4 to close a critical flaw that allowed a visitor without an account to run code on the web server via the login page. The attack goes through the database management tool's PostgreSQL connection code. Its maintainer rates the flaw 9.8 out of 10 in a security advisory published today and says the official Docker image is affected as it ships. Updating the usual way is not yet enough for Docker users. Shortly after 3:30 p.m. UTC today, the image's latest tag still pointed at 6.3.2, an affected release whose standard build installs the driver the attack needs. The current tags were pushed last week, before the fix existed. Docker Hub counts more than 100 million pulls of the image, a figure for downloads rather than running copies. No attacks on real installations had been publicly reported by publication time, though the advisory includes a working proof of concept. The flaw lies in the order in which Adminer does its work. It opens a ...",
+      "link": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
       "tier": "Tier 1",
       "category": "security",
-      "slug": "singapore-healthcare-data-breach-impacts-1-1-million-people",
+      "slug": "adminer-fixes-critical-pre-auth-rce-flaw-but-official-docker-image-still-ships-vulnerable-",
+      "sourceId": "the-hacker-news",
+      "source": "The Hacker News"
+    },
+    {
+      "discovered": "2026-12-25",
+      "title": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords Dec 25, 2026 Malware / Cyber Espionage Cybersecurity researchers have identified a new generation of a backdoor called BLINDINGCAN that has been put to use by the North Korea-linked Lazarus Group (aka Hidden Cobra), targeting a machine in Japan in November 2026. \"It keeps the command set and response formats of earlier builds, but its code is rewritten from scratch and now uses X25519 key agreement, ChaCha20 encryption, LZMA compression, libcurl for transport and indirect system calls,\" Gen Digital researcher Alexandru-Cristian Bardaș said in an analysis published this week. BLINDINGCAN, also referred to as AIRDRY aka ZetaNile, is a remote access trojan linked to Lazarus Group in connection with its Operation Dream Job campaigns since at least early 2020. It was first publicly documented by the U.S. Cybersecurity and Infrastructure Security Agency (CISA) in August 2020. Delivered via phishing emails through documents that masquerade as job offers and postings, the malware serves as a full-featured ba...",
+      "link": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html",
+      "tier": "Tier 1",
+      "category": "security",
+      "slug": "lazarus-deploys-rewritten-blindingcan-with-tools-to-decrypt-chrome-and-edge-passwords-dec-",
+      "sourceId": "the-hacker-news",
+      "source": "The Hacker News"
+    },
+    {
+      "discovered": "2026-12-25",
+      "title": "Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track Dec 25, 2026 Vulnerability / Web Server Security An nginx server that rejected a client's certificate accepted the same client's next request, because the failed first attempt had changed which certificate authorities the server trusted. The result, disclosed this week by security researcher Abhinav Agarwal , is one of three ways he found to get past client certificate authentication in wolfSSL , a TLS library that servers and embedded devices use in place of OpenSSL. Client certificate authentication, often called mutual TLS or mTLS, requires a server to verify every connecting client against a list of trusted certificate issuers. In his tests, each of the three flaws allowed a client who should have failed that check to get through. Two of the flaws were fixed in wolfSSL 5.9.4, dated September 25, and the third in 5.9.6 last week, according to his report. A review by The Hacker News of the project's release notes, changelog, and advisory index found no dedicated CVE identifier for any of the three, so a team that...",
+      "link": "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html",
+      "tier": "Tier 1",
+      "category": "security",
+      "slug": "researcher-finds-3-wolfssl-client-certificate-bypasses-all-patched-with-no-cves-to-track-d",
+      "sourceId": "the-hacker-news",
+      "source": "The Hacker News"
+    },
+    {
+      "discovered": "2026-12-25",
+      "title": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
+      "link": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
+      "tier": "Tier 1",
+      "category": "security",
+      "slug": "google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux",
       "sourceId": "bleepingcomputer",
       "source": "BleepingComputer"
     }
