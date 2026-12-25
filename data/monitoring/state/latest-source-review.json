@@ -1,104 +1,34 @@
 {
-  "generatedAt": "2026-12-24T18:48:19.641Z",
-  "packetPath": "data/monitoring/review-packets/2026-12-24T184819Z.md",
+  "generatedAt": "2026-12-25T06:09:25.201Z",
+  "packetPath": "data/monitoring/review-packets/2026-12-25T060925Z.md",
   "candidates": [
     {
-      "discovered": "2026-12-24",
-      "title": "Anthropic’s 222 Cryptography Research Results",
-      "link": "https://www.schneier.com/blog/archives/2026/12/anthropics-222-cryptography-research-results.html",
+      "discovered": "2026-12-25",
+      "title": "Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian Dec 25, 2026 Linux / Supply Chain Attacks Cybersecurity researchers have disclosed details of a backdoor inserted into Debian's anacron that's capable of running a small, preselected payload with root privileges. The modification, which originally occurred in December 2025, affects versions 2.3-46 through 2.3-53, Google security researcher Charlie Schaezlein reported on the oss-security mailing list. Anacron is a Linux time-based job scheduler that ensures recurring tasks are executed even if the system is powered off during the scheduled time. \"During an audit of Debian packages, we discovered a backdoor in anacron affecting versions 2.3-46 through 2.3-53,\" Schaezlein said. \"This backdoor allows an attacker to run a 4 KB payload matching a specific sha256 hash as root. The specific payload is unknown, but presumably is a stager that runs additional code.\" The implant was added in a commit on December 16, 2025, to address an issue reported by the author of the commit nearly a month befo...",
+      "link": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html",
       "tier": "Tier 1",
       "category": "security",
-      "slug": "anthropic-s-222-cryptography-research-results",
-      "sourceId": "schneier-on-security",
-      "source": "Schneier on Security"
-    },
-    {
-      "discovered": "2026-12-24",
-      "title": "PaperCut Warns of AI-Generated Attacks Targeting Internet-Facing NG/MF Servers Dec 24, 2026 Cyber Attacks / Vulnerability PaperCut has issued an advance warning that threat actors are using artificial intelligence (AI) tools to devise sophisticated attacks against internet-exposed PaperCut NG/MF servers. The software company said it has been made aware of \"complex AI-generated multi-step attacks\" that are being developed and used against NG/MF servers as part of \"targeted exploitation\" efforts, citing information from security intelligence groups and Anthropic's security research lab. \"We have developed fixes for the complex exploit chains found by both Anthropic's security research lab and external security experts,\" PaperCut said. \"We continue to harden our systems by looking at attack paths, adjacencies and perimeters, working in conjunction with external security experts using AI-assisted exploration.\" To that end, fixes for these vulnerabilities are expected to be released in PaperCut NG/MF 26.0.8 and 25.0.15 on December 28, 2026, at 11 p.m. UTC...",
-      "link": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
-      "tier": "Tier 1",
-      "category": "security",
-      "slug": "papercut-warns-of-ai-generated-attacks-targeting-internet-facing-ng-mf-servers-dec-24-2026",
+      "slug": "google-uncovers-linux-backdoor-hidden-in-anacron-package-shipped-with-ubuntu-and-debian-de",
       "sourceId": "the-hacker-news",
       "source": "The Hacker News"
     },
     {
-      "discovered": "2026-12-24",
-      "title": "Hackers Plant Card-Skimming Loaders on 300+ Payment Pages, Including Tax and Social Security Portals Dec 24, 2026 Web Security / Threat Intelligence The card stealer that was discovered last month on dozens of U.S. newspaper checkout pages has been identified as a single deployment that's part of a much broader operation that spans more than 300 payment pages in eight countries. Guardio Labs, which shared its findings with The Hacker News ahead of publication, said the payment pages are associated with portals for parking fines, utility bills, county property taxes, social security, prison phone credits, ticketing, and a platform behind over 220 furniture stores. The operation has been codenamed PartyLine . Some aspects of the campaign overlap with a recent string of findings from Reflectiz, Report URI , Source Defense , Jscrambler , and Sansec over the past week. The first wave identified so far dates back last month, when Guardio documented a campaign known as PaperCut in which attackers modified a shared checkout form hosted by Payway, a payment processor, to serve a skimmer on about 80 U.S. newspaper websites, inc...",
-      "link": "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html",
+      "discovered": "2026-12-25",
+      "title": "Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server Dec 24, 2026 Vulnerability / Network Security Windows 11 and Windows Server carry an unpatched flaw in SMB signing, the protection meant to stop file-sharing traffic from being tampered with in transit, Microsoft warned yesterday. An attacker who can intercept a session signed with the AES-GMAC algorithm could forge session traffic and read, change, or delete any files the signed-in user can access, without having an account on the server. \"Microsoft is developing a security update,\" the company said in its advisory, which lists three temporary options for administrators. Systems that run SMB over RDMA should use only one of them: requiring SMB encryption. The reason is a second, older bug. Using any signing algorithm other than AES-GMAC on an RDMA system can crash Windows with a stop error (Bug Check 0x27), the company said, and a separate fix for that is planned. Disabling SMB Multichannel is not an option for those systems either, because SMB Direct, the feature that carries SMB over RDMA, needs Multichannel ...",
+      "link": "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html",
       "tier": "Tier 1",
       "category": "security",
-      "slug": "hackers-plant-card-skimming-loaders-on-300-payment-pages-including-tax-and-social-security",
+      "slug": "microsoft-warns-of-unpatched-smb-flaw-that-defeats-signing-in-windows-11-and-windows-serve",
       "sourceId": "the-hacker-news",
       "source": "The Hacker News"
     },
     {
-      "discovered": "2026-12-24",
-      "title": "ThreatsDay: Signal Tip Line Hijack, Malicious AI Model Repo, 83-Country Botnet and 17 More Stories Dec 24, 2026 Hacking News / Cybersecurity A few government websites in Australia are getting Christmas off. Some even have a date and time to be back at work. The people suspected of hijacking a newsroom's confidential tip line seem to have kept regular office hours, too. For several weeks, researchers were able to get a pretty good idea of which time zone they worked in just by keeping track of when they replied. That leaves the weekend shift to the machines. A break-in on Saturday put unwanted code on public display screens. At least one of them picked up a side job mining crypto. Elsewhere, a few thousand devices, including TV boxes, have been busy knocking other people offline. Let's see who else has been keeping busy.",
-      "link": "https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html",
+      "discovered": "2026-12-25",
+      "title": "Singapore healthcare data breach impacts 1.1 million people",
+      "link": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
       "tier": "Tier 1",
       "category": "security",
-      "slug": "threatsday-signal-tip-line-hijack-malicious-ai-model-repo-83-country-botnet-and-17-more-st",
-      "sourceId": "the-hacker-news",
-      "source": "The Hacker News"
-    },
-    {
-      "discovered": "2026-12-24",
-      "title": "Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure Dec 24, 2026 Cloud Security / Vulnerability Cybersecurity researchers have disclosed details of a coordinated campaign that's abusing Hugging Face repositories to devise various ways to target artificial intelligence (AI) model infrastructure. According to JFrog , the campaign involves more than 40 systematically named repositories featuring malicious pickle payloads, crafted model files, malformed SafeTensors objects, and probes for server-side request forgery (SSRF) and injection vulnerabilities. \"The campaign appears designed to target the backend infrastructure responsible for downloading and processing Hugging Face-hosted LoRA [Low-Rank Adaptation] models, with several indicators pointing to fal.ai as the intended target,\" security researcher Ofri Ouzan said. \"Rather than relying on a single exploitation technique, the operator published a collection of purpose-built repositories to investigate different potential weaknesses in the model ingestion pipeline, including unsafe deserialization, interna...",
-      "link": "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html",
-      "tier": "Tier 1",
-      "category": "security",
-      "slug": "researchers-uncover-40-hugging-face-repositories-used-to-test-attacks-on-ai-infrastructure",
-      "sourceId": "the-hacker-news",
-      "source": "The Hacker News"
-    },
-    {
-      "discovered": "2026-12-24",
-      "title": "Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw Dec 24, 2026 Zero-Day / Vulnerability Multiple security vulnerabilities impacting Trellix HX appliances have come under active exploitation, European cybersecurity agencies have warned. The three critical-severity security flaws are listed below - CVE-2026-107101 (CVSS score: 9.2) - An authentication bypass via host header injection vulnerability that could allow an attacker to gain access to protected information. CVE-2026-107105 (CVSS score: 9.2) - An authentication bypass vulnerability that could allow a remote attacker to send crafted data to the HX console to circumvent authorization controls and upload arbitrary files to the security content update directory with no restrictions. CVE-2026-13403 (CVSS core: 10.0) - A Server-Side Request Forgery (SSRF) vulnerability that could allow an unauthenticated attacker to execute arbitrary commands on the Trellix HX Console. \"The vulnerabilities can be exploited without authentication,\" the Netherlands National Cyber Security Centre (NCSC-NL) said ...",
-      "link": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html",
-      "tier": "Tier 1",
-      "category": "security",
-      "slug": "attackers-exploit-3-critical-trellix-hx-flaws-including-a-cvss-10-0-command-execution-flaw",
-      "sourceId": "the-hacker-news",
-      "source": "The Hacker News"
-    },
-    {
-      "discovered": "2026-12-24",
-      "title": "KFC Japan warns of data breach affecting up to 17.45 million customers",
-      "link": "https://www.bleepingcomputer.com/news/security/kfc-japan-warns-of-data-breach-affecting-up-to-1745-million-customers/",
-      "tier": "Tier 1",
-      "category": "security",
-      "slug": "kfc-japan-warns-of-data-breach-affecting-up-to-17-45-million-customers",
-      "sourceId": "bleepingcomputer",
-      "source": "BleepingComputer"
-    },
-    {
-      "discovered": "2026-12-24",
-      "title": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
-      "link": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
-      "tier": "Tier 1",
-      "category": "security",
-      "slug": "papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks",
-      "sourceId": "bleepingcomputer",
-      "source": "BleepingComputer"
-    },
-    {
-      "discovered": "2026-12-24",
-      "title": "Microsoft shares mitigations for unpatched Windows SMB flaw",
-      "link": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
-      "tier": "Tier 1",
-      "category": "security",
-      "slug": "microsoft-shares-mitigations-for-unpatched-windows-smb-flaw",
-      "sourceId": "bleepingcomputer",
-      "source": "BleepingComputer"
-    },
-    {
-      "discovered": "2026-12-24",
-      "title": "MongoDB warns of critical flaw enabling admin password resets",
-      "link": "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/",
-      "tier": "Tier 1",
-      "category": "security",
-      "slug": "mongodb-warns-of-critical-flaw-enabling-admin-password-resets",
+      "slug": "singapore-healthcare-data-breach-impacts-1-1-million-people",
       "sourceId": "bleepingcomputer",
       "source": "BleepingComputer"
     }
