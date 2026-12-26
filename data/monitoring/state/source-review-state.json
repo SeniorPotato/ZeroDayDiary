@@ -799,7 +799,8 @@
       "https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-two-hours-of-squid.html",
       "https://www.schneier.com/blog/archives/2026/12/meta-spies-on-muse-conversations.html",
       "https://www.schneier.com/blog/archives/2026/12/anthropics-offer-to-fund-biology-research.html",
-      "https://www.schneier.com/blog/archives/2026/12/anthropics-222-cryptography-research-results.html"
+      "https://www.schneier.com/blog/archives/2026/12/anthropics-222-cryptography-research-results.html",
+      "https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-el-nino-bringing-more-jumbo-squid-to-california.html"
     ],
     "the-hacker-news": [
       "https://thehackernews.com/",
@@ -2628,7 +2629,10 @@
       "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html",
       "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
       "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html",
-      "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html"
+      "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html",
+      "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html",
+      "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",
+      "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html"
     ],
     "reddit-security": [
       "https://old.reddit.com/r/security/comments/1rpjcuw/mobile_patrol_paladin_security/",

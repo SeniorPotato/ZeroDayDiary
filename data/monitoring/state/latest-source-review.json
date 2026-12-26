@@ -1,66 +1,46 @@
 {
-  "generatedAt": "2026-12-25T18:44:46.629Z",
-  "packetPath": "data/monitoring/review-packets/2026-12-25T184446Z.md",
+  "generatedAt": "2026-12-26T05:58:54.048Z",
+  "packetPath": "data/monitoring/review-packets/2026-12-26T055854Z.md",
   "candidates": [
     {
-      "discovered": "2026-12-25",
-      "title": "Attacker Abuses University’s Firewall in WordPress Campaign That Scanned Over 351,000 Sites Dec 25, 2026 WordPress / Web Security Cybersecurity researchers have disclosed details of a large-scale campaign in which a threat actor used a firewall belonging to an Indonesian university's network as attack infrastructure to target WordPress websites. \"The addresses 103.69.197[.]43 and 103.69.197[.]44 belong to an Indonesian university network and are one FreeBSD-based OPNsense firewall,\" Censys researchers Andrew Northern and Mark Ellzey said . \"From December 22, 2026, the firewall served the operator's working directory, web shell payloads, and callback listeners.\" More than 351,000 websites are said to have been scanned in a single operation targeting the Drag and Drop Multiple File Upload for Contact Form 7 plugin for WordPress, followed by 54,029 websites for Forminator and 24,995 websites for File Manager. At a high level, the attack is designed to find WordPress sites running vulnerable plugins, exploit weaknesses in how those plugins handle file uploads, and use them to gain a...",
-      "link": "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
+      "discovered": "2026-12-26",
+      "title": "Friday Squid Blogging: El Nino Bringing More Jumbo Squid to California",
+      "link": "https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-el-nino-bringing-more-jumbo-squid-to-california.html",
       "tier": "Tier 1",
       "category": "security",
-      "slug": "attacker-abuses-university-s-firewall-in-wordpress-campaign-that-scanned-over-351-000-site",
+      "slug": "friday-squid-blogging-el-nino-bringing-more-jumbo-squid-to-california",
+      "sourceId": "schneier-on-security",
+      "source": "Schneier on Security"
+    },
+    {
+      "discovered": "2026-12-26",
+      "title": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects Dec 25, 2026 Cryptocurrency / Cybercrime A global law enforcement operation has led to the identification of 5,760 suspects and the seizure of about $142 million in assets as part of ongoing efforts to tackle cyber-enabled financial crime. The five-month-long effort, dubbed Operation HAECHI-VII , took place between July and November 2026 and targeted various kinds of cyber-enabled financial fraud, including voice phishing, romance scams, online sextortion, investment fraud, money laundering associated with illegal online gambling, Business Email Compromise (BEC) fraud, and e-commerce fraud. Coordinated by INTERPOL, authorities blocked approximately 163,000 bank accounts and froze 50 virtual asset wallets. The seized assets include about $132 million in government-backed currency, $8 million in virtual assets, and $2 million in physical assets such as properties and cars. The fraud and money laundering cases have resulted in hundreds of victims and losses amounting to tens of millions of U.S. dollars. Among other highl...",
+      "link": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html",
+      "tier": "Tier 1",
+      "category": "security",
+      "slug": "interpol-led-cyber-fraud-operation-seizes-142-million-identifies-5-760-suspects-dec-25-202",
       "sourceId": "the-hacker-news",
       "source": "The Hacker News"
     },
     {
-      "discovered": "2026-12-25",
-      "title": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds Dec 25, 2026 Cryptocurrency / Cybercrime Attackers exploited a bug in Coinbase's deposit processing today to steal the cryptocurrency exchange's own money, the company said. It called the loss \"a small amount\" of corporate cash and said the bug has been patched, that there was no access to its systems or accounts, and that customer funds were not affected. \"Earlier this morning we detected a deposit processing bug that was exploited to take a small amount of our corporate cash,\" the exchange's chief security officer, Jeff Lunglhofer, said in a post on X. The exchange is pursuing the people responsible. \"Thanks to everyone helping out on this on Christmas day, of all days,\" Lunglhofer added. A deposit service determines when an incoming payment earns a credit to an account, so a flaw there can cost a platform its own money even when no account or system is compromised. The exchange has not explained how the bug was used or released any technical details of the failure.",
-      "link": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html",
+      "discovered": "2026-12-26",
+      "title": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap Dec 25, 2026 Mobile Security / Wireless Security A certificate flaw in iOS let a nearby attacker pose as an iPhone's owner via AirDrop and push a file that opened without a tap, even on phones set to receive only from contacts, security firm Calif reported yesterday. Apple fixed the flaw, tracked as CVE-2026-114015 , on Monday in iOS 27.3.1. The advisory that accompanied the fix described only a risk of traffic interception. Research by the firm's Stefan Esser found the flaw also broke the identity check in AirDrop's TLS handshake, removing the prompt that normally lets a recipient decline a file. Impersonating an owner required proximity, an iPhone with AirDrop enabled, and two records tied to the owner's Apple Account: the account certificate and a signed validation record. The owner's private key was not needed, he said. AirDrop treats the two cases differently. A transfer from a saved contact shows a prompt the recipient must tap to accept, while a file sent between devices signed in to the same App...",
+      "link": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",
       "tier": "Tier 1",
       "category": "security",
-      "slug": "hackers-exploit-coinbase-deposit-processing-bug-to-steal-corporate-funds-dec-25-2026-crypt",
+      "slug": "ios-certificate-flaw-could-let-nearby-attackers-force-iphones-to-open-airdrop-pdfs-without",
       "sourceId": "the-hacker-news",
       "source": "The Hacker News"
     },
     {
-      "discovered": "2026-12-25",
-      "title": "Adminer Fixes Critical Pre-Auth RCE Flaw, But Official Docker Image Still Ships Vulnerable Version Dec 25, 2026 Vulnerability / Container Security Adminer has released version 6.3.4 to close a critical flaw that allowed a visitor without an account to run code on the web server via the login page. The attack goes through the database management tool's PostgreSQL connection code. Its maintainer rates the flaw 9.8 out of 10 in a security advisory published today and says the official Docker image is affected as it ships. Updating the usual way is not yet enough for Docker users. Shortly after 3:30 p.m. UTC today, the image's latest tag still pointed at 6.3.2, an affected release whose standard build installs the driver the attack needs. The current tags were pushed last week, before the fix existed. Docker Hub counts more than 100 million pulls of the image, a figure for downloads rather than running copies. No attacks on real installations had been publicly reported by publication time, though the advisory includes a working proof of concept. The flaw lies in the order in which Adminer does its work. It opens a ...",
-      "link": "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
+      "discovered": "2026-12-26",
+      "title": "Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL Dec 25, 2026 Supply Chain Security / Open Source A bot account belonging to Eclipse Adoptium pointed the marketplace download link for a Linux build of Eclipse Temurin 17 , the project's widely used free Java development kit, at an outside web host for just over four minutes yesterday. The altered listing carried fresh signatures that verify against the project's marketplace signing key, researchers found, hours after that key and other CI secrets had been printed into public GitHub logs. Whether the marketplace ever served the altered listing is not established, and the researchers found no Temurin release file changed. The listing kept the official archive name and SHA-256 checksum, so a client that checks the checksum would reject whatever the outside host returned. Adoptium , the Eclipse Foundation project behind Temurin , confirmed the security incident yesterday evening, said it has rotated all affected secrets, and took its download API offline while it verifies its build systems and Temurin releases. Downloads a...",
+      "link": "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html",
       "tier": "Tier 1",
       "category": "security",
-      "slug": "adminer-fixes-critical-pre-auth-rce-flaw-but-official-docker-image-still-ships-vulnerable-",
+      "slug": "leaked-adoptium-key-used-to-sign-temurin-17-marketplace-listing-with-altered-download-url-",
       "sourceId": "the-hacker-news",
       "source": "The Hacker News"
-    },
-    {
-      "discovered": "2026-12-25",
-      "title": "Lazarus Deploys Rewritten BLINDINGCAN With Tools to Decrypt Chrome and Edge Passwords Dec 25, 2026 Malware / Cyber Espionage Cybersecurity researchers have identified a new generation of a backdoor called BLINDINGCAN that has been put to use by the North Korea-linked Lazarus Group (aka Hidden Cobra), targeting a machine in Japan in November 2026. \"It keeps the command set and response formats of earlier builds, but its code is rewritten from scratch and now uses X25519 key agreement, ChaCha20 encryption, LZMA compression, libcurl for transport and indirect system calls,\" Gen Digital researcher Alexandru-Cristian Bardaș said in an analysis published this week. BLINDINGCAN, also referred to as AIRDRY aka ZetaNile, is a remote access trojan linked to Lazarus Group in connection with its Operation Dream Job campaigns since at least early 2020. It was first publicly documented by the U.S. Cybersecurity and Infrastructure Security Agency (CISA) in August 2020. Delivered via phishing emails through documents that masquerade as job offers and postings, the malware serves as a full-featured ba...",
-      "link": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html",
-      "tier": "Tier 1",
-      "category": "security",
-      "slug": "lazarus-deploys-rewritten-blindingcan-with-tools-to-decrypt-chrome-and-edge-passwords-dec-",
-      "sourceId": "the-hacker-news",
-      "source": "The Hacker News"
-    },
-    {
-      "discovered": "2026-12-25",
-      "title": "Researcher Finds 3 wolfSSL Client Certificate Bypasses, All Patched With No CVEs to Track Dec 25, 2026 Vulnerability / Web Server Security An nginx server that rejected a client's certificate accepted the same client's next request, because the failed first attempt had changed which certificate authorities the server trusted. The result, disclosed this week by security researcher Abhinav Agarwal , is one of three ways he found to get past client certificate authentication in wolfSSL , a TLS library that servers and embedded devices use in place of OpenSSL. Client certificate authentication, often called mutual TLS or mTLS, requires a server to verify every connecting client against a list of trusted certificate issuers. In his tests, each of the three flaws allowed a client who should have failed that check to get through. Two of the flaws were fixed in wolfSSL 5.9.4, dated September 25, and the third in 5.9.6 last week, according to his report. A review by The Hacker News of the project's release notes, changelog, and advisory index found no dedicated CVE identifier for any of the three, so a team that...",
-      "link": "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html",
-      "tier": "Tier 1",
-      "category": "security",
-      "slug": "researcher-finds-3-wolfssl-client-certificate-bypasses-all-patched-with-no-cves-to-track-d",
-      "sourceId": "the-hacker-news",
-      "source": "The Hacker News"
-    },
-    {
-      "discovered": "2026-12-25",
-      "title": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
-      "link": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
-      "tier": "Tier 1",
-      "category": "security",
-      "slug": "google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux",
-      "sourceId": "bleepingcomputer",
-      "source": "BleepingComputer"
     }
   ]
 }
