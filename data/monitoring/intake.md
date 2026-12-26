@@ -32332,3 +32332,43 @@ Use this file for raw candidate events before triage.
 - **Initial category guess:** security
 - **Why it may matter:** newly detected through scheduled source review from the hacker news
 - **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-26
+- **Headline / event:** Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs Dec 26, 2026 Data Breach / Payment Security Italian payments group Nexi has disclosed that it detected unauthorized access to its systems, allowing the attackers to harvest sensitive payment transaction data from a "limited number" of customers. The incident, which it detected on December 10, 2026, allowed unknown attackers to steal certain payment transaction data, including card details. In a small number of cases, the breach also led to unauthorized access to customers' Card Verification Value (CVV) numbers, and, in an even limited number of instances, their contact details as well. "It is important to note that, thanks to strong payment authentication protocols (e.g., smartphone app notifications and biometrics), knowledge of the data involved alone is not sufficient to complete transactions subject to these protocols," Nexi said in a statement earlier this week. In a follow-up statement shared on December 25, 2026, Nexi also emphasized that the incident impacted an "extremely limited n...
+- **Source URL:** https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from the hacker news
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-26
+- **Headline / event:** WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data Dec 26, 2026 Web Security / Data Breach Australian fashion retailer Supré has disclosed that more than 32,000 customers may have had their credit card information stolen by threat actors as part of a skimming attack that recently came to light . According to ABC News , the skimmer was present on the retailer's checkout page from November 10 until December 24, 2026. In a statement shared with Australia's public broadcaster, a spokesperson for the company said the skimmer has since been removed from the site. The compromise of Supré's website has been attributed by Ohey and Sansec to a threat actor tracked as KghRtc (aka QuickFetch), with the skimmer leveraging WebRTC to steal card information. The development comes as multiple skimmer crews have been attributed to a massive surge in attacks targeting online retail, ticketing, accessibility, and furniture platforms in recent days. These attacks don't directly compromise the websites themselves. Rather, they hit open-source content delivery networks (...
+- **Source URL:** https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from the hacker news
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-26
+- **Headline / event:** Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack
+- **Source URL:** https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from bleepingcomputer
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-26
+- **Headline / event:** Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals
+- **Source URL:** https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from bleepingcomputer
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-26
+- **Headline / event:** Kali Linux 2026.4 released with 5 new tools, GNOME 51
+- **Source URL:** https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from bleepingcomputer
+- **Status:** DISCOVERED

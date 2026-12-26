@@ -1,46 +1,56 @@
 {
-  "generatedAt": "2026-12-26T05:58:54.048Z",
-  "packetPath": "data/monitoring/review-packets/2026-12-26T055854Z.md",
+  "generatedAt": "2026-12-26T17:41:58.166Z",
+  "packetPath": "data/monitoring/review-packets/2026-12-26T174158Z.md",
   "candidates": [
     {
       "discovered": "2026-12-26",
-      "title": "Friday Squid Blogging: El Nino Bringing More Jumbo Squid to California",
-      "link": "https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-el-nino-bringing-more-jumbo-squid-to-california.html",
+      "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs Dec 26, 2026 Data Breach / Payment Security Italian payments group Nexi has disclosed that it detected unauthorized access to its systems, allowing the attackers to harvest sensitive payment transaction data from a \"limited number\" of customers. The incident, which it detected on December 10, 2026, allowed unknown attackers to steal certain payment transaction data, including card details. In a small number of cases, the breach also led to unauthorized access to customers' Card Verification Value (CVV) numbers, and, in an even limited number of instances, their contact details as well. \"It is important to note that, thanks to strong payment authentication protocols (e.g., smartphone app notifications and biometrics), knowledge of the data involved alone is not sufficient to complete transactions subject to these protocols,\" Nexi said in a statement earlier this week. In a follow-up statement shared on December 25, 2026, Nexi also emphasized that the incident impacted an \"extremely limited n...",
+      "link": "https://thehackernews.com/2026/12/nexi-breach-exposes-card-data-from.html",
       "tier": "Tier 1",
       "category": "security",
-      "slug": "friday-squid-blogging-el-nino-bringing-more-jumbo-squid-to-california",
-      "sourceId": "schneier-on-security",
-      "source": "Schneier on Security"
-    },
-    {
-      "discovered": "2026-12-26",
-      "title": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects Dec 25, 2026 Cryptocurrency / Cybercrime A global law enforcement operation has led to the identification of 5,760 suspects and the seizure of about $142 million in assets as part of ongoing efforts to tackle cyber-enabled financial crime. The five-month-long effort, dubbed Operation HAECHI-VII , took place between July and November 2026 and targeted various kinds of cyber-enabled financial fraud, including voice phishing, romance scams, online sextortion, investment fraud, money laundering associated with illegal online gambling, Business Email Compromise (BEC) fraud, and e-commerce fraud. Coordinated by INTERPOL, authorities blocked approximately 163,000 bank accounts and froze 50 virtual asset wallets. The seized assets include about $132 million in government-backed currency, $8 million in virtual assets, and $2 million in physical assets such as properties and cars. The fraud and money laundering cases have resulted in hundreds of victims and losses amounting to tens of millions of U.S. dollars. Among other highl...",
-      "link": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html",
-      "tier": "Tier 1",
-      "category": "security",
-      "slug": "interpol-led-cyber-fraud-operation-seizes-142-million-identifies-5-760-suspects-dec-25-202",
+      "slug": "nexi-breach-exposes-card-data-from-about-42-000-transactions-including-some-cvvs-dec-26-20",
       "sourceId": "the-hacker-news",
       "source": "The Hacker News"
     },
     {
       "discovered": "2026-12-26",
-      "title": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap Dec 25, 2026 Mobile Security / Wireless Security A certificate flaw in iOS let a nearby attacker pose as an iPhone's owner via AirDrop and push a file that opened without a tap, even on phones set to receive only from contacts, security firm Calif reported yesterday. Apple fixed the flaw, tracked as CVE-2026-114015 , on Monday in iOS 27.3.1. The advisory that accompanied the fix described only a risk of traffic interception. Research by the firm's Stefan Esser found the flaw also broke the identity check in AirDrop's TLS handshake, removing the prompt that normally lets a recipient decline a file. Impersonating an owner required proximity, an iPhone with AirDrop enabled, and two records tied to the owner's Apple Account: the account certificate and a signed validation record. The owner's private key was not needed, he said. AirDrop treats the two cases differently. A transfer from a saved contact shows a prompt the recipient must tap to accept, while a file sent between devices signed in to the same App...",
-      "link": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",
+      "title": "WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data Dec 26, 2026 Web Security / Data Breach Australian fashion retailer Supré has disclosed that more than 32,000 customers may have had their credit card information stolen by threat actors as part of a skimming attack that recently came to light . According to ABC News , the skimmer was present on the retailer's checkout page from November 10 until December 24, 2026. In a statement shared with Australia's public broadcaster, a spokesperson for the company said the skimmer has since been removed from the site. The compromise of Supré's website has been attributed by Ohey and Sansec to a threat actor tracked as KghRtc (aka QuickFetch), with the skimmer leveraging WebRTC to steal card information. The development comes as multiple skimmer crews have been attributed to a massive surge in attacks targeting online retail, ticketing, accessibility, and furniture platforms in recent days. These attacks don't directly compromise the websites themselves. Rather, they hit open-source content delivery networks (...",
+      "link": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html",
       "tier": "Tier 1",
       "category": "security",
-      "slug": "ios-certificate-flaw-could-let-nearby-attackers-force-iphones-to-open-airdrop-pdfs-without",
+      "slug": "webrtc-skimmer-may-have-stolen-32-000-supr-customers-credit-card-data-dec-26-2026-web-secu",
       "sourceId": "the-hacker-news",
       "source": "The Hacker News"
     },
     {
       "discovered": "2026-12-26",
-      "title": "Leaked Adoptium Key Used to Sign Temurin 17 Marketplace Listing with Altered Download URL Dec 25, 2026 Supply Chain Security / Open Source A bot account belonging to Eclipse Adoptium pointed the marketplace download link for a Linux build of Eclipse Temurin 17 , the project's widely used free Java development kit, at an outside web host for just over four minutes yesterday. The altered listing carried fresh signatures that verify against the project's marketplace signing key, researchers found, hours after that key and other CI secrets had been printed into public GitHub logs. Whether the marketplace ever served the altered listing is not established, and the researchers found no Temurin release file changed. The listing kept the official archive name and SHA-256 checksum, so a client that checks the checksum would reject whatever the outside host returned. Adoptium , the Eclipse Foundation project behind Temurin , confirmed the security incident yesterday evening, said it has rotated all affected secrets, and took its download API offline while it verifies its build systems and Temurin releases. Downloads a...",
-      "link": "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html",
+      "title": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
+      "link": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
       "tier": "Tier 1",
       "category": "security",
-      "slug": "leaked-adoptium-key-used-to-sign-temurin-17-marketplace-listing-with-altered-download-url-",
-      "sourceId": "the-hacker-news",
-      "source": "The Hacker News"
+      "slug": "orlando-health-confirms-disruption-caused-by-ai-powered-artex-cyberattack",
+      "sourceId": "bleepingcomputer",
+      "source": "BleepingComputer"
+    },
+    {
+      "discovered": "2026-12-26",
+      "title": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
+      "link": "https://www.bleepingcomputer.com/news/security/coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals/",
+      "tier": "Tier 1",
+      "category": "security",
+      "slug": "coinbase-confirms-christmas-day-exploit-after-80-million-in-crypto-withdrawals",
+      "sourceId": "bleepingcomputer",
+      "source": "BleepingComputer"
+    },
+    {
+      "discovered": "2026-12-26",
+      "title": "Kali Linux 2026.4 released with 5 new tools, GNOME 51",
+      "link": "https://www.bleepingcomputer.com/news/security/kali-linux-20264-released-with-5-new-tools-gnome-51/",
+      "tier": "Tier 1",
+      "category": "security",
+      "slug": "kali-linux-2026-4-released-with-5-new-tools-gnome-51",
+      "sourceId": "bleepingcomputer",
+      "source": "BleepingComputer"
     }
   ]
 }
