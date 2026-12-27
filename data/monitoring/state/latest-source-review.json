@@ -1,5 +1,26 @@
 {
-  "generatedAt": "2026-12-27T05:51:22.396Z",
-  "packetPath": "data/monitoring/review-packets/2026-12-27T055122Z.md",
-  "candidates": []
+  "generatedAt": "2026-12-27T18:05:22.927Z",
+  "packetPath": "data/monitoring/review-packets/2026-12-27T180522Z.md",
+  "candidates": [
+    {
+      "discovered": "2026-12-27",
+      "title": "Vodafone data breach exposes banking details of some UK customers",
+      "link": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
+      "tier": "Tier 1",
+      "category": "security",
+      "slug": "vodafone-data-breach-exposes-banking-details-of-some-uk-customers",
+      "sourceId": "bleepingcomputer",
+      "source": "BleepingComputer"
+    },
+    {
+      "discovered": "2026-12-27",
+      "title": "Rogers warns of data breach impacting internet and TV customers",
+      "link": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/",
+      "tier": "Tier 1",
+      "category": "security",
+      "slug": "rogers-warns-of-data-breach-impacting-internet-and-tv-customers",
+      "sourceId": "bleepingcomputer",
+      "source": "BleepingComputer"
+    }
+  ]
 }
