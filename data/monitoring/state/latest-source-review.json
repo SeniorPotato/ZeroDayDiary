@@ -1,26 +1,56 @@
 {
-  "generatedAt": "2026-12-27T18:05:22.927Z",
-  "packetPath": "data/monitoring/review-packets/2026-12-27T180522Z.md",
+  "generatedAt": "2026-12-28T06:44:07.023Z",
+  "packetPath": "data/monitoring/review-packets/2026-12-28T064407Z.md",
   "candidates": [
     {
-      "discovered": "2026-12-27",
-      "title": "Vodafone data breach exposes banking details of some UK customers",
-      "link": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
+      "discovered": "2026-12-28",
+      "title": "Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups Dec 28, 2026 Vulnerability / Server Security A critical flaw in the Cacti network monitoring tool lets someone with no login create a permanent administrator account, a researcher has found. The bypass works only where nginx hands requests to PHP-FPM without first checking that the requested file exists. The advisory, published yesterday on the Cacti project's GitHub page, lists versions 1.2.0 through 1.2.31 as affected, scores the flaw 9.8 out of 10, and names no fixed release. Proof-of-concept code is public. The finding comes from a researcher who uses the handle musicurgy. In lab runs, the bypass created an administrator account on Cacti 1.2.31 installed on Rocky Linux 9 with its packaged web server files unchanged, and on 1.2.31 and the development branch using the PHP configuration text that CentOS Stream ships. Fedora, AlmaLinux and Rocky Linux 10 were not run, and neither were plugins or the older releases in the affected range. The number of exposed sites is unknown, and the report makes no claim of command ...",
+      "link": "https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html",
       "tier": "Tier 1",
       "category": "security",
-      "slug": "vodafone-data-breach-exposes-banking-details-of-some-uk-customers",
-      "sourceId": "bleepingcomputer",
-      "source": "BleepingComputer"
+      "slug": "critical-cacti-flaw-lets-attackers-create-admin-accounts-without-logging-in-on-some-nginx-",
+      "sourceId": "the-hacker-news",
+      "source": "The Hacker News"
     },
     {
-      "discovered": "2026-12-27",
-      "title": "Rogers warns of data breach impacting internet and TV customers",
-      "link": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/",
+      "discovered": "2026-12-28",
+      "title": "Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved Dec 28, 2026 Data Breach / AI Security An unidentified intruder accessed a limited number of Vibe sandboxes in early November, the French company Mistral AI told affected customers in an email last week. The sandboxes are temporary cloud workspaces where its Vibe assistant runs coding and office tasks. Depending on the task, an affected sandbox may have held a customer's source code from GitHub repositories, files uploaded to Vibe, and the content and history of their Vibe sessions. Only sandboxes created on November 3 and 4 and active during the attack could be reached, and nothing shared with Vibe after November 4 is affected. \"We cannot confirm precisely what data was present in each sandbox or what was actually copied,\" the company wrote. As a precaution, it told affected users to revoke and replace any credentials or secrets that may have been stored in an affected sandbox, and to check their accounts for unusual activity. The company said yesterday that it contained the access within hours, revo...",
+      "link": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
       "tier": "Tier 1",
       "category": "security",
-      "slug": "rogers-warns-of-data-breach-impacting-internet-and-tv-customers",
-      "sourceId": "bleepingcomputer",
-      "source": "BleepingComputer"
+      "slug": "intruder-breached-mistral-ai-s-vibe-sandboxes-exposure-of-customer-code-and-secrets-unreso",
+      "sourceId": "the-hacker-news",
+      "source": "The Hacker News"
+    },
+    {
+      "discovered": "2026-12-28",
+      "title": "Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled Dec 28, 2026 Vulnerability / Software Security A critical flaw in the Apache ActiveMQ Classic message broker can allow an attacker to run code without logging in on any installation that keeps a WebSocket connector enabled and reachable. The fixed releases, 5.19.13 and 6.4.1, were already out when Apache disclosed the flaw over the weekend, alongside 11 advisories for Apache Airflow provider packages. The vulnerability, tracked as CVE-2026-149118 , affects versions 5.14.0 through 5.19.12 and 6.0.0 through 6.4.0. The project rates it critical, and the CVE record carries no CVSS score yet. A crafted connection request can make the broker load configuration the attacker controls, and the broker processes that request before it checks who is connecting. Passwords and access rules do not stop an attack, and any resulting code would run with the privileges of the broker process. In its security advisory , the project said a WS or WSS connector must be enabled and reachable for an attack to work, and that WebSocket transport is...",
+      "link": "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html",
+      "tier": "Tier 1",
+      "category": "security",
+      "slug": "critical-apache-activemq-flaw-allows-unauthenticated-rce-on-brokers-with-websockets-enable",
+      "sourceId": "the-hacker-news",
+      "source": "The Hacker News"
+    },
+    {
+      "discovered": "2026-12-28",
+      "title": "Halo Takes Its Entire Hosted PSA Platform Offline After a No-Login Exploit for HaloPSA Goes Public Dec 28, 2026 Vulnerability / Cloud Security Attackers can run code on HaloPSA servers without signing in by using an exploit chain published yesterday that includes working proof-of-concept code, according to the researcher who developed it and the security companies that reviewed his code. HaloPSA is a platform that managed service providers (MSPs) and IT teams use to manage support tickets, billing, and client work, and its servers can store credentials for accessing customers' systems. Halo Service Solution s, the company behind the product, took all of its hosted instances offline yesterday at 22:37 UTC as a precaution and kept them down overnight while it patched the original flaw and worked through further vulnerabilities it has since confirmed. No attacks had been reported as of the latest checks, which cover the vendor's own firewall logs and one security firm's customer telemetry rather than self-hosted servers at large. The shutdown does not protect customers who run HaloPSA on their own servers. T...",
+      "link": "https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html",
+      "tier": "Tier 1",
+      "category": "security",
+      "slug": "halo-takes-its-entire-hosted-psa-platform-offline-after-a-no-login-exploit-for-halopsa-goe",
+      "sourceId": "the-hacker-news",
+      "source": "The Hacker News"
+    },
+    {
+      "discovered": "2026-12-28",
+      "title": "Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks Dec 28, 2026 Linux / Vulnerability Opening a specially crafted text file in a vulnerable version of terminal Vim can run operating system commands with the privileges of the person who opened it, the Vim project warned yesterday. The editor's strict modeline setting, which limits what a file is allowed to change, does not prevent it. Patch 9.2.1608 fixes the flaw. The flaw, tracked as CVE-2026-160591 and rated 8.5 (High) on the CVSS scale, affects every Vim version before 9.2.1608 when the editor runs in a terminal on a Unix-like system. Vim's graphical version is not affected. Modelines are lines inside a text file that tell Vim how to display or edit that file, and the editor reads them by default for every user except root. The attack also needs a terminal that answers a query Vim sends automatically, and a victim who does nothing more than open the file. The strict setting, called 'modelinestrict' and on by default, limits modelines to a fixed list of allowed options. Terminal key codes we...",
+      "link": "https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html",
+      "tier": "Tier 1",
+      "category": "security",
+      "slug": "vim-flaw-can-run-commands-when-users-open-a-text-file-despite-strict-modeline-checks-dec-2",
+      "sourceId": "the-hacker-news",
+      "source": "The Hacker News"
     }
   ]
 }
