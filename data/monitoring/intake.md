@@ -32428,3 +32428,99 @@ Use this file for raw candidate events before triage.
 - **Initial category guess:** security
 - **Why it may matter:** newly detected through scheduled source review from the hacker news
 - **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-28
+- **Headline / event:** CISA Adds Three Known Exploited Vulnerabilities to Catalog
+- **Source URL:** https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from cisa cybersecurity advisories
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-28
+- **Headline / event:** Backdoor in Debian Linux
+- **Source URL:** https://www.schneier.com/blog/archives/2026/12/backdoor-in-debian-linux.html
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from schneier on security
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-28
+- **Headline / event:** ⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Hack and More Dec 28, 2026 Cybersecurity News / Hacking Cover up the first half of a few stories this week and try to guess how the attackers got in. Someone's been digging through the board's emails for bank details. Would you have guessed a bug in the tool that checks the code on web pages? Or that a break-in that reached customers' databases started with a tool developers use to keep an eye on software builds? It works the other way around, too. Pick a popular add-on for your coding assistant. Take a guess at what it wants with your gaming account. A few more to try below. ⚡ Threat of the Week Apple Patches iPhone Actively Exploited Zero-Day - Apple released a new version of iOS and iPadOS to address a security flaw that it said may have been exploited in sophisticated attacks. The vulnerability, tracked as CVE-2026-145459 (CVSS score: 7.0), impacts MobileBackup and could allow arbitrary code execution when processing a maliciously crafted SQLite database. The iPhone maker said the issue was addressed by restricti...
+- **Source URL:** https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from the hacker news
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-28
+- **Headline / event:** React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget Dec 28, 2026 AI Security / Cyber Attacks Cybersecurity researchers have disclosed details of a cybersecurity campaign in which an unknown threat actor has been observed attempting to target artificial intelligence (AI) infrastructure with an aim to steal credentials and compromise cloud accounts. The activity, detailed by Broadcom's cybersecurity division, took place between October 10 and 16, 2026. It involved a single IP address ("192.255.229[.]92") sending 267 requests to an internet-facing AI gateway honeypot to target LiteLLM proxy deployments and Model Context Protocol (MCP) tool-calling interfaces. "An attacker attempted to execute Model Context Protocol (MCP) code injection, SQL injection, and cloud metadata theft targeting LiteLLM proxies, but was ultimately unsuccessful in achieving their objectives," security researcher Priti More said. In the campaign detected by Broadcom, the attacker is said to have leveraged three different methods to get hold of the credentials - A server-s...
+- **Source URL:** https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from the hacker news
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-28
+- **Headline / event:** Hackers Backdoor 9 AdalFlow Releases on PyPI With Stealer That Can Survive Uninstallation Dec 28, 2026 Supply Chain Attacks / Malware Unknown threat actors managed to push nine malicious versions of a Python library named adalflow over a span of two hours to push a credential stealer, according to findings from StepSecurity. The incident , which took place on December 24, 2026, involved backdoored versions 1.1.5 to 1.1.13 that run a credential stealer targeting artificial intelligence (AI) API keys, cloud credentials, SSH keys, and other developer secrets upon importing them. The last clean version is 1.1.4. As of writing, the entire Python package has been quarantined on the Python Package Index (PyPI), preventing it from appearing in search results in the registry. Developed by San Francisco-based SylphAI, AdalFlow is a Python library for automatically optimizing large language model (LLM) prompts. The project has been forked 399 times and starred 4,200 times on GitHub. None of the nine versions exist in the AdalFlow GitHub repository and were directly uploaded to PyPI. It's currently not known how...
+- **Source URL:** https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from the hacker news
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-28
+- **Headline / event:** CryRaster Hides 64 MB Windows Installer for CryBound RAT in npm Package's SVG Logo Dec 28, 2026 Malware / Developer Security Cybersecurity researchers have disclosed details of a sophisticated malware campaign dubbed CryRaster that employs three seemingly harmless npm packages to distribute a Windows remote access trojan (RAT). The malware kit, according to SafeDep, is split across the three packages so that no single package detonates the attack. The packages in question, which have been taken down from npm, are listed below - raster-svg raster-decode raster-run "No public package runs anything. raster-svg reads a file," SafeDep said. "raster-decode decrypts a buffer and checks that it is a Windows program. Neither has install scripts, network calls or code that starts a process." What's more, the code for "raster-run" is in npm staged publishing , allowing it to stay private until a maintainer reviews and approves it with two-factor authentication before it's publicly available. "The publisher approved raster-decode and raster-svg within fou...
+- **Source URL:** https://thehackernews.com/2026/12/cryraster-hides-64-mb-windows-installer.html
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from the hacker news
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-28
+- **Headline / event:** Google Bans Use of Gemini to Crack Encryption Following OpenAI and Anthropic Dec 28, 2026 Cryptography / AI Security Google on Sunday said it has started rolling out safeguards into its latest Gemini artificial intelligence (AI) models to prevent them from being used to crack widely-used cryptographic schemes, following similar moves by Anthropic and OpenAI. To that end, the company has updated its Generative AI Prohibited Use Policy to explicitly prohibit the use of its models to break or reduce the security of cryptography following "extensive discussions" with defenders and the U.S. government. "We have started rolling out safeguards on our latest Gemini models (presently Carbon and Neon) intended to prevent using Gemini to break widely used cryptographic schemes, weaken hardness assumptions underlying cryptography, or reduce the gap between computational complexity classes in ways that impact cryptography," Google DeepMind said in a statement. The tech giant said it expects these additional guardrails to affect only a limited number of requests, while ensuring "un...
+- **Source URL:** https://thehackernews.com/2026/12/google-bans-use-of-gemini-to-crack.html
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from the hacker news
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-28
+- **Headline / event:** Blackboard confirms security breach behind global LMS outage
+- **Source URL:** https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from bleepingcomputer
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-28
+- **Headline / event:** HaloPSA urges self-hosted users to go offline amid zero-day attacks
+- **Source URL:** https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from bleepingcomputer
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-28
+- **Headline / event:** Mistral AI discloses breach, asks users to rotate credentials
+- **Source URL:** https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from bleepingcomputer
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-28
+- **Headline / event:** Anthropic removes Claude app system scanner after privacy backlash
+- **Source URL:** https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from bleepingcomputer
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-28
+- **Headline / event:** Academic publishing giant Springer Nature hit by cyberattack
+- **Source URL:** https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack/
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from bleepingcomputer
+- **Status:** DISCOVERED

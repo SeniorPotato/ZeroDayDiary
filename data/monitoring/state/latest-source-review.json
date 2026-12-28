@@ -1,56 +1,126 @@
 {
-  "generatedAt": "2026-12-28T06:44:07.023Z",
-  "packetPath": "data/monitoring/review-packets/2026-12-28T064407Z.md",
+  "generatedAt": "2026-12-28T22:32:16.453Z",
+  "packetPath": "data/monitoring/review-packets/2026-12-28T223216Z.md",
   "candidates": [
     {
       "discovered": "2026-12-28",
-      "title": "Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups Dec 28, 2026 Vulnerability / Server Security A critical flaw in the Cacti network monitoring tool lets someone with no login create a permanent administrator account, a researcher has found. The bypass works only where nginx hands requests to PHP-FPM without first checking that the requested file exists. The advisory, published yesterday on the Cacti project's GitHub page, lists versions 1.2.0 through 1.2.31 as affected, scores the flaw 9.8 out of 10, and names no fixed release. Proof-of-concept code is public. The finding comes from a researcher who uses the handle musicurgy. In lab runs, the bypass created an administrator account on Cacti 1.2.31 installed on Rocky Linux 9 with its packaged web server files unchanged, and on 1.2.31 and the development branch using the PHP configuration text that CentOS Stream ships. Fedora, AlmaLinux and Rocky Linux 10 were not run, and neither were plugins or the older releases in the affected range. The number of exposed sites is unknown, and the report makes no claim of command ...",
-      "link": "https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html",
+      "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
+      "link": "https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog",
       "tier": "Tier 1",
       "category": "security",
-      "slug": "critical-cacti-flaw-lets-attackers-create-admin-accounts-without-logging-in-on-some-nginx-",
+      "slug": "cisa-adds-three-known-exploited-vulnerabilities-to-catalog",
+      "sourceId": "cisa-advisories",
+      "source": "CISA Cybersecurity Advisories"
+    },
+    {
+      "discovered": "2026-12-28",
+      "title": "Backdoor in Debian Linux",
+      "link": "https://www.schneier.com/blog/archives/2026/12/backdoor-in-debian-linux.html",
+      "tier": "Tier 1",
+      "category": "security",
+      "slug": "backdoor-in-debian-linux",
+      "sourceId": "schneier-on-security",
+      "source": "Schneier on Security"
+    },
+    {
+      "discovered": "2026-12-28",
+      "title": "⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Hack and More Dec 28, 2026 Cybersecurity News / Hacking Cover up the first half of a few stories this week and try to guess how the attackers got in. Someone's been digging through the board's emails for bank details. Would you have guessed a bug in the tool that checks the code on web pages? Or that a break-in that reached customers' databases started with a tool developers use to keep an eye on software builds? It works the other way around, too. Pick a popular add-on for your coding assistant. Take a guess at what it wants with your gaming account. A few more to try below. ⚡ Threat of the Week Apple Patches iPhone Actively Exploited Zero-Day - Apple released a new version of iOS and iPadOS to address a security flaw that it said may have been exploited in sophisticated attacks. The vulnerability, tracked as CVE-2026-145459 (CVSS score: 7.0), impacts MobileBackup and could allow arbitrary code execution when processing a maliciously crafted SQLite database. The iPhone maker said the issue was addressed by restricti...",
+      "link": "https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html",
+      "tier": "Tier 1",
+      "category": "security",
+      "slug": "recap-iphone-0-day-halo2shell-uncensored-ai-models-w3c-breach-coinbase-hack-and-more-dec-2",
       "sourceId": "the-hacker-news",
       "source": "The Hacker News"
     },
     {
       "discovered": "2026-12-28",
-      "title": "Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved Dec 28, 2026 Data Breach / AI Security An unidentified intruder accessed a limited number of Vibe sandboxes in early November, the French company Mistral AI told affected customers in an email last week. The sandboxes are temporary cloud workspaces where its Vibe assistant runs coding and office tasks. Depending on the task, an affected sandbox may have held a customer's source code from GitHub repositories, files uploaded to Vibe, and the content and history of their Vibe sessions. Only sandboxes created on November 3 and 4 and active during the attack could be reached, and nothing shared with Vibe after November 4 is affected. \"We cannot confirm precisely what data was present in each sandbox or what was actually copied,\" the company wrote. As a precaution, it told affected users to revoke and replace any credentials or secrets that may have been stored in an affected sandbox, and to check their accounts for unusual activity. The company said yesterday that it contained the access within hours, revo...",
-      "link": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
+      "title": "React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget Dec 28, 2026 AI Security / Cyber Attacks Cybersecurity researchers have disclosed details of a cybersecurity campaign in which an unknown threat actor has been observed attempting to target artificial intelligence (AI) infrastructure with an aim to steal credentials and compromise cloud accounts. The activity, detailed by Broadcom's cybersecurity division, took place between October 10 and 16, 2026. It involved a single IP address (\"192.255.229[.]92\") sending 267 requests to an internet-facing AI gateway honeypot to target LiteLLM proxy deployments and Model Context Protocol (MCP) tool-calling interfaces. \"An attacker attempted to execute Model Context Protocol (MCP) code injection, SQL injection, and cloud metadata theft targeting LiteLLM proxies, but was ultimately unsuccessful in achieving their objectives,\" security researcher Priti More said. In the campaign detected by Broadcom, the attacker is said to have leveraged three different methods to get hold of the credentials - A server-s...",
+      "link": "https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html",
       "tier": "Tier 1",
       "category": "security",
-      "slug": "intruder-breached-mistral-ai-s-vibe-sandboxes-exposure-of-customer-code-and-secrets-unreso",
+      "slug": "react2shell-attacker-steals-litellm-master-key-creates-virtual-key-with-1-million-budget-d",
       "sourceId": "the-hacker-news",
       "source": "The Hacker News"
     },
     {
       "discovered": "2026-12-28",
-      "title": "Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled Dec 28, 2026 Vulnerability / Software Security A critical flaw in the Apache ActiveMQ Classic message broker can allow an attacker to run code without logging in on any installation that keeps a WebSocket connector enabled and reachable. The fixed releases, 5.19.13 and 6.4.1, were already out when Apache disclosed the flaw over the weekend, alongside 11 advisories for Apache Airflow provider packages. The vulnerability, tracked as CVE-2026-149118 , affects versions 5.14.0 through 5.19.12 and 6.0.0 through 6.4.0. The project rates it critical, and the CVE record carries no CVSS score yet. A crafted connection request can make the broker load configuration the attacker controls, and the broker processes that request before it checks who is connecting. Passwords and access rules do not stop an attack, and any resulting code would run with the privileges of the broker process. In its security advisory , the project said a WS or WSS connector must be enabled and reachable for an attack to work, and that WebSocket transport is...",
-      "link": "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html",
+      "title": "Hackers Backdoor 9 AdalFlow Releases on PyPI With Stealer That Can Survive Uninstallation Dec 28, 2026 Supply Chain Attacks / Malware Unknown threat actors managed to push nine malicious versions of a Python library named adalflow over a span of two hours to push a credential stealer, according to findings from StepSecurity. The incident , which took place on December 24, 2026, involved backdoored versions 1.1.5 to 1.1.13 that run a credential stealer targeting artificial intelligence (AI) API keys, cloud credentials, SSH keys, and other developer secrets upon importing them. The last clean version is 1.1.4. As of writing, the entire Python package has been quarantined on the Python Package Index (PyPI), preventing it from appearing in search results in the registry. Developed by San Francisco-based SylphAI, AdalFlow is a Python library for automatically optimizing large language model (LLM) prompts. The project has been forked 399 times and starred 4,200 times on GitHub. None of the nine versions exist in the AdalFlow GitHub repository and were directly uploaded to PyPI. It's currently not known how...",
+      "link": "https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html",
       "tier": "Tier 1",
       "category": "security",
-      "slug": "critical-apache-activemq-flaw-allows-unauthenticated-rce-on-brokers-with-websockets-enable",
+      "slug": "hackers-backdoor-9-adalflow-releases-on-pypi-with-stealer-that-can-survive-uninstallation-",
       "sourceId": "the-hacker-news",
       "source": "The Hacker News"
     },
     {
       "discovered": "2026-12-28",
-      "title": "Halo Takes Its Entire Hosted PSA Platform Offline After a No-Login Exploit for HaloPSA Goes Public Dec 28, 2026 Vulnerability / Cloud Security Attackers can run code on HaloPSA servers without signing in by using an exploit chain published yesterday that includes working proof-of-concept code, according to the researcher who developed it and the security companies that reviewed his code. HaloPSA is a platform that managed service providers (MSPs) and IT teams use to manage support tickets, billing, and client work, and its servers can store credentials for accessing customers' systems. Halo Service Solution s, the company behind the product, took all of its hosted instances offline yesterday at 22:37 UTC as a precaution and kept them down overnight while it patched the original flaw and worked through further vulnerabilities it has since confirmed. No attacks had been reported as of the latest checks, which cover the vendor's own firewall logs and one security firm's customer telemetry rather than self-hosted servers at large. The shutdown does not protect customers who run HaloPSA on their own servers. T...",
-      "link": "https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html",
+      "title": "CryRaster Hides 64 MB Windows Installer for CryBound RAT in npm Package's SVG Logo Dec 28, 2026 Malware / Developer Security Cybersecurity researchers have disclosed details of a sophisticated malware campaign dubbed CryRaster that employs three seemingly harmless npm packages to distribute a Windows remote access trojan (RAT). The malware kit, according to SafeDep, is split across the three packages so that no single package detonates the attack. The packages in question, which have been taken down from npm, are listed below - raster-svg raster-decode raster-run \"No public package runs anything. raster-svg reads a file,\" SafeDep said. \"raster-decode decrypts a buffer and checks that it is a Windows program. Neither has install scripts, network calls or code that starts a process.\" What's more, the code for \"raster-run\" is in npm staged publishing , allowing it to stay private until a maintainer reviews and approves it with two-factor authentication before it's publicly available. \"The publisher approved raster-decode and raster-svg within fou...",
+      "link": "https://thehackernews.com/2026/12/cryraster-hides-64-mb-windows-installer.html",
       "tier": "Tier 1",
       "category": "security",
-      "slug": "halo-takes-its-entire-hosted-psa-platform-offline-after-a-no-login-exploit-for-halopsa-goe",
+      "slug": "cryraster-hides-64-mb-windows-installer-for-crybound-rat-in-npm-package-s-svg-logo-dec-28-",
       "sourceId": "the-hacker-news",
       "source": "The Hacker News"
     },
     {
       "discovered": "2026-12-28",
-      "title": "Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks Dec 28, 2026 Linux / Vulnerability Opening a specially crafted text file in a vulnerable version of terminal Vim can run operating system commands with the privileges of the person who opened it, the Vim project warned yesterday. The editor's strict modeline setting, which limits what a file is allowed to change, does not prevent it. Patch 9.2.1608 fixes the flaw. The flaw, tracked as CVE-2026-160591 and rated 8.5 (High) on the CVSS scale, affects every Vim version before 9.2.1608 when the editor runs in a terminal on a Unix-like system. Vim's graphical version is not affected. Modelines are lines inside a text file that tell Vim how to display or edit that file, and the editor reads them by default for every user except root. The attack also needs a terminal that answers a query Vim sends automatically, and a victim who does nothing more than open the file. The strict setting, called 'modelinestrict' and on by default, limits modelines to a fixed list of allowed options. Terminal key codes we...",
-      "link": "https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html",
+      "title": "Google Bans Use of Gemini to Crack Encryption Following OpenAI and Anthropic Dec 28, 2026 Cryptography / AI Security Google on Sunday said it has started rolling out safeguards into its latest Gemini artificial intelligence (AI) models to prevent them from being used to crack widely-used cryptographic schemes, following similar moves by Anthropic and OpenAI. To that end, the company has updated its Generative AI Prohibited Use Policy to explicitly prohibit the use of its models to break or reduce the security of cryptography following \"extensive discussions\" with defenders and the U.S. government. \"We have started rolling out safeguards on our latest Gemini models (presently Carbon and Neon) intended to prevent using Gemini to break widely used cryptographic schemes, weaken hardness assumptions underlying cryptography, or reduce the gap between computational complexity classes in ways that impact cryptography,\" Google DeepMind said in a statement. The tech giant said it expects these additional guardrails to affect only a limited number of requests, while ensuring \"un...",
+      "link": "https://thehackernews.com/2026/12/google-bans-use-of-gemini-to-crack.html",
       "tier": "Tier 1",
       "category": "security",
-      "slug": "vim-flaw-can-run-commands-when-users-open-a-text-file-despite-strict-modeline-checks-dec-2",
+      "slug": "google-bans-use-of-gemini-to-crack-encryption-following-openai-and-anthropic-dec-28-2026-c",
       "sourceId": "the-hacker-news",
       "source": "The Hacker News"
+    },
+    {
+      "discovered": "2026-12-28",
+      "title": "Blackboard confirms security breach behind global LMS outage",
+      "link": "https://www.bleepingcomputer.com/news/security/blackboard-confirms-security-breach-behind-global-lms-outage/",
+      "tier": "Tier 1",
+      "category": "security",
+      "slug": "blackboard-confirms-security-breach-behind-global-lms-outage",
+      "sourceId": "bleepingcomputer",
+      "source": "BleepingComputer"
+    },
+    {
+      "discovered": "2026-12-28",
+      "title": "HaloPSA urges self-hosted users to go offline amid zero-day attacks",
+      "link": "https://www.bleepingcomputer.com/news/security/halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks/",
+      "tier": "Tier 1",
+      "category": "security",
+      "slug": "halopsa-urges-self-hosted-users-to-go-offline-amid-zero-day-attacks",
+      "sourceId": "bleepingcomputer",
+      "source": "BleepingComputer"
+    },
+    {
+      "discovered": "2026-12-28",
+      "title": "Mistral AI discloses breach, asks users to rotate credentials",
+      "link": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
+      "tier": "Tier 1",
+      "category": "security",
+      "slug": "mistral-ai-discloses-breach-asks-users-to-rotate-credentials",
+      "sourceId": "bleepingcomputer",
+      "source": "BleepingComputer"
+    },
+    {
+      "discovered": "2026-12-28",
+      "title": "Anthropic removes Claude app system scanner after privacy backlash",
+      "link": "https://www.bleepingcomputer.com/news/security/anthropic-removes-claude-app-system-scanner-after-backlash/",
+      "tier": "Tier 1",
+      "category": "security",
+      "slug": "anthropic-removes-claude-app-system-scanner-after-privacy-backlash",
+      "sourceId": "bleepingcomputer",
+      "source": "BleepingComputer"
+    },
+    {
+      "discovered": "2026-12-28",
+      "title": "Academic publishing giant Springer Nature hit by cyberattack",
+      "link": "https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack/",
+      "tier": "Tier 1",
+      "category": "security",
+      "slug": "academic-publishing-giant-springer-nature-hit-by-cyberattack",
+      "sourceId": "bleepingcomputer",
+      "source": "BleepingComputer"
     }
   ]
 }
