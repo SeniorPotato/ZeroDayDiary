@@ -32524,3 +32524,51 @@ Use this file for raw candidate events before triage.
 - **Initial category guess:** security
 - **Why it may matter:** newly detected through scheduled source review from bleepingcomputer
 - **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-29
+- **Headline / event:** Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers Dec 29, 2026 Zero-Day / Cyber Attacks Halo has disclosed that it's seeing limited exploitation associated with a newly disclosed critical security flaw in the HaloPSA Professional Services Automation (PSA) platform. "Exploitation of the zero-day vulnerability published yesterday has now been observed in some unpatched self-hosted instances," the company said in an update. "Hosted instances are all patched and show no evidence of compromise." At least one organization is assessed to have been impacted by the flaw as of December 28, 2026, managed security platform Huntress said . The exploitation attempts have originated from the following IP addresses - 103.77.192[.]145 69.8.133[.]250 213.218.161[.]200 The attack leverages a vulnerability known as Halo2Shell (no CVE) that grants administrator access on HaloPSA servers and gives the ability to run commands on the Windows server. Details of the flaw were made public by an independent security researcher Sean Bales, prompting the ...
+- **Source URL:** https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from the hacker news
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-29
+- **Headline / event:** Lantern VPN Breach Exposed Android and Linux Signing Keys, Direct APK Downloads Still Use One Dec 29, 2026 Supply Chain Security / Data Breach Lantern , a nonprofit VPN built to get around internet censorship, kept signing the Android app on its own download channel with a key exposed in its December breach. A test build released on Sunday still carries that signature, a check by The Hacker News confirmed today. There is no public evidence that anyone has used the key to push a fake update. The developers left the key in place on purpose. An installed copy of the app accepts an update only if it is signed with the certificate it already trusts, so a new key would cut those users off from updates until a separate migration teaches installed apps to accept it. No such migration has shipped. The choice matters most to people who install the app from lantern.io or GitHub because Google Play is blocked where they live. The developers have moved their Google Play uploads to a new key. That change covers Play submissions only. Google Play rejected a test bundle signed with the old key. The developers wrote that the signing ...
+- **Source URL:** https://thehackernews.com/2026/12/lantern-vpn-breach-exposed-android-and.html
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from the hacker news
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-29
+- **Headline / event:** Citrix Says Hacker Stole Customer Data in Endpoint Management Cloud Breach, Urges Credential Rotation Dec 29, 2026 Data Breach / Enterprise Security An attacker broke into Citrix Endpoint Management (CEM), a cloud service that companies use to manage employee devices, and copied customer data last Thursday, Citrix said on Monday. The theft affected some customers, but the advice is for all of them: rotate every credential configured through the service, even at organizations the company has not contacted. The service stores secrets that reach far beyond it, including Active Directory and Microsoft Entra ID account passwords, Wi-Fi and VPN passwords pushed to devices through policies, and the certificates and tokens used for Apple device management. The company is treating "every credential and key stored in the service for an affected customer" as exposed, encrypted values included. In response, the company revoked the attacker's access, blocked their network addresses, isolated the affected servers for forensic analysis, rebuilt the service on new servers, patched the vulnerable component, and replaced the c...
+- **Source URL:** https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from the hacker news
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-29
+- **Headline / event:** PaperCut Ships Urgent Patches After Attackers Chain Up to 4 Flaws for Remote Code Execution Dec 29, 2026 Vulnerability / Cyber Attack PaperCut has released security updates for its NG and MF print management software after attackers chained up to four vulnerabilities to run code remotely on internet-facing servers, the company said. The updates, versions 26.0.8 and 25.0.15, went out today and address seven vulnerabilities, two of them rated critical. The company is aware of a small number of targeted attacks and has not determined which combination of flaws was used in them. It urges administrators to install one of the two releases and then check every installation for signs of compromise, including servers that have already been upgraded and servers that cannot be reached from the internet. All versions of NG and MF on Windows, Linux and macOS are affected. Hive, Pocket, Mobility Print and Print Deploy are not affected by the seven flaws. "Attacks chained up to 4 vulnerabilities and multiple steps to obtain remote code execution," the bulletin says. Some of the seven issues were found during the ...
+- **Source URL:** https://thehackernews.com/2026/12/papercut-ships-urgent-patches-after.html
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from the hacker news
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-29
+- **Headline / event:** What Happens When Security Teams Give AI a Goal Instead of a Task Dec 29, 2026 Security Automation / Threat Detection At 2 a.m., an attacker points AI at a target and lets the campaign run itself. It finds an exposed VPN gateway, tries an exploit, fails, automatically rewrites it, and tries again. Twenty minutes later it's inside, and nobody on the attacking side has touched a keyboard. Defenders have AI too, mostly as agents that take one task at a time: summarize an advisory, write a detection, hunt a hash across EDR. Each finishes its piece in seconds, then waits, sometimes until morning, for an engineer to decide what comes next. Keeping pace means running on goals too: AI moves the work forward around the clock, and cyber defense engineers set the finish line and how far the AI may go. Task-based AI still moves at human speed Take a new pre-authentication exploit in an edge device. Handling it means knowing every affected asset, ruling out earlier compromise, putting proven detections live, shielding what faces the internet, and holding that protection until every device is patched. ...
+- **Source URL:** https://thehackernews.com/2026/12/what-happens-when-security-teams-give.html
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from the hacker news
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-29
+- **Headline / event:** Japan suspends some online services after My Number Portal breach
+- **Source URL:** https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from bleepingcomputer
+- **Status:** DISCOVERED
