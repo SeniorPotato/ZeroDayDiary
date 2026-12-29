@@ -32572,3 +32572,99 @@ Use this file for raw candidate events before triage.
 - **Initial category guess:** security
 - **Why it may matter:** newly detected through scheduled source review from bleepingcomputer
 - **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-29
+- **Headline / event:** CISA Adds Four Known Exploited Vulnerabilities to Catalog
+- **Source URL:** https://www.cisa.gov/news-events/alerts/2026/12/29/cisa-adds-four-known-exploited-vulnerabilities-catalog
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from cisa cybersecurity advisories
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-29
+- **Headline / event:** On the AI Cryptography “Crisis”
+- **Source URL:** https://www.schneier.com/blog/archives/2026/12/on-the-ai-cryptography-crisis.html
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from schneier on security
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-29
+- **Headline / event:** Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack Dec 29, 2026 AI Security / Data Breach Google on Tuesday disclosed that an unknown attacker exploited a flaw involving an employee credential to breach a testing environment and steal copies of Gemini 4 Hydrogen and Carbon code. The cyber intrusion, which took place on December 24 and 25, 2026, targeted a standalone cloud testing environment hosting Gemini models. "The attacker exploited a vulnerability involving an employee credential to obtain copies of code from versions of two widely available AI models - Gemini 4 Hydrogen and Gemini 4 Carbon ," Heather Adkins, vice president of security engineering at Google, and Chris Betz, chief information security officer at Google Cloud, said. The company said it has since blocked the attacker's access to the testing environment, adding there are no signs of model tampering, insider involvement, or unauthorized access to customer, user, or training data. It did not disclose the precise nature of the flaw. Google also stressed that it found no evidence tha...
+- **Source URL:** https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from the hacker news
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-29
+- **Headline / event:** Anthropic Removes Hidden Claude Desktop Fingerprinting Module, Disables Similar Android and iOS Code Dec 29, 2026 Artificial Intelligence / Mobile Security Anthropic on Tuesday said it has removed an "intrusive module" that was quietly slipped into the Claude Desktop app, and that it plans to remove similar code from its Android and iOS apps. In a statement posted today, the artificial intelligence (AI) company said it discontinued what it described as a "fraud prevention test" that was run on less than 10% of Free, Pro, Max, and Ultra accounts. Anthropic also said the test was neither run on Team or Enterprise accounts, nor on third-party Claude nor Claude for Government. "The test did not read your chats, documents, or anything you typed," it said. "Additionally, we are deleting the information collected as part of this test." The test, Anthropic said, was run between December 15 and 27, 2026, after it detected a spike in account abuse, including "concerted efforts" to create fraudulent accounts in bulk and then resell them to those who have already been banned on the platform ...
+- **Source URL:** https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from the hacker news
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-29
+- **Headline / event:** QEMU VM Escape Flaw Forces VPS Power Cycles as Hosting Provider Warns Reboots Aren't Enough Dec 29, 2026 Vulnerability / Cloud Security Customers of the German hosting provider netcup must switch their virtual servers off and back on to apply a fix for a high-severity flaw in QEMU, the virtualization software running underneath them. The flaw can allow an attacker with admin rights inside a virtual machine to run code on the host machine itself. A reboot from inside the server does not count, and the provider says it will power-cycle any server that misses its deadline. The deadlines went out by email rather than in the public notice. In a notification a customer shared on a hosting forum, the cutoff was 06:00 CET this morning, and the affected servers show a "KVM Update" notice in the Server Control Panel until the restart is complete. The company will carry out the power cycle itself after the deadline, without further notice. The shared notification adds that it may intervene sooner if it detects signs of active exploitation. netcup's security notice , posted on Monday, describes the measure...
+- **Source URL:** https://thehackernews.com/2026/12/qemu-vm-escape-flaw-forces-vps-power.html
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from the hacker news
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-29
+- **Headline / event:** New "BunkerBuster" Linux Kernel Flaw Lets Attackers Reach Services Blocked by IPv6 Firewall Rules Dec 29, 2026 Linux / Server Security A flaw in the Linux kernel can let traffic from the public IPv6 internet reach an SSH service that the server's own firewall blocks, researchers at Ikotas Labs, a security research firm, demonstrated yesterday. The flaw, called BunkerBuster and tracked as CVE-2026-157642 , needs its own fix, separate from an earlier IPv6 firewall bypass patched this month. The demonstration stopped at SSH's password prompt, and no attacks using the flaw have been reported. The kernel team named the fixed releases when it disclosed the issue last week. As of today, Ubuntu, Debian, Red Hat Enterprise Linux, and Amazon Linux have not shipped fixed kernels for their stable releases. Administrators who installed this month's kernel updates for the earlier flaw, CVE-2026-139281, are not covered against the new one. Each flaw has its own patch, and installing one does not fix the other. The bug entered the mainline kernel in version 3.13 in January 2014, and the vulnerable code was also c...
+- **Source URL:** https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from the hacker news
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-29
+- **Headline / event:** Laravel Livewire Patches Critical Flaw That Could Let Unauthenticated Attackers Execute PHP Code Dec 29, 2026 Vulnerability / Web Security Livewire , a full-stack framework for Laravel, has released patches for a critical security flaw that, if successfully exploited, could result in remote code execution. The vulnerability, which does not have a CVE identifier, is tracked by the GitHub Security Advisories (GHSA) identifier GHSA-cj62-77f8-5j8p . It has been described as a shortcoming arising from the use of unvalidated external input to dynamically load or invoke classes, methods, or code via reflection, which, in turn, can allow an attacker to execute code or modify critical system state. "Livewire 4.3.2 through 4.4.13 allowed an unauthenticated attacker to get the server to sign crafted data that Livewire later trusted as type information during a component update, letting the attacker instantiate objects of arbitrary classes," Livewire said in an advisory. "Using classes that ship with Laravel, this can expose the application's APP_KEY and configuration, read database records, and execute ...
+- **Source URL:** https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from the hacker news
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-29
+- **Headline / event:** Hackers exploit critical RCE flaw in ByteDance AI agent
+- **Source URL:** https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from bleepingcomputer
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-29
+- **Headline / event:** Wyoming declares state of emergency after flood of cyberattacks
+- **Source URL:** https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from bleepingcomputer
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-29
+- **Headline / event:** Google confirms hackers stole Gemini 4 AI model code in breach
+- **Source URL:** https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from bleepingcomputer
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-29
+- **Headline / event:** Hidden Claude Code data collector used on less than 10% of users
+- **Source URL:** https://www.bleepingcomputer.com/news/security/anthropic-says-hidden-claude-code-data-collector-impacts-10-percent-of-users/
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from bleepingcomputer
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-29
+- **Headline / event:** Red Hat takes Ansible Galaxy offline following security breach
+- **Source URL:** https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from bleepingcomputer
+- **Status:** DISCOVERED
