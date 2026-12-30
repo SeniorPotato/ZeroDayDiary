@@ -2665,7 +2665,11 @@
       "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html",
       "https://thehackernews.com/2026/12/a-defensive-framework-to-mitigate.html",
       "https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html",
-      "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html"
+      "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html",
+      "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html",
+      "https://thehackernews.com/2026/12/ubiquiti-patches-critical.html",
+      "https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html",
+      "https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html"
     ],
     "reddit-security": [
       "https://old.reddit.com/r/security/comments/1rpjcuw/mobile_patrol_paladin_security/",
@@ -4360,7 +4364,12 @@
       "https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/",
       "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
       "https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/",
-      "https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/"
+      "https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/",
+      "https://www.bleepingcomputer.com/news/security/princess-cruises-phishing-emails-use-real-customer-booking-data/",
+      "https://www.bleepingcomputer.com/news/security/fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-80-minutes/",
+      "https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/",
+      "https://www.bleepingcomputer.com/news/security/webinar-why-protecting-passwords-is-no-longer-enough/",
+      "https://www.bleepingcomputer.com/news/security/coinbase-says-december-crypto-theft-didnt-affect-customers/"
     ]
   }
 }

@@ -32748,3 +32748,75 @@ Use this file for raw candidate events before triage.
 - **Initial category guess:** security
 - **Why it may matter:** newly detected through scheduled source review from bleepingcomputer
 - **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-30
+- **Headline / event:** Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds Dec 30, 2026 Vulnerability / Network Security A mass exploitation campaign has targeted thousands of Citrix NetScaler endpoints using a now-patched authentication bypass vulnerability, according to new findings from SOCRadar. The activity, which took place on December 24, 2026, scanned 9,337 Citrix NetScaler endpoints located in 69 countries for CVE-2026-19490 (CVSS score: 9.3), an authentication bypass vulnerability that was patched by Citrix in August 2026. The vulnerability has since come under active exploitation in the wild, with 67 attempts recorded against threat intelligence firm Previdian's sensors from 19 unique IP addresses located in Brazil, Hong Kong, Panama, Russia, and the U.S. "98 of the 9,337 endpoints tested as vulnerable to CVE-2026-19490, and 94 of them returned a valid session cookie within an eight-second run," SOCRadar said, which identified a working directory publicly accessible over the internet that exposed the operator's scan results, exploit scripts, logs, and a self-wri...
+- **Source URL:** https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from the hacker news
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-30
+- **Headline / event:** Ubiquiti Patches Critical Authentication Bypass Flaw in UniFi Routers, Gateways, and Firewalls Dec 30, 2026 Vulnerability / Network Security UniFi has released security updates to address 10 security flaws in UniFi OS , including critical bugs that could be exploited to expose sensitive information and bypass authentication. The list of critical- and high-severity flaws is below - CVE-2026-162355 (CVSS score: 9.6) - An external control of file name or path vulnerability that could be exploited by an attacker with access to the network and low privileges to obtain sensitive information that could be used to make unauthorized changes to user accounts in an external directory. CVE-2026-162356 (CVSS score: 9.6) - A missing authorization vulnerability that could be exploited by an attacker with access to the network and low privileges to obtain sensitive information that could be used to make unauthorized changes to user accounts in an external directory. CVE-2026-162357 (CVSS score: 9.0) - A session isolation vulnerability that could be exploited by an attacker with access to the network to bypass authenticati...
+- **Source URL:** https://thehackernews.com/2026/12/ubiquiti-patches-critical.html
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from the hacker news
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-30
+- **Headline / event:** New macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser Sessions Dec 30, 2026 Malware / Windows Security Cybersecurity researchers have disclosed a new macOS information stealer named RPG Stealer that masquerades as a Google Chrome updater and can harvest a wide range of data from compromised Macs. According to Jamf Threat Labs , the malware can steal browser passwords, cryptocurrency wallet data, and credentials for artificial intelligence (AI) coding tools, including Claude Code, Codex, and GitHub Copilot. RPG Stealer is delivered as part of a two-stage chain. The first is a loader that carries a valid Apple Developer ID signature of "DRASA STUDIO LTD (HFB2HC2T4J)." The loader installs a macOS LaunchAgent , which mimics an Apple service to fly under the radar. The second part of the attack is an Objective-C agent that enables broad data theft and remote access, including via hidden browser sessions (HVNC). Apple has since revoked the developer ID following responsible disclosure. According to the Apple device management company, the certificate became valid on Decemb...
+- **Source URL:** https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from the hacker news
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-30
+- **Headline / event:** Thousands of iPhones Infected With Malware That Reads C2 Addresses Hidden in Brand Logos Dec 30, 2026 Mobile Security / Malware An active campaign has been observed using stolen images of well-known logos to conceal the command-and-control (C2) servers of a data stealer that has infected thousands of iPhones across more than 90 countries and territories in late December 2026. The stealer, dubbed P7 , is equipped to steal passwords, cryptocurrency wallet data, and WeChat messages, and transmit them to those servers, iVerify said . The server list is hidden inside Nike, Facebook, and Telegram logos on 25 cloud storage buckets hosted on Amazon Web Services (AWS), Alibaba, and Tencent, thereby allowing the operator to change C2 servers by simply replacing the image. The infected iPhones are located across Mexico, France, Germany, Ghana, Nigeria, Egypt, Madagascar, Sri Lanka, Vietnam, and the Philippines. Each of these logos represents a different channel, or customer account, that leverages the same DarkSword-derived exploit kit , which has been recently observed being propagated via ads and popular news ...
+- **Source URL:** https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from the hacker news
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-30
+- **Headline / event:** Princess Cruises phishing emails use real customer booking data
+- **Source URL:** https://www.bleepingcomputer.com/news/security/princess-cruises-phishing-emails-use-real-customer-booking-data/
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from bleepingcomputer
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-30
+- **Headline / event:** Fake IT support hackers moved 44 GB of data to the cloud in 80 minutes
+- **Source URL:** https://www.bleepingcomputer.com/news/security/fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-80-minutes/
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from bleepingcomputer
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-30
+- **Headline / event:** Apache Software Foundation discloses breach, resets credentials
+- **Source URL:** https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from bleepingcomputer
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-30
+- **Headline / event:** Webinar: Why protecting passwords is no longer enough
+- **Source URL:** https://www.bleepingcomputer.com/news/security/webinar-why-protecting-passwords-is-no-longer-enough/
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from bleepingcomputer
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-30
+- **Headline / event:** Coinbase says Christmas Day hack didn't affect customer funds
+- **Source URL:** https://www.bleepingcomputer.com/news/security/coinbase-says-december-crypto-theft-didnt-affect-customers/
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from bleepingcomputer
+- **Status:** DISCOVERED
