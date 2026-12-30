@@ -543,7 +543,9 @@
       "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/",
       "https://krebsonsecurity.com/2026/12/sanctioned-exchange-cryptomus-rebrands-embraces-botnet-model/",
       "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
-      "https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/"
+      "https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/",
+      "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
+      "https://krebsonsecurity.com/2026/01/kimwolf-botnet-lurking-in-corporate-govt-networks/"
     ],
     "schneier-on-security": [
       "https://www.schneier.com/blog/about/",
@@ -2658,7 +2660,12 @@
       "https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html",
       "https://thehackernews.com/2026/12/qemu-vm-escape-flaw-forces-vps-power.html",
       "https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html",
-      "https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html"
+      "https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html",
+      "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html",
+      "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html",
+      "https://thehackernews.com/2026/12/a-defensive-framework-to-mitigate.html",
+      "https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html",
+      "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html"
     ],
     "reddit-security": [
       "https://old.reddit.com/r/security/comments/1rpjcuw/mobile_patrol_paladin_security/",
@@ -4350,7 +4357,10 @@
       "https://www.bleepingcomputer.com/news/security/wyoming-declares-state-of-emergency-after-flood-of-cyberattacks/",
       "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/",
       "https://www.bleepingcomputer.com/news/security/anthropic-says-hidden-claude-code-data-collector-impacts-10-percent-of-users/",
-      "https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/"
+      "https://www.bleepingcomputer.com/news/security/red-hat-takes-ansible-galaxy-offline-following-security-breach/",
+      "https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/",
+      "https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/",
+      "https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/"
     ]
   }
 }

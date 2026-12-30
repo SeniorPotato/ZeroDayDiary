@@ -32668,3 +32668,83 @@ Use this file for raw candidate events before triage.
 - **Initial category guess:** security
 - **Why it may matter:** newly detected through scheduled source review from bleepingcomputer
 - **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-30
+- **Headline / event:** Happy 17th Birthday to KrebsOnSecurity.com
+- **Source URL:** https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from krebs on security
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-30
+- **Headline / event:** alarmingly prevalent in government and corporate networks
+- **Source URL:** https://krebsonsecurity.com/2026/01/kimwolf-botnet-lurking-in-corporate-govt-networks/
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from krebs on security
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-30
+- **Headline / event:** CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach Dec 30, 2026 Cyber Attacks / Vulnerability The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday placed four vulnerabilities affecting Teclib GLPI, pluginsGLPI, CAREL boss supervisors, and Nu.Validator to its Known Exploited Vulnerabilities ( KEV ) catalog, citing evidence of active exploitation. Details of the flaws are below - CVE-2020-15175 (CVSS score: 7.4) - A files or directories accessible to external parties vulnerability in the pluginimage.send.php endpoint of Teclib GLPI that could allow an unauthenticated remote attacker to submit crafted parameters that remove the .htaccess file protecting GLPI's files directory, potentially exposing sensitive files, including logs and user sessions, and enabling theft of administrator session credentials. (Fixed in GLPI version 9.5.2 in October 2020) CVE-2026-52728 (CVSS score: 8.9) - An improper control of generation of code vulnerability in pluginsGLPI genericobject plugin that could allow an authenticated user with permission to update gen...
+- **Source URL:** https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from the hacker news
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-30
+- **Headline / event:** Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials Dec 30, 2026 Data Breach / Vulnerability An intruder gained access to some of the Apache Software Foundation' s internal systems, backups, and the credentials stored there, the foundation said in a security notice posted last week. The way in was a public demo of Apache Syncope, the foundation's own identity management software, and the intrusion was identified on December 8. The demo gave visitors administrator credentials for testing. A connector included by default in affected Syncope versions lets an administrator run commands on the server, a flaw now tracked as CVE-2026-149407 . The foundation has taken the demo offline, closed the paths the intruder used, replaced credentials that may have been exposed, and contacted the projects and parties that need to take action. "We do not believe any ASF project's source code or releases were affected," the notice says. The security notice does not say whether any data was copied, whether any exposed credentials have been used elsewhere, or who w...
+- **Source URL:** https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from the hacker news
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-30
+- **Headline / event:** A Defensive Framework to Mitigate Agentic Attacks Dec 29, 2026 AI Security / Threat Detection The intrusion attack no longer needs a person Attackers now hand the whole intrusion to software. Agentic offensive frameworks give AI agents a goal and a set of ordinary hacking tools. The agents scan, try, read the result and try again, day and night, with a planner assigning each one its next job. To understand the agentic attacks, imagine an orchestra of Agents each with their expertise and a master conducting the attack at machine speed, including kamikaze agents who fall in traps knowingly just to send recon back to the master. The result is a global tsunami: a wave of disruption. In the last week of December 2026 alone, public reporting tied these frameworks to a breach of defense suppliers with access to U.S. federal systems, the theft of 19.25 million records, and an attack on Orlando Health that forced staff onto paper. Our Next-Gen CTI platform logged 234 public reports on ARTEX (the best-known agentic tool) in the last 30 days. It is not alone: CyberStrikeAI, PentAGI ...
+- **Source URL:** https://thehackernews.com/2026/12/a-defensive-framework-to-mitigate.html
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from the hacker news
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-30
+- **Headline / event:** CISA Warns of Active Attacks Exploiting SonicWall, Movable Type, and Rocket Software Flaws Dec 29, 2026 Network Security / Enterprise Security The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added three security flaws impacting Six Apart Movable Type, SonicWall Secure Mobile Access 1000 (SMA 1000) series appliances, and Rocket Software Rocket Terminal Emulator to its Known Exploited Vulnerabilities ( KEV ) catalog, citing evidence of active exploitation. The vulnerabilities are listed below - CVE-2026-152654 (CVSS score: 9.8) - An authentication bypass vulnerability in SonicWall SMA 1000 appliances that could allow an unauthenticated remote attacker with access to the management interface to read appliance configuration and modify security-relevant settings and take over the underlying operating system, if SSH is reachable. CVE-2026-139968 (CVSS score: 9.3) - A code injection vulnerability in Six Apart Movable Type that could allow an unauthenticated remote attacker to execute arbitrary Perl code. CVE-2026-155261 (CVSS score: 7.0) - A missing authentication for critical function vu...
+- **Source URL:** https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from the hacker news
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-30
+- **Headline / event:** Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages Dec 29, 2026 Artificial Intelligence / Vulnerability A maximum-severity security flaw impacting ByteDance UI-TARS , an open-source artificial intelligence (AI) agent, has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-81735 (CVSS score: 10.0), is a case of missing authentication for a critical function that could allow arbitrary command execution as the user running the server. According to Pluto Security, which discovered and reported the flaw in June 2026, ByteDance merged a patch for the issue on GitHub, but never ported that fix to npm. As of November 9, 2026, the open-source GitHub project has been archived. It has over 4,100 forks and 39,600 stars. "In HTTP mode, the MCP [Model Context Protocol] servers that ship with UI-TARS-desktop listen on every network interface and never ask for credentials," security researchers Yotam Perkal and Avishai Gonen said. As a result, successful exploitation of the flaw could allow an attacker to obtain a shell or access to files on the serve...
+- **Source URL:** https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from the hacker news
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-30
+- **Headline / event:** PaperCut patches seven flaws exploited in zero-day attacks
+- **Source URL:** https://www.bleepingcomputer.com/news/security/papercut-patches-seven-flaws-exploited-in-zero-day-attacks/
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from bleepingcomputer
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-30
+- **Headline / event:** CISA confirms SonicWall auth bypass now exploited in attacks
+- **Source URL:** https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from bleepingcomputer
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-30
+- **Headline / event:** Citrix discloses breach, urges customers to rotate credentials
+- **Source URL:** https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from bleepingcomputer
+- **Status:** DISCOVERED
