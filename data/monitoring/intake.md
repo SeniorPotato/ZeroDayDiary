@@ -32868,3 +32868,91 @@ Use this file for raw candidate events before triage.
 - **Initial category guess:** security
 - **Why it may matter:** newly detected through scheduled source review from bleepingcomputer
 - **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-31
+- **Headline / event:** CISA Adds One Known Exploited Vulnerability to Catalog
+- **Source URL:** https://www.cisa.gov/news-events/alerts/2026/12/31/cisa-adds-one-known-exploited-vulnerability-catalog
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from cisa cybersecurity advisories
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-31
+- **Headline / event:** Dutch Court Bans Meta Smart Glasses
+- **Source URL:** https://www.schneier.com/blog/archives/2026/12/dutch-court-bans-meta-smart-glasses.html
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from schneier on security
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-31
+- **Headline / event:** ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks Dec 31, 2026 Data Breach / Vulnerability ZeroTier has disclosed details of a breach that involved unauthorized access to its systems by leveraging a suspected zero-day vulnerability in its Legacy Central platform. According to the virtual networking solutions provider, the incident occurred between December 18 and 22, 2026, and targeted its internal network, databases and limited billing data, and potentially code repositories. In response to the breach, ZeroTier has rotated all credentials and security keys, patched the vulnerability, deployed new servers, and increased security monitoring. It did not disclose the nature of the flaw. Over the course of the investigation, the company said it determined the attackers could have accessed ZeroTier-hosted controller keys, which they could weaponize to modify user network configurations, including adding unauthorized devices to a user's ZeroTier network. "We cannot confirm whether these keys were accessed and we have no evidence of this occurring," ZeroTier...
+- **Source URL:** https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from the hacker news
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-31
+- **Headline / event:** GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions Dec 31, 2026 DevSecOps / Vulnerability GitHub on Wednesday disclosed that it took immediate action to address a potential security issue that could have allowed a threat actor to compromise some Actions workflows. "Last night we became aware of a potential security issue that could allow a threat actor to compromise certain Actions workflows," Vladimir Fedorov, GitHub's Chief Technology Officer, said in an X post. "We took immediate action to protect our customers, and while we tried to minimize the disruption, Actions experienced reduced availability while we deployed a full fix." Actions is a continuous integration and continuous delivery (CI/CD) and workflow automation platform from GitHub that allows users to automate build, test, and deploy code. These workflows can be configured such that every pull request to a repository can trigger a build and test pipeline, or deploy merged pull requests to production. The Microsoft-owned subsidiary did not reveal any specifics about the nature o...
+- **Source URL:** https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from the hacker news
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-31
+- **Headline / event:** Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft Dec 31, 2026 AI Security / Enterprise Security Artificial intelligence (AI) company Anthropic was unsuccessfully targeted by a cyber attack similar to a recent incident disclosed by Google this week. The AI behemoth detected and successfully blocked attempts to breach its systems, Reuters reported , citing a person familiar with the matter. There is no evidence that the incident had any material impact, with no source code, customer or employee data, models, or model weights stolen or accessed in an unauthorized manner. In a post shared on X, Anthropic CEO Dario Amodei acknowledged the incident, adding the company is making "security its top priority in the new year." "We have avoided being compromised by this week's attacks, but who resists an attack and who falls prey to one can involve a lot of luck, and we know that our security needs to get much, much stronger in the near future," Amodei said. "I continue to believe that democracies must stay ahead of autocracies in AI development, but...
+- **Source URL:** https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from the hacker news
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-31
+- **Headline / event:** CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut Dec 31, 2026 Cyber Attacks / Enterprise Security The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added eight security flaws impacting Trellix HX Console, Broadcom VMware vCenter, and PaperCut NG and MF to its Known Exploited Vulnerabilities ( KEV ) catalog, citing evidence of active exploitation. The Trellix HX Console flaws added to the KEV catalog are listed below - CVE-2026-107101 (CVSS score: 9.2) - An authentication bypass by spoofing vulnerability that could allow an unauthenticated remote attacker to inject a crafted Host header to bypass authentication and gain access to protected information. CVE-2026-107105 (CVSS score: 9.2) - An authentication bypass using an alternate path or channel vulnerability that could allow an unauthenticated remote attacker with network access to send specially crafted data to bypass application authorization controls and upload arbitrary files to the security-content update directory. CVE-2026-13403 (CVSS score: 10.0) - A server-side request forge...
+- **Source URL:** https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from the hacker news
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-31
+- **Headline / event:** Google Rolls Out Post-Quantum TLS Protection for Supported Android 12 and Newer Devices Dec 31, 2026 Mobile Security / Cryptography Google has announced that it's upgrading Android's network stack to be quantum-resistant to combat the threat posed by the advent of a future quantum computer. To that end, the tech giant said it's rolling out hybrid post-quantum key exchange X25519MLKEM768, which pairs classical X25519 with NIST's ML-KEM-768, as the preferred TLS 1.3 key exchange mechanism on supported Android 12 and higher devices through January 2027. In scenarios where the hybrid mechanism cannot be negotiated, Android will fallback to traditional algorithms in the following order - P-384 X25519 P-256 "Enabling hybrid key exchange (X25519MLKEM768) helps protect confidentiality, while adding ML-DSA support prepares Android for quantum-resistant authentication," Bram Bonné, Sebastian Poreba, and Shuaibo Huang from the Android team said. "Android will also fall back to stronger classical policies, preferring P-384 and distrusting P-256 public CA roots and intermedia...
+- **Source URL:** https://thehackernews.com/2026/12/google-rolls-out-post-quantum-tls.html
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from the hacker news
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-31
+- **Headline / event:** Anthropic confirms failed cyberattacks amid Google AI breach
+- **Source URL:** https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from bleepingcomputer
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-31
+- **Headline / event:** Vail Resorts data breach exposed personal info of 8.9 million guests
+- **Source URL:** https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from bleepingcomputer
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-31
+- **Headline / event:** Zoho confirms data breach after hackers compromise employee accounts
+- **Source URL:** https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from bleepingcomputer
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-31
+- **Headline / event:** New Vim flaw allows Linux, macOS command execution when opening files
+- **Source URL:** https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened/
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from bleepingcomputer
+- **Status:** DISCOVERED

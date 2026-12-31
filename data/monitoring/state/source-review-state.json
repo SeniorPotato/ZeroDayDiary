@@ -173,7 +173,8 @@
       "https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog",
       "https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog",
       "https://www.cisa.gov/news-events/alerts/2026/12/29/cisa-adds-four-known-exploited-vulnerabilities-catalog",
-      "https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog"
+      "https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog",
+      "https://www.cisa.gov/news-events/alerts/2026/12/31/cisa-adds-one-known-exploited-vulnerability-catalog"
     ],
     "ico-news": [],
     "edpb-news": [
@@ -807,7 +808,8 @@
       "https://www.schneier.com/blog/archives/2026/12/anthropics-222-cryptography-research-results.html",
       "https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-el-nino-bringing-more-jumbo-squid-to-california.html",
       "https://www.schneier.com/blog/archives/2026/12/backdoor-in-debian-linux.html",
-      "https://www.schneier.com/blog/archives/2026/12/on-the-ai-cryptography-crisis.html"
+      "https://www.schneier.com/blog/archives/2026/12/on-the-ai-cryptography-crisis.html",
+      "https://www.schneier.com/blog/archives/2026/12/dutch-court-bans-meta-smart-glasses.html"
     ],
     "the-hacker-news": [
       "https://thehackernews.com/",
@@ -2673,7 +2675,12 @@
       "https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html",
       "https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html",
       "https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html",
-      "https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html"
+      "https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html",
+      "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html",
+      "https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html",
+      "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html",
+      "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html",
+      "https://thehackernews.com/2026/12/google-rolls-out-post-quantum-tls.html"
     ],
     "reddit-security": [
       "https://old.reddit.com/r/security/comments/1rpjcuw/mobile_patrol_paladin_security/",
@@ -4375,7 +4382,11 @@
       "https://www.bleepingcomputer.com/news/security/webinar-why-protecting-passwords-is-no-longer-enough/",
       "https://www.bleepingcomputer.com/news/security/coinbase-says-december-crypto-theft-didnt-affect-customers/",
       "https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/",
-      "https://www.bleepingcomputer.com/news/security/new-bunkerbuster-linux-kernel-flaw-lets-attackers-bypass-firewalls/"
+      "https://www.bleepingcomputer.com/news/security/new-bunkerbuster-linux-kernel-flaw-lets-attackers-bypass-firewalls/",
+      "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/",
+      "https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/",
+      "https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/",
+      "https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened/"
     ]
   }
 }
