@@ -32820,3 +32820,51 @@ Use this file for raw candidate events before triage.
 - **Initial category guess:** security
 - **Why it may matter:** newly detected through scheduled source review from bleepingcomputer
 - **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-31
+- **Headline / event:** CISA Adds Eight Known Exploited Vulnerabilities to Catalog
+- **Source URL:** https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from cisa cybersecurity advisories
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-31
+- **Headline / event:** NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries Dec 31, 2026 Artificial Intelligence / Encryption The U.S. National Institute of Standards and Technology has deprecated P-256 and Ed25519, two widely used signature and key-exchange algorithms, and will disallow their use for new digital signatures and new key establishment after December 31, 2027. The cutoff comes eight years earlier than the plan the agency set on October 27. Deprecation means the agency now advises moving off the two curves. Nothing already signed is invalidated: verifying existing signatures and recomputing keys for information that is already protected stays permitted after the cutoff as what the schedule calls legacy use. The dates set what the agency approves under its guidelines, not a blanket legal deadline. In practice, whether they bind a given system depends on the laws, contracts, and compliance frameworks that incorporate the agency's guidance. The revised transition schedule , announced yesterday, applies to every elliptic curve smaller than 384 bits. Its statuses and dates supersede the age...
+- **Source URL:** https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from the hacker news
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-31
+- **Headline / event:** Zoho Confirms Hackers Stole Customer Data After Compromising Two Employee Accounts Dec 31, 2026 Data Breach / Enterprise Security Attackers took over the work accounts of two Zoho employees through social engineering and used one of the accounts to "copy information from the system where we keep our customer records," the business software maker said this week. No login credentials, including passwords and tokens, no payment card or bank account numbers, and none of the business data customers store in its applications were exposed, the company said. It has shut off the access and secured both employee accounts. The information that may have been exposed includes names, job titles, email addresses, phone numbers, and company names and addresses, as well as details of subscriptions, renewals, invoices, payments, and contracts. Records of customers' interactions with its sales and support teams may also be included. The company's security notice does not say how many customers are affected. Affected customers are being contacted directly, it says. Billing details make payment fraud easie...
+- **Source URL:** https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from the hacker news
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-31
+- **Headline / event:** AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure Dec 31, 2026 Artificial Intelligence / Vulnerability An artificial intelligence (AI)-assisted operation has abused the anonymous ticket-creation functionality on HaloPSA 24 days before details of Halo2Shell became public. The activity involved Numa , an AI agent harness that's assessed to be used by a Russian-speaking operator to break into websites. It was observed on December 3, 2026, between 6:59 to 7:31 p.m. UTC, when anonymous POST "/api/Tickets" requests created tickets titled "numa pentest probe," "numa spoof probe," and "numa impersonation." Each of these tickets carried the same justification in its body: authorized assessment, according to threat intelligence firm Lupovis. "Each target [of Numa] gets an Operator agent that attacks and an Analyst agent that checks the work, under a rule book that calls every job 'authorized,'" Lupovis told The Hacker News. "We obtained the crew's working files (scripts, logs, and the API replies it saved) from 85....
+- **Source URL:** https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from the hacker news
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-31
+- **Headline / event:** NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography
+- **Source URL:** https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from bleepingcomputer
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2026-12-31
+- **Headline / event:** New BunkerBuster Linux kernel flaw lets attackers bypass firewalls
+- **Source URL:** https://www.bleepingcomputer.com/news/security/new-bunkerbuster-linux-kernel-flaw-lets-attackers-bypass-firewalls/
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from bleepingcomputer
+- **Status:** DISCOVERED
