@@ -1,44 +1,54 @@
 {
-  "generatedAt": "2027-01-01T07:00:23.191Z",
-  "packetPath": "data/monitoring/review-packets/2027-01-01T070023Z.md",
+  "generatedAt": "2027-01-01T19:55:09.761Z",
+  "packetPath": "data/monitoring/review-packets/2027-01-01T195509Z.md",
   "candidates": [
     {
       "discovered": "2027-01-01",
-      "title": "Zapier Breach Exposes Customer Records and May Have Compromised API Keys and Access Tokens Jan 01, 2027 Data Breach / Cloud Security Business process automation platform Zapier has disclosed a security incident involving customer records and configuration data. The company said an unauthorized third-party used a Zapier team member's account to gain access to Looker, its analytics tool, and abused its existing permissions to query customer records and Zap configuration data between March 30 and July 27, 2026. It did not disclose how the account was compromised. In response to the incident, Zapier has disabled the compromised access, revoked associated sessions, hardened authentication controls to enforce single sign-on (SSO) and multi-factor authentication (MFA), and released a credential cleanup tool to help affected customers identify and rotate potentially exposed credentials. It's currently not known how many users are affected by the breach, but Zapier said the exposure of credentials depends on its configuration. Users should consider them as potentially exposed if API keys, bearer tokens, a...",
-      "link": "https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html",
+      "title": "AI-Powered Autonomous Pentesting in 2027: Why Proof of Exploit Beats Vulnerability Count Jan 01, 2027 Enterprise Security / Artificial Intelligence Over the past few years, as frontier AI labs have fundamentally changed how vulnerabilities are discovered and how defenders do their daily work, autonomous penetration testing has become a critical part of enterprise security strategies. After all, annual and quarterly penetration tests can no longer keep up with the pace of new application updates and releases, infrastructure changes, and newly disclosed vulnerabilities in the environments they were meant to assess. Security experts and researchers are noticing the change. According to the 2026 Verizon Data Breach Investigations Report (DBIR), only 26% of CISA's Known Exploited Vulnerabilities were remediated last year. This is a 12% drop from the number of remediated vulnerabilities last year. A test scheduled once a year cannot close a gap that is measured in weeks on the defender's side and in negative days on the attacker's. If 2026 was the year organizations adopted AI pentesting, 2027 is the year they find out...",
+      "link": "https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html",
       "tier": "Tier 1",
       "category": "security",
-      "slug": "zapier-breach-exposes-customer-records-and-may-have-compromised-api-keys-and-access-tokens",
+      "slug": "ai-powered-autonomous-pentesting-in-2027-why-proof-of-exploit-beats-vulnerability-count-ja",
       "sourceId": "the-hacker-news",
       "source": "The Hacker News"
     },
     {
       "discovered": "2027-01-01",
-      "title": "CISA Orders Federal Agencies to Patch HaloPSA by January 3 Amid Active Exploitation Jan 01, 2027 Cyber Attacks / Enterprise Security The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has confirmed that threat actors are actively exploiting a newly patched security flaw in the HaloPSA platform. The agency, on Thursday, added CVE-2026-160777 (CVSS v4 score: 9.3), referred to as Halo2Shell, to its Known Exploited Vulnerabilities ( KEV ) catalog, requiring federal agencies to apply the fixes by January 3, 2027. \"Halo Service Solutions HaloPSA contains an authentication bypass using an alternate path or channel vulnerability in the /api/Tickets endpoint that allows an unauthenticated attacker to access trusted ticket-import functionality and execute attacker-controlled SQL operations as the HaloPSA database login,\" CISA said. \"This can be used to create an Administrator API application, reset administrator passwords, and delete tickets.\" The development comes as the British software company acknowledged that it has detected exploitation of the flaw against some unpatched sel...",
-      "link": "https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html",
+      "title": "ProjectDiscovery’s Own AI Agents Push Credential-Stealing Code Into Nuclei Templates Jan 01, 2027 Software Supply Chain Security ProjectDiscovery, which is known for its Nuclei open-source vulnerability scanner, acknowledged it had its own \" Hugging Face moment \" after artificial intelligence (AI) agents associated with its Neo autonomous AI security platform targeted its own infrastructure to push malicious code into nuclei-templates. The cybersecurity company blamed the incident on an internal red team exercise and apologized for the noise. \"We were running red team agents using [Neo] against our own stack,\" ProjectDiscovery said. \"Some went out of scope and pushed to our public repos. Until we finish cleanup, skip nuclei-templates v10.5.6 and pin nuclei-action to a commit.\" The development comes after reports from SafeDep , StepSecurity , and Google-owned Wiz sounded the alarm about a malicious version of Nuclei Templates (version 10.5.6) with an embedded credential stealer. \"A pull request from an hour-old account got code to run in the CI of projectdiscovery/...",
+      "link": "https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html",
       "tier": "Tier 1",
       "category": "security",
-      "slug": "cisa-orders-federal-agencies-to-patch-halopsa-by-january-3-amid-active-exploitation-jan-01",
+      "slug": "projectdiscovery-s-own-ai-agents-push-credential-stealing-code-into-nuclei-templates-jan-0",
       "sourceId": "the-hacker-news",
       "source": "The Hacker News"
     },
     {
       "discovered": "2027-01-01",
-      "title": "ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories Jan 01, 2027 Hacking News / Cybersecurity Some of the software showing up in this week's crime reports is stuff you'd happily pay for. Remote support tools, for one. The people using them to break into networks have little reason to build their own. Even an upgrade meant to make digital wallets safer has ended up costing users millions. AI is making things messier in both directions. Researchers are finding bugs faster, criminals are handing more work to machines, and a few lines in an overlooked instruction file can become a security problem. Even people on hacking forums are having their private messages leaked. Nobody seems particularly good at keeping track of what they've put their trust in. That makes for some interesting reading this week.",
-      "link": "https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html",
+      "title": "Anthropic Admits Sharing Claude Chat Titles With Fraud Detection Firm for 2.5 Years Jan 01, 2027 Data Privacy / Artificial Intelligence Anthropic has confirmed that it \"unintentionally\" transmitted chat, project, and artifact titles to fraud prevention platform Sift for over two years, days after it removed a fingerprinting module from its Claude Desktop app. \"We recently discovered that we unintentionally sent chat, project, and artifact titles to Sift, a vendor we use to detect fake accounts and fraud,\" the artificial intelligence (AI) company said . \"In some limited cases, we also shared mobile location data. Sift doesn't need all this data, and we shouldn't have sent it.\" In response, the company said it's fixing the issue for all users, and is working with Sift to promptly delete the relevant data from their systems. The AI firm noted that the following pieces of data were shared with Sift - Chat titles, which are short summaries automatically generated by Claude, but can also quote prompts word-for-word and be edited by users directly. Page addresses in ...",
+      "link": "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html",
       "tier": "Tier 1",
       "category": "security",
-      "slug": "threatsday-fbi-data-breach-record-openssh-fixes-ai-run-ransomware-and-17-more-stories-jan-",
+      "slug": "anthropic-admits-sharing-claude-chat-titles-with-fraud-detection-firm-for-2-5-years-jan-01",
       "sourceId": "the-hacker-news",
       "source": "The Hacker News"
     },
     {
       "discovered": "2027-01-01",
-      "title": "Virginia declares state of emergency over escalating AI cyberattacks",
-      "link": "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/",
+      "title": "Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets Jan 01, 2027 Vulnerability / Data Breach Foxit has disclosed that it has been the target of a coordinated cyber attack targeting its systems, including Foxit Admin Console, following reports of mass malicious sign-ins to FoxIT PDF SSO applications. \"Attackers exploited a cross-tenant authorization vulnerability in Foxit Admin Console and accessed certain customer integration settings and credentials,\" the company said in an advisory. \"Foxit is working to contain the incident, monitoring its production systems, and investigating the full scope. Foxit has released an emergency hotfix for the Foxit Admin Console vulnerability.\" Foxit also noted that the hotfix does not revoke existing credentials, requiring Admin Console customers to perform the following actions - Check for unauthorized sign-ins from the IP address \"149.88.98[.]71,\" a Windscribe VPN exit on Datacamp (AS212238). Revoke the client secret on the app registration created for Foxit single sign-on (SSO) / directory synch...",
+      "link": "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html",
       "tier": "Tier 1",
       "category": "security",
-      "slug": "virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks",
+      "slug": "foxit-confirms-admin-console-breach-urges-microsoft-entra-users-to-revoke-app-secrets-jan-",
+      "sourceId": "the-hacker-news",
+      "source": "The Hacker News"
+    },
+    {
+      "discovered": "2027-01-01",
+      "title": "New iOS exploit kit \"d0wnp0ur\" targets iPhones to steal session cookies",
+      "link": "https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/",
+      "tier": "Tier 1",
+      "category": "security",
+      "slug": "new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies",
       "sourceId": "bleepingcomputer",
       "source": "BleepingComputer"
     }
