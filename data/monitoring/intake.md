@@ -32956,3 +32956,35 @@ Use this file for raw candidate events before triage.
 - **Initial category guess:** security
 - **Why it may matter:** newly detected through scheduled source review from bleepingcomputer
 - **Status:** DISCOVERED
+
+- **Date discovered:** 2027-01-01
+- **Headline / event:** Zapier Breach Exposes Customer Records and May Have Compromised API Keys and Access Tokens Jan 01, 2027 Data Breach / Cloud Security Business process automation platform Zapier has disclosed a security incident involving customer records and configuration data. The company said an unauthorized third-party used a Zapier team member's account to gain access to Looker, its analytics tool, and abused its existing permissions to query customer records and Zap configuration data between March 30 and July 27, 2026. It did not disclose how the account was compromised. In response to the incident, Zapier has disabled the compromised access, revoked associated sessions, hardened authentication controls to enforce single sign-on (SSO) and multi-factor authentication (MFA), and released a credential cleanup tool to help affected customers identify and rotate potentially exposed credentials. It's currently not known how many users are affected by the breach, but Zapier said the exposure of credentials depends on its configuration. Users should consider them as potentially exposed if API keys, bearer tokens, a...
+- **Source URL:** https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from the hacker news
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2027-01-01
+- **Headline / event:** CISA Orders Federal Agencies to Patch HaloPSA by January 3 Amid Active Exploitation Jan 01, 2027 Cyber Attacks / Enterprise Security The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has confirmed that threat actors are actively exploiting a newly patched security flaw in the HaloPSA platform. The agency, on Thursday, added CVE-2026-160777 (CVSS v4 score: 9.3), referred to as Halo2Shell, to its Known Exploited Vulnerabilities ( KEV ) catalog, requiring federal agencies to apply the fixes by January 3, 2027. "Halo Service Solutions HaloPSA contains an authentication bypass using an alternate path or channel vulnerability in the /api/Tickets endpoint that allows an unauthenticated attacker to access trusted ticket-import functionality and execute attacker-controlled SQL operations as the HaloPSA database login," CISA said. "This can be used to create an Administrator API application, reset administrator passwords, and delete tickets." The development comes as the British software company acknowledged that it has detected exploitation of the flaw against some unpatched sel...
+- **Source URL:** https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from the hacker news
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2027-01-01
+- **Headline / event:** ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories Jan 01, 2027 Hacking News / Cybersecurity Some of the software showing up in this week's crime reports is stuff you'd happily pay for. Remote support tools, for one. The people using them to break into networks have little reason to build their own. Even an upgrade meant to make digital wallets safer has ended up costing users millions. AI is making things messier in both directions. Researchers are finding bugs faster, criminals are handing more work to machines, and a few lines in an overlooked instruction file can become a security problem. Even people on hacking forums are having their private messages leaked. Nobody seems particularly good at keeping track of what they've put their trust in. That makes for some interesting reading this week.
+- **Source URL:** https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from the hacker news
+- **Status:** DISCOVERED
+
+- **Date discovered:** 2027-01-01
+- **Headline / event:** Virginia declares state of emergency over escalating AI cyberattacks
+- **Source URL:** https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/
+- **Source tier:** Tier 1
+- **Initial category guess:** security
+- **Why it may matter:** newly detected through scheduled source review from bleepingcomputer
+- **Status:** DISCOVERED

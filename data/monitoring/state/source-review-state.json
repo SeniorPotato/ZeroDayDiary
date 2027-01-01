@@ -2680,7 +2680,10 @@
       "https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html",
       "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html",
       "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html",
-      "https://thehackernews.com/2026/12/google-rolls-out-post-quantum-tls.html"
+      "https://thehackernews.com/2026/12/google-rolls-out-post-quantum-tls.html",
+      "https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html",
+      "https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html",
+      "https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html"
     ],
     "reddit-security": [
       "https://old.reddit.com/r/security/comments/1rpjcuw/mobile_patrol_paladin_security/",
@@ -4386,7 +4389,8 @@
       "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/",
       "https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/",
       "https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/",
-      "https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened/"
+      "https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened/",
+      "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/"
     ]
   }
 }

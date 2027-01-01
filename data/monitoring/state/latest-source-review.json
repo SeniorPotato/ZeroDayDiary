@@ -1,114 +1,44 @@
 {
-  "generatedAt": "2026-12-31T19:54:08.046Z",
-  "packetPath": "data/monitoring/review-packets/2026-12-31T195408Z.md",
+  "generatedAt": "2027-01-01T07:00:23.191Z",
+  "packetPath": "data/monitoring/review-packets/2027-01-01T070023Z.md",
   "candidates": [
     {
-      "discovered": "2026-12-31",
-      "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
-      "link": "https://www.cisa.gov/news-events/alerts/2026/12/31/cisa-adds-one-known-exploited-vulnerability-catalog",
+      "discovered": "2027-01-01",
+      "title": "Zapier Breach Exposes Customer Records and May Have Compromised API Keys and Access Tokens Jan 01, 2027 Data Breach / Cloud Security Business process automation platform Zapier has disclosed a security incident involving customer records and configuration data. The company said an unauthorized third-party used a Zapier team member's account to gain access to Looker, its analytics tool, and abused its existing permissions to query customer records and Zap configuration data between March 30 and July 27, 2026. It did not disclose how the account was compromised. In response to the incident, Zapier has disabled the compromised access, revoked associated sessions, hardened authentication controls to enforce single sign-on (SSO) and multi-factor authentication (MFA), and released a credential cleanup tool to help affected customers identify and rotate potentially exposed credentials. It's currently not known how many users are affected by the breach, but Zapier said the exposure of credentials depends on its configuration. Users should consider them as potentially exposed if API keys, bearer tokens, a...",
+      "link": "https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html",
       "tier": "Tier 1",
       "category": "security",
-      "slug": "cisa-adds-one-known-exploited-vulnerability-to-catalog",
-      "sourceId": "cisa-advisories",
-      "source": "CISA Cybersecurity Advisories"
-    },
-    {
-      "discovered": "2026-12-31",
-      "title": "Dutch Court Bans Meta Smart Glasses",
-      "link": "https://www.schneier.com/blog/archives/2026/12/dutch-court-bans-meta-smart-glasses.html",
-      "tier": "Tier 1",
-      "category": "security",
-      "slug": "dutch-court-bans-meta-smart-glasses",
-      "sourceId": "schneier-on-security",
-      "source": "Schneier on Security"
-    },
-    {
-      "discovered": "2026-12-31",
-      "title": "ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks Dec 31, 2026 Data Breach / Vulnerability ZeroTier has disclosed details of a breach that involved unauthorized access to its systems by leveraging a suspected zero-day vulnerability in its Legacy Central platform. According to the virtual networking solutions provider, the incident occurred between December 18 and 22, 2026, and targeted its internal network, databases and limited billing data, and potentially code repositories. In response to the breach, ZeroTier has rotated all credentials and security keys, patched the vulnerability, deployed new servers, and increased security monitoring. It did not disclose the nature of the flaw. Over the course of the investigation, the company said it determined the attackers could have accessed ZeroTier-hosted controller keys, which they could weaponize to modify user network configurations, including adding unauthorized devices to a user's ZeroTier network. \"We cannot confirm whether these keys were accessed and we have no evidence of this occurring,\" ZeroTier...",
-      "link": "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html",
-      "tier": "Tier 1",
-      "category": "security",
-      "slug": "zerotier-discloses-breach-linked-to-suspected-zero-day-urges-users-to-recreate-networks-de",
+      "slug": "zapier-breach-exposes-customer-records-and-may-have-compromised-api-keys-and-access-tokens",
       "sourceId": "the-hacker-news",
       "source": "The Hacker News"
     },
     {
-      "discovered": "2026-12-31",
-      "title": "GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions Dec 31, 2026 DevSecOps / Vulnerability GitHub on Wednesday disclosed that it took immediate action to address a potential security issue that could have allowed a threat actor to compromise some Actions workflows. \"Last night we became aware of a potential security issue that could allow a threat actor to compromise certain Actions workflows,\" Vladimir Fedorov, GitHub's Chief Technology Officer, said in an X post. \"We took immediate action to protect our customers, and while we tried to minimize the disruption, Actions experienced reduced availability while we deployed a full fix.\" Actions is a continuous integration and continuous delivery (CI/CD) and workflow automation platform from GitHub that allows users to automate build, test, and deploy code. These workflows can be configured such that every pull request to a repository can trigger a build and test pipeline, or deploy merged pull requests to production. The Microsoft-owned subsidiary did not reveal any specifics about the nature o...",
-      "link": "https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html",
+      "discovered": "2027-01-01",
+      "title": "CISA Orders Federal Agencies to Patch HaloPSA by January 3 Amid Active Exploitation Jan 01, 2027 Cyber Attacks / Enterprise Security The U.S. Cybersecurity and Infrastructure Security Agency (CISA) has confirmed that threat actors are actively exploiting a newly patched security flaw in the HaloPSA platform. The agency, on Thursday, added CVE-2026-160777 (CVSS v4 score: 9.3), referred to as Halo2Shell, to its Known Exploited Vulnerabilities ( KEV ) catalog, requiring federal agencies to apply the fixes by January 3, 2027. \"Halo Service Solutions HaloPSA contains an authentication bypass using an alternate path or channel vulnerability in the /api/Tickets endpoint that allows an unauthenticated attacker to access trusted ticket-import functionality and execute attacker-controlled SQL operations as the HaloPSA database login,\" CISA said. \"This can be used to create an Administrator API application, reset administrator passwords, and delete tickets.\" The development comes as the British software company acknowledged that it has detected exploitation of the flaw against some unpatched sel...",
+      "link": "https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html",
       "tier": "Tier 1",
       "category": "security",
-      "slug": "github-rushes-to-fix-flaw-that-could-compromise-ci-cd-workflows-temporarily-disrupting-act",
+      "slug": "cisa-orders-federal-agencies-to-patch-halopsa-by-january-3-amid-active-exploitation-jan-01",
       "sourceId": "the-hacker-news",
       "source": "The Hacker News"
     },
     {
-      "discovered": "2026-12-31",
-      "title": "Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft Dec 31, 2026 AI Security / Enterprise Security Artificial intelligence (AI) company Anthropic was unsuccessfully targeted by a cyber attack similar to a recent incident disclosed by Google this week. The AI behemoth detected and successfully blocked attempts to breach its systems, Reuters reported , citing a person familiar with the matter. There is no evidence that the incident had any material impact, with no source code, customer or employee data, models, or model weights stolen or accessed in an unauthorized manner. In a post shared on X, Anthropic CEO Dario Amodei acknowledged the incident, adding the company is making \"security its top priority in the new year.\" \"We have avoided being compromised by this week's attacks, but who resists an attack and who falls prey to one can involve a lot of luck, and we know that our security needs to get much, much stronger in the near future,\" Amodei said. \"I continue to believe that democracies must stay ahead of autocracies in AI development, but...",
-      "link": "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html",
+      "discovered": "2027-01-01",
+      "title": "ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories Jan 01, 2027 Hacking News / Cybersecurity Some of the software showing up in this week's crime reports is stuff you'd happily pay for. Remote support tools, for one. The people using them to break into networks have little reason to build their own. Even an upgrade meant to make digital wallets safer has ended up costing users millions. AI is making things messier in both directions. Researchers are finding bugs faster, criminals are handing more work to machines, and a few lines in an overlooked instruction file can become a security problem. Even people on hacking forums are having their private messages leaked. Nobody seems particularly good at keeping track of what they've put their trust in. That makes for some interesting reading this week.",
+      "link": "https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html",
       "tier": "Tier 1",
       "category": "security",
-      "slug": "anthropic-also-faced-cyberattack-similar-to-one-that-led-to-google-s-gemini-4-code-theft-d",
+      "slug": "threatsday-fbi-data-breach-record-openssh-fixes-ai-run-ransomware-and-17-more-stories-jan-",
       "sourceId": "the-hacker-news",
       "source": "The Hacker News"
     },
     {
-      "discovered": "2026-12-31",
-      "title": "CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut Dec 31, 2026 Cyber Attacks / Enterprise Security The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Wednesday added eight security flaws impacting Trellix HX Console, Broadcom VMware vCenter, and PaperCut NG and MF to its Known Exploited Vulnerabilities ( KEV ) catalog, citing evidence of active exploitation. The Trellix HX Console flaws added to the KEV catalog are listed below - CVE-2026-107101 (CVSS score: 9.2) - An authentication bypass by spoofing vulnerability that could allow an unauthenticated remote attacker to inject a crafted Host header to bypass authentication and gain access to protected information. CVE-2026-107105 (CVSS score: 9.2) - An authentication bypass using an alternate path or channel vulnerability that could allow an unauthenticated remote attacker with network access to send specially crafted data to bypass application authorization controls and upload arbitrary files to the security-content update directory. CVE-2026-13403 (CVSS score: 10.0) - A server-side request forge...",
-      "link": "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html",
+      "discovered": "2027-01-01",
+      "title": "Virginia declares state of emergency over escalating AI cyberattacks",
+      "link": "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/",
       "tier": "Tier 1",
       "category": "security",
-      "slug": "cisa-flags-8-actively-exploited-flaws-in-trellix-hx-vmware-vcenter-and-papercut-dec-31-202",
-      "sourceId": "the-hacker-news",
-      "source": "The Hacker News"
-    },
-    {
-      "discovered": "2026-12-31",
-      "title": "Google Rolls Out Post-Quantum TLS Protection for Supported Android 12 and Newer Devices Dec 31, 2026 Mobile Security / Cryptography Google has announced that it's upgrading Android's network stack to be quantum-resistant to combat the threat posed by the advent of a future quantum computer. To that end, the tech giant said it's rolling out hybrid post-quantum key exchange X25519MLKEM768, which pairs classical X25519 with NIST's ML-KEM-768, as the preferred TLS 1.3 key exchange mechanism on supported Android 12 and higher devices through January 2027. In scenarios where the hybrid mechanism cannot be negotiated, Android will fallback to traditional algorithms in the following order - P-384 X25519 P-256 \"Enabling hybrid key exchange (X25519MLKEM768) helps protect confidentiality, while adding ML-DSA support prepares Android for quantum-resistant authentication,\" Bram Bonné, Sebastian Poreba, and Shuaibo Huang from the Android team said. \"Android will also fall back to stronger classical policies, preferring P-384 and distrusting P-256 public CA roots and intermedia...",
-      "link": "https://thehackernews.com/2026/12/google-rolls-out-post-quantum-tls.html",
-      "tier": "Tier 1",
-      "category": "security",
-      "slug": "google-rolls-out-post-quantum-tls-protection-for-supported-android-12-and-newer-devices-de",
-      "sourceId": "the-hacker-news",
-      "source": "The Hacker News"
-    },
-    {
-      "discovered": "2026-12-31",
-      "title": "Anthropic confirms failed cyberattacks amid Google AI breach",
-      "link": "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/",
-      "tier": "Tier 1",
-      "category": "security",
-      "slug": "anthropic-confirms-failed-cyberattacks-amid-google-ai-breach",
-      "sourceId": "bleepingcomputer",
-      "source": "BleepingComputer"
-    },
-    {
-      "discovered": "2026-12-31",
-      "title": "Vail Resorts data breach exposed personal info of 8.9 million guests",
-      "link": "https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/",
-      "tier": "Tier 1",
-      "category": "security",
-      "slug": "vail-resorts-data-breach-exposed-personal-info-of-8-9-million-guests",
-      "sourceId": "bleepingcomputer",
-      "source": "BleepingComputer"
-    },
-    {
-      "discovered": "2026-12-31",
-      "title": "Zoho confirms data breach after hackers compromise employee accounts",
-      "link": "https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/",
-      "tier": "Tier 1",
-      "category": "security",
-      "slug": "zoho-confirms-data-breach-after-hackers-compromise-employee-accounts",
-      "sourceId": "bleepingcomputer",
-      "source": "BleepingComputer"
-    },
-    {
-      "discovered": "2026-12-31",
-      "title": "New Vim flaw allows Linux, macOS command execution when opening files",
-      "link": "https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened/",
-      "tier": "Tier 1",
-      "category": "security",
-      "slug": "new-vim-flaw-allows-linux-macos-command-execution-when-opening-files",
+      "slug": "virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks",
       "sourceId": "bleepingcomputer",
       "source": "BleepingComputer"
     }
